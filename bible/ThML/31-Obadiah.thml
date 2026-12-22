@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ThML PUBLIC "-//CCEL//DTD ThML 1.04//EN"
+  "http://www.ccel.org/ThML/ThML1.04.dtd">
+<ThML>
+  <ThML.head>
+    <electronicEdInfo>
+      <title>சத்திய வேத ஆகமம் 1929 | Satthiya Veda Aagamam 1929</title>
+      <creator role="translator">Source Text: Translated into Tamil from the Sixto-Clementine Latin Vulgate (revised under Pope Sixtus V and promulgated by Pope Clement VIII) by several Catholic priests (பல குருக்களால்). Reviser / Editor: Revised and edited by Bishop Bottero (கும்பகோணம் மேற்றிராணியாராகிய மிக.வந். பொத்தேரோ ஆண்டவரவர்கள்), the Bishop of Kumbakonam. Bishop Hugues-Madelain Bottero, M.E.P. (1837–1913) was a French missionary priest and the first Bishop of Kumbakonam, who led the first complete Catholic translation of the Old Testament into Tamil, published in two parts in 1904 and 1910 before being revised into the 1929 edition. Born on January 20, 1837, in Chambéry, Savoy (France), he studied Greek, Latin, philosophy at the National College of Chambéry, and law at the University of Turin before joining the Paris Foreign Missions Society (M.E.P.) on May 8, 1856. Ordained a priest in December 1859, he arrived in India in 1860 and spent nearly four decades serving in Pondicherry and as Superior of St. Joseph’s School in Cuddalore (1860–1899). When the Diocese of Kumbakonam was carved out of the Archdiocese of Pondicherry on September 1, 1899, Pope Leo XIII appointed Bottero as its first bishop. He was consecrated in Pondicherry on November 30, 1899, and served until his death in Kumbakonam on May 21, 1913. Fluent in Tamil, he authored several Tamil Catholic works—including lives of the saints, school textbooks, and Our Lady of Lourdes in Tamil—alongside overseeing the Bible translation. Ecclesiastical Approval (Imprimatur): Published in Puducherry under an order from Rome with the official approval granted on June 21, 1929 (Imprimatur: + ELIAS JOSEPH, Archiepiscopus, Puducherrii 21 Junii 1929) by Archbishop Élie-Jean-Joseph Morel (எலியாஸ் ஜோசெப்), the Archbishop of Pondicherry. Censor Approval (Nihil Obstat): Cleared for publication by Fr. L. Pungier, Censor Deputatus. Pairing with Fr. Trincal's Work: Because Bishop Bottero's 1929 Sathiya Vetha Agamam covered the Old Testament (including deuterocanonical books like 1 &amp; 2 Maccabees), it was paired alongside Fr. Jean-Baptiste Trincal's New Testament (ஆண்டவரும் உலக இரட்சகருமான சேசுக்கிறிஸ்து நாதருடைய பரிசுத்த புதிய ஏற்பாடு) to form the complete Catholic Tamil Bible prior to the 1973/1974 and 1995 (Thiruviviliam) revisions. இயேசு என்பதை இவர் "சேசு" என்று மூலத்தில் பயன்படுத்தினார். ஆனால் இந்த சத்திய வேத ஆகமம் 1929-இல் "யேசு" என்றே பயன்படுத்தப்பட்டுள்ளது. Before the 1900s, Tamil Catholics had Fr. Trincal's 1879 New Testament, but they lacked a complete, printed Catholic Old Testament. Bottero's project filled that gap in three stages: Stage 1 - 1904: Old Testament — Part 1 (பழைய ஏற்பாட்டின் முதல் பாகம்) Published under the title Sathiya Vetha Agamam (சத்திய வேத ஆகமம்) in Pondicherry, translated from the Latin Vulgate by a committee of priests under Bishop Bottero's leadership. Stage 2 - 1910: Old Testament — Part 2 (பழைய ஏற்பாட்டின் இரண்டாம் பாகம்) Completed the remaining books of the Old Testament (including the deuterocanonical books), giving Tamil Catholics their first complete Old Testament in print. Stage 3 - 1929: Revised Complete Old Testament (Published June 21, 1929) Released 16 years after Bottero's death; re-edited and approved with an Imprimatur by Archbishop Élie-Jean-Joseph Morel of Pondicherry. 1973–1974: Later Linguistic Revision (பரிசுத்த வேதாகமம்) The Tamil Literature Society (தமிழ் இலக்கியக் கழகம்) modernized the Tamil of Bottero's Old Testament and paired it with Fr. Legrand's 1956/1970 New Testament until the 1995 Thiruviviliam replaced both.</creator>
+      <publisher>Published in Puducherry by Archbishop Élie-Jean-Joseph Morel (எலியாஸ் ஜோசெப்), the Archbishop of Pondicherry</publisher>
+      <subject>Bible</subject>
+      <description>சத்திய வேத ஆகமம் 1929</description>
+      <date>21 June 1929</date>
+      <type>Text</type>
+      <format>ThML</format>
+      <identifier>TSVA1929</identifier>
+      <language>ta</language>
+      <rights>Public Domain. This version is available in Public Domain.</rights>
+      <source>Converted using Bible Converter https://github.com/yesudas/bible-converter-python</source>
+    </electronicEdInfo>
+    <revisionHistory>
+      <revision date="2026-12-22">
+        <description>Created using Bible Converter https://github.com/yesudas/bible-converter-python</description>
+      </revision>
+    </revisionHistory>
+  </ThML.head>
+  <ThML.body>
+    <div1 type="book" id="Obad">
+      <head>அப்தியாஸ் ஆகமம்</head>
+      <div2 type="chapter" n="1" id="Obad.1">
+        <head>அப்தியாஸ் ஆகமம் 1</head>
+        <scripRef passage="Obad.1.1"><sup>1</sup> அப்தியாசின் தீர்க்கவசனம், தேவனாகிய ஆண்டவர் ஏதோமைக் குறித்துச் செப்பலுற்றதாவது: அவர் ஏற்கனவே சனங்களிடத்தில் தூது அனுப்பி: “எழுந்திருங்கள், அதுக்கு விரோதமாய்ச் சமர்செய்யக் கிளம்பு வோமாக” என்றதை யாங்கள் கேட் டிருக்கின்றோம்.</scripRef>
+        <scripRef passage="Obad.1.2"><sup>2</sup> (ஏதோமே!) சனங்கள் நடுவில் உன்னை நாம் சிறிய (பிரசையாக) ஆக்கினோம்; நீ நிந்தைக்குத்தான பாத்திரமாயிருக்கின்றனை.</scripRef>
+        <scripRef passage="Obad.1.3"><sup>3</sup> ஆனால் கற்பாறைகளின் விடர்களில் நீ வசித்தலால் உன் இருதய அகங்காரம் உன்னை உயர்த்தி விட்டது (போலும்.) உன் ஆசனம் உயர்தலத்தில் அமைந்திருத்தலால் என்னை விழத்தாட்டுவான் எவன் என உனக் குள் சொல்லிக்கொள்ளுகின்றனை.</scripRef>
+        <scripRef passage="Obad.1.4"><sup>4</sup> நீ கழுகென உயரக் கிளம்பினாலும், உன் கூட்டைக் கிரகங்களுக்கு நடுவே நிருமித்தாலும் உன்னை அங்கிருந்து விழத்தாட்டுவோம் என்கிறார் ஆண்டவர்.</scripRef>
+        <scripRef passage="Obad.1.5"><sup>5</sup> கள்வர் இரவு கொள்ளைக் காரர் உன்னிடம் புகுவாரேல், நீ மோனஞ் சாதித்திருப்பையன்றோ? அவர்களுந் தங்களுக்கு வேண்டு வனவைகளைத் தானே கவர்ந்திருப்பார்கள்; திராட்சைகள் கொய்வோர் உன்னிடம் வருவாரேல், ஒரு குலை யென்கிலுந் தவறவிடாது போவரோ?</scripRef>
+        <scripRef passage="Obad.1.6"><sup>6</sup> ஆனால் (நாம் கிளப்பிய கல்தேயர்) எசாவு மக்களை எங்ஙனம் நடத்தினர்; அவனுடைய இரகசிய பொருட்களையும் ஆராய்ந்தெடுத்து விட்டனர்.</scripRef>
+        <scripRef passage="Obad.1.7"><sup>7</sup> (அல்லாமலும்) உன்னை அவர்கள் தொடர்ந்து எல்லைக்கப்பால் ஓட்டிவிட்டார்கள்; உன்னோடு உடன்படிக்கை செய்த மனிதர் எல்லோரும் உன்னை ஏய்த்துவிட்டனர்; உன்னோடு ஸ்நேகமிழைத்தவர் உனக்கு விருத்துவமாய்க் கிளம்பினார்கள்; உன்னோடு பந்தி போஜனஞ் செய்தவர்கள் உனக்குக் கண்ணி வைத்தார்கள்; எதோமிடத்தில் விமரிசை என்பதே கிடையாது.</scripRef>
+        <scripRef passage="Obad.1.8"><sup>8</sup> அந்நாளிலன்றோ இதுமேயா வினின்று ஞானிகளையும், எசாவு பர்வதத்தினின்று விவேகத்தையும் நாம் அகற்றுவோம் என்கிறார் ஆண்டவர்.</scripRef>
+        <scripRef passage="Obad.1.9"><sup>9</sup> (ஏதோமே!) உன் தென் பாகத்தில் வல்லுனர்கள், எசாவு பர்வதத்தின் மீது சர்வ சங்காரமாவதைக் கண்டு பயப் பிராந்தி கொள்வார்களே.</scripRef>
+        <scripRef passage="Obad.1.10"><sup>10</sup> உன் கொலைப் பாதகத்தைப் பற்றியும், உன் சகோதரன் யாக்கோபுக்குச் செய்த அநியாயத்தைப் பற்றியும் நீ நாணமடைவாய்; நித்தியத்துக்கும் மாண்டு போவாய்.</scripRef>
+        <scripRef passage="Obad.1.11"><sup>11</sup> (ஏதோமே!) அவன் சேனையைப் பிற சாதியோர் தோற்கடித்த போது, நீயும் அவனுக்கு விரோதமாய் (ஆயுத பாணியாக) நின்றனை! அந்நியர் அவன் பட்டணங்களில் புகுந்து, எருசலேமில் பறிபொருட்கள் மீது சீட்டுப் போட்ட போதும் நீயும் அவர்களோடு ஐக்கியமாயிருந் தனை!</scripRef>
+        <scripRef passage="Obad.1.12"><sup>12</sup> இனி உன் சகோதரனின் நிற்பாக்கிய நாளில், அவன் கைதி யாய்க் கூட்டிப் போகப்படுங் காலத்தில் நீ நகைக்க மாட்டாய்; (ஏனெனில் நீயே சங்கரிக்கப்படுவையாதலின்) யூதா மக்களுடைய துன்ப ஞான்றைக் குறித்துச் சந்தோஷங் கொண்டாடவுமாட்டாய்; அவர்களின் துயர நாளில் ஆணவம் பேசவு மாட்டாய்.</scripRef>
+        <scripRef passage="Obad.1.13"><sup>13</sup> நமது பிரசை நொறுக்கப்பட்டிருக்கையில், அதின் பட்டணத்தில் புகவுமாட்டாய்; அதின் சங்காரத்திய தினத்தில் அதைத் துவேஷிக்கவும் மாட்டாய்; தோல்விப்பட்ட அதின் படையைத் (தொடர்வாரோடு) நீ போய்க் கூடவுமாட்டாய்.</scripRef>
+        <scripRef passage="Obad.1.14"><sup>14</sup> ஓட்டம் பிடிப்பாரைக் கொல்ல நீ தடங்களில் (பதிவு) இருக்கவும் மாட்டாய்; சங்காரத்தில் மீதியான பேர்களைப் பிடிக்கவும் மாட்டாய்.</scripRef>
+        <scripRef passage="Obad.1.15"><sup>15</sup> ஏனெனில், ஆண்டவருடைய நாள் சகல சாதி சனங்கள்மீதும் (பொங்கி எழ) சமீபித்திருக்கிறது; நீ ஏனையோரை நடத்தியது போலவே, நீயும் நடத்தப்படுவை; (நீ செய்த தின்மையை ஆண்டவர்) உன் சென்னி மீதே திருப்பி விடுவார்.</scripRef>
+        <scripRef passage="Obad.1.16"><sup>16</sup> நமது பரிசுத்த பர்வதத்தின் கண் எங்ஙனம் பூரிப்போடு (சத்துருக்கள் சமேதராய்க்) குடித்தீர்களோ, அங்ஙனமே (பங்காளிகளாயிருந்த) சகல சாதி சனங்களும் (நமது கோபாக்கிரம் வழியும் பாத்திரத்தில்) குடிப்பார்கள்; (ஆம், மேலும் மேலும்) குடிப்பார்கள்; கடைசித் துளி பரியந்தம் பருகுவார்கள்; (இம்மாநிலத்தே) தோன்றியுந் தோன்றாதவர்களாய்ப் போவார்கள்.</scripRef>
+        <scripRef passage="Obad.1.17"><sup>17</sup> அப்புறஞ் சீயோன் மலைமீது இரட்சணியங் காணும்; அது பரிசுத்த ஸ்தலமாயிருக்கும்; யாக்கோபு கோத்திரமானது தன்னையாட் கொண்டோரை ஆட்கொள்ளும்.</scripRef>
+        <scripRef passage="Obad.1.18"><sup>18</sup> யாக்கோபு கோத்திரம் நெருப் பெனவும், யோசேப்பு கோத்திரம் அக்கினிச் சுவாலையெனவும் இருப் பன; எசாவு கோத்திரமோ சருகு போலாம்; இவர்கள் அவர்களால் பற்றி எரிந்து விழுங்கப்படுவார்கள்; எசாவு கோத்திரத்தில் மீதியில்லாது போம்; ஏனெனில், ஆண்டவரே இங்ஙனஞ் செப்பலுற்றார்.</scripRef>
+        <scripRef passage="Obad.1.19"><sup>19</sup> (யூதா கோத்திரரில்) தென் பாகத்தவர்களும், பிலிஸ்தியரின் வெளித் தோட்டங்களில் வசிப்போர்களும் எசாவு பர்வதத்தை ஸ்வாதீனங் கொள்வார்கள் அவர்கள் எப்பிராயீம் நாட்டையும் சமாரியா நாட்டையுங் கைக்கொள்வார்கள்; பெஞ்சமீனோ கலாஹாத்தை உடைத்தாயிருப் பான்.</scripRef>
+        <scripRef passage="Obad.1.20"><sup>20</sup> (கைதிகளாகக்) கூட்டிப் போகப்பட்ட இஸ்ராயேல் மக்களின் கூட்டமானது (விடுதலை பெற்ற தும்) சாரெப்தா வரையிலுள்ள கனானேயர் இராச்சியங்களைச் (சுதந்தரித்துக்கொள்ளும்); எருசலேமிலிருந்து கொஸ்போருக்குக் கொண்டு போகப்பட்ட கூட்டமானதோ தென் பாகத்து நகரங்களைச் சுதந்தரித்துக்கொள்ளும்.</scripRef>
+        <scripRef passage="Obad.1.21"><sup>21</sup> எசாவு பர்வத (வாசிகளை) நடுத்தீர்க்க இரட்சகர்கள் சியோன் மலைமீது ஏறுவார்கள்; (கடைசி யாக) ஆண்டவருக்கே இராச்சியபாரம் ஸ்வாதீனமாகும்.</scripRef>
+      </div2>
+    </div1>
+  </ThML.body>
+</ThML>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ThML PUBLIC "-//CCEL//DTD ThML 1.04//EN"
+  "http://www.ccel.org/ThML/ThML1.04.dtd">
+<ThML>
+  <ThML.head>
+    <electronicEdInfo>
+      <title>சத்திய வேத ஆகமம் 1929 | Satthiya Veda Aagamam 1929</title>
+      <creator role="translator">Source Text: Translated into Tamil from the Sixto-Clementine Latin Vulgate (revised under Pope Sixtus V and promulgated by Pope Clement VIII) by several Catholic priests (பல குருக்களால்). Reviser / Editor: Revised and edited by Bishop Bottero (கும்பகோணம் மேற்றிராணியாராகிய மிக.வந். பொத்தேரோ ஆண்டவரவர்கள்), the Bishop of Kumbakonam. Bishop Hugues-Madelain Bottero, M.E.P. (1837–1913) was a French missionary priest and the first Bishop of Kumbakonam, who led the first complete Catholic translation of the Old Testament into Tamil, published in two parts in 1904 and 1910 before being revised into the 1929 edition. Born on January 20, 1837, in Chambéry, Savoy (France), he studied Greek, Latin, philosophy at the National College of Chambéry, and law at the University of Turin before joining the Paris Foreign Missions Society (M.E.P.) on May 8, 1856. Ordained a priest in December 1859, he arrived in India in 1860 and spent nearly four decades serving in Pondicherry and as Superior of St. Joseph’s School in Cuddalore (1860–1899). When the Diocese of Kumbakonam was carved out of the Archdiocese of Pondicherry on September 1, 1899, Pope Leo XIII appointed Bottero as its first bishop. He was consecrated in Pondicherry on November 30, 1899, and served until his death in Kumbakonam on May 21, 1913. Fluent in Tamil, he authored several Tamil Catholic works—including lives of the saints, school textbooks, and Our Lady of Lourdes in Tamil—alongside overseeing the Bible translation. Ecclesiastical Approval (Imprimatur): Published in Puducherry under an order from Rome with the official approval granted on June 21, 1929 (Imprimatur: + ELIAS JOSEPH, Archiepiscopus, Puducherrii 21 Junii 1929) by Archbishop Élie-Jean-Joseph Morel (எலியாஸ் ஜோசெப்), the Archbishop of Pondicherry. Censor Approval (Nihil Obstat): Cleared for publication by Fr. L. Pungier, Censor Deputatus. Pairing with Fr. Trincal's Work: Because Bishop Bottero's 1929 Sathiya Vetha Agamam covered the Old Testament (including deuterocanonical books like 1 &amp; 2 Maccabees), it was paired alongside Fr. Jean-Baptiste Trincal's New Testament (ஆண்டவரும் உலக இரட்சகருமான சேசுக்கிறிஸ்து நாதருடைய பரிசுத்த புதிய ஏற்பாடு) to form the complete Catholic Tamil Bible prior to the 1973/1974 and 1995 (Thiruviviliam) revisions. இயேசு என்பதை இவர் "சேசு" என்று மூலத்தில் பயன்படுத்தினார். ஆனால் இந்த சத்திய வேத ஆகமம் 1929-இல் "யேசு" என்றே பயன்படுத்தப்பட்டுள்ளது. Before the 1900s, Tamil Catholics had Fr. Trincal's 1879 New Testament, but they lacked a complete, printed Catholic Old Testament. Bottero's project filled that gap in three stages: Stage 1 - 1904: Old Testament — Part 1 (பழைய ஏற்பாட்டின் முதல் பாகம்) Published under the title Sathiya Vetha Agamam (சத்திய வேத ஆகமம்) in Pondicherry, translated from the Latin Vulgate by a committee of priests under Bishop Bottero's leadership. Stage 2 - 1910: Old Testament — Part 2 (பழைய ஏற்பாட்டின் இரண்டாம் பாகம்) Completed the remaining books of the Old Testament (including the deuterocanonical books), giving Tamil Catholics their first complete Old Testament in print. Stage 3 - 1929: Revised Complete Old Testament (Published June 21, 1929) Released 16 years after Bottero's death; re-edited and approved with an Imprimatur by Archbishop Élie-Jean-Joseph Morel of Pondicherry. 1973–1974: Later Linguistic Revision (பரிசுத்த வேதாகமம்) The Tamil Literature Society (தமிழ் இலக்கியக் கழகம்) modernized the Tamil of Bottero's Old Testament and paired it with Fr. Legrand's 1956/1970 New Testament until the 1995 Thiruviviliam replaced both.</creator>
+      <publisher>Published in Puducherry by Archbishop Élie-Jean-Joseph Morel (எலியாஸ் ஜோசெப்), the Archbishop of Pondicherry</publisher>
+      <subject>Bible</subject>
+      <description>சத்திய வேத ஆகமம் 1929</description>
+      <date>21 June 1929</date>
+      <type>Text</type>
+      <format>ThML</format>
+      <identifier>TSVA1929</identifier>
+      <language>ta</language>
+      <rights>Public Domain. This version is available in Public Domain.</rights>
+      <source>Converted using Bible Converter https://github.com/yesudas/bible-converter-python</source>
+    </electronicEdInfo>
+    <revisionHistory>
+      <revision date="2026-12-22">
+        <description>Created using Bible Converter https://github.com/yesudas/bible-converter-python</description>
+      </revision>
+    </revisionHistory>
+  </ThML.head>
+  <ThML.body>
+    <div class="bibleIndex">
+      <div class="bibleInfo">
+        <table>
+          <tr><td><b>Abbreviation</b></td><td>TSVA1929</td></tr>
+          <tr><td><b>Common Name</b></td><td>சத்திய வேத ஆகமம் 1929 | Satthiya Veda Aagamam 1929</td></tr>
+          <tr><td><b>Short Name</b></td><td>Tamil SVA 1929</td></tr>
+          <tr><td><b>Long Name</b></td><td>சத்திய வேத ஆகமம் 1929</td></tr>
+          <tr><td><b>Long English Name</b></td><td>Satthiya Veda Aagamam 1929</td></tr>
+          <tr><td><b>Language Code</b></td><td>ta</td></tr>
+          <tr><td><b>Published Year</b></td><td>21 June 1929</td></tr>
+          <tr><td><b>Published By</b></td><td>Published in Puducherry by Archbishop Élie-Jean-Joseph Morel (எலியாஸ் ஜோசெப்), the Archbishop of Pondicherry</td></tr>
+          <tr><td><b>Translated By</b></td><td>Source Text: Translated into Tamil from the Sixto-Clementine Latin Vulgate (revised under Pope Sixtus V and promulgated by Pope Clement VIII) by several Catholic priests (பல குருக்களால்). Reviser / Editor: Revised and edited by Bishop Bottero (கும்பகோணம் மேற்றிராணியாராகிய மிக.வந். பொத்தேரோ ஆண்டவரவர்கள்), the Bishop of Kumbakonam. Bishop Hugues-Madelain Bottero, M.E.P. (1837–1913) was a French missionary priest and the first Bishop of Kumbakonam, who led the first complete Catholic translation of the Old Testament into Tamil, published in two parts in 1904 and 1910 before being revised into the 1929 edition. Born on January 20, 1837, in Chambéry, Savoy (France), he studied Greek, Latin, philosophy at the National College of Chambéry, and law at the University of Turin before joining the Paris Foreign Missions Society (M.E.P.) on May 8, 1856. Ordained a priest in December 1859, he arrived in India in 1860 and spent nearly four decades serving in Pondicherry and as Superior of St. Joseph’s School in Cuddalore (1860–1899). When the Diocese of Kumbakonam was carved out of the Archdiocese of Pondicherry on September 1, 1899, Pope Leo XIII appointed Bottero as its first bishop. He was consecrated in Pondicherry on November 30, 1899, and served until his death in Kumbakonam on May 21, 1913. Fluent in Tamil, he authored several Tamil Catholic works—including lives of the saints, school textbooks, and Our Lady of Lourdes in Tamil—alongside overseeing the Bible translation. Ecclesiastical Approval (Imprimatur): Published in Puducherry under an order from Rome with the official approval granted on June 21, 1929 (Imprimatur: + ELIAS JOSEPH, Archiepiscopus, Puducherrii 21 Junii 1929) by Archbishop Élie-Jean-Joseph Morel (எலியாஸ் ஜோசெப்), the Archbishop of Pondicherry. Censor Approval (Nihil Obstat): Cleared for publication by Fr. L. Pungier, Censor Deputatus. Pairing with Fr. Trincal's Work: Because Bishop Bottero's 1929 Sathiya Vetha Agamam covered the Old Testament (including deuterocanonical books like 1 &amp; 2 Maccabees), it was paired alongside Fr. Jean-Baptiste Trincal's New Testament (ஆண்டவரும் உலக இரட்சகருமான சேசுக்கிறிஸ்து நாதருடைய பரிசுத்த புதிய ஏற்பாடு) to form the complete Catholic Tamil Bible prior to the 1973/1974 and 1995 (Thiruviviliam) revisions. இயேசு என்பதை இவர் "சேசு" என்று மூலத்தில் பயன்படுத்தினார். ஆனால் இந்த சத்திய வேத ஆகமம் 1929-இல் "யேசு" என்றே பயன்படுத்தப்பட்டுள்ளது. Before the 1900s, Tamil Catholics had Fr. Trincal's 1879 New Testament, but they lacked a complete, printed Catholic Old Testament. Bottero's project filled that gap in three stages: Stage 1 - 1904: Old Testament — Part 1 (பழைய ஏற்பாட்டின் முதல் பாகம்) Published under the title Sathiya Vetha Agamam (சத்திய வேத ஆகமம்) in Pondicherry, translated from the Latin Vulgate by a committee of priests under Bishop Bottero's leadership. Stage 2 - 1910: Old Testament — Part 2 (பழைய ஏற்பாட்டின் இரண்டாம் பாகம்) Completed the remaining books of the Old Testament (including the deuterocanonical books), giving Tamil Catholics their first complete Old Testament in print. Stage 3 - 1929: Revised Complete Old Testament (Published June 21, 1929) Released 16 years after Bottero's death; re-edited and approved with an Imprimatur by Archbishop Élie-Jean-Joseph Morel of Pondicherry. 1973–1974: Later Linguistic Revision (பரிசுத்த வேதாகமம்) The Tamil Literature Society (தமிழ் இலக்கியக் கழகம்) modernized the Tamil of Bottero's Old Testament and paired it with Fr. Legrand's 1956/1970 New Testament until the 1995 Thiruviviliam replaced both.</td></tr>
+          <tr><td><b>Copyright</b></td><td>Public Domain. This version is available in Public Domain.</td></tr>
+          <tr><td><b>Additional Information</b></td><td>This version includes cross referrences for many verses across the bible from Genesis till Revelation.</td></tr>
+          <tr><td><b>Total Books</b></td><td>73</td></tr>
+          <tr><td><b>Total Chapters</b></td><td>1334</td></tr>
+          <tr><td><b>Total Verses</b></td><td>35691</td></tr>
+          <tr><td><b>Total Words</b></td><td>547551</td></tr>
+          <tr><td><b>Total Unique Words</b></td><td>134136</td></tr>
+          <tr><td><b>Has OT</b></td><td>Yes</td></tr>
+          <tr><td><b>Has NT</b></td><td>Yes</td></tr>
+          <tr><td><b>Generated By</b></td><td>Bible Converter https://github.com/yesudas/bible-converter-python</td></tr>
+        </table>
+      </div>
+      <div class="tableOfContents">
+        <h1>சத்திய வேத ஆகமம் 1929 | Satthiya Veda Aagamam 1929</h1>
+        <h2>Table of Contents</h2>
+        <ul>
+          <li><a href="01-Genesis.thml">ஆதியாகமம்</a></li>
+          <li><a href="02-Exodus.thml">யாத்திராகமம்</a></li>
+          <li><a href="03-Leviticus.thml">லேவியராகமம்</a></li>
+          <li><a href="04-Numbers.thml">எண்ணாகமம்</a></li>
+          <li><a href="05-Deuteronomy.thml">உபாகமம்</a></li>
+          <li><a href="06-Joshua.thml">ஜோசுவாவின் திருவாகமம்</a></li>
+          <li><a href="07-Judges.thml">நியாயாதிபதிகளாகமம்</a></li>
+          <li><a href="08-Ruth.thml">ரூத்தாகமம்</a></li>
+          <li><a href="09-1_Samuel.thml">அரசராகமம் 1</a></li>
+          <li><a href="10-2_Samuel.thml">அரசராகமம் 2</a></li>
+          <li><a href="11-1_Kings.thml">அரசராகமம் 3</a></li>
+          <li><a href="12-2_Kings.thml">அரசராகமம் 4</a></li>
+          <li><a href="13-1_Chronicles.thml">நாளாகமம் 1</a></li>
+          <li><a href="14-2_Chronicles.thml">நாளாகமம் 2</a></li>
+          <li><a href="15-Ezra.thml">எஸ்திராஸ் ஆகமம் 1</a></li>
+          <li><a href="16-Nehemiah.thml">எஸ்திராஸ் 2 (நேகேமியா)</a></li>
+          <li><a href="17-Esther.thml">எஸ்தேர் ஆகமம்</a></li>
+          <li><a href="18-Job.thml">யோபாகமம்</a></li>
+          <li><a href="19-Psalms.thml">சங்கீதங்கள்</a></li>
+          <li><a href="20-Proverbs.thml">பழமொழியாகமம்</a></li>
+          <li><a href="21-Ecclesiastes.thml">சங்கப் பிரசங்கியாகமம்</a></li>
+          <li><a href="22-Song_of_Songs.thml">உந்நத சங்கீதம்</a></li>
+          <li><a href="23-Isaiah.thml">இசாயாஸ் ஆகமம்</a></li>
+          <li><a href="24-Jeremiah.thml">எரேமியாஸ் ஆகமம்</a></li>
+          <li><a href="25-Lamentations.thml">எரேமியாஸ் புலம்பல் ஆகமம்</a></li>
+          <li><a href="26-Ezekiel.thml">எசேக்கியேல் ஆகமம்</a></li>
+          <li><a href="27-Daniel.thml">தானியேல் ஆகமம்</a></li>
+          <li><a href="28-Hosea.thml">ஓசே ஆகமம்</a></li>
+          <li><a href="29-Joel.thml">யோவேல் ஆகமம்</a></li>
+          <li><a href="30-Amos.thml">ஆமோஸ் ஆகமம்</a></li>
+          <li><a href="31-Obadiah.thml">அப்தியாஸ் ஆகமம்</a></li>
+          <li><a href="32-Jonah.thml">யோனாஸ் ஆகமம்</a></li>
+          <li><a href="33-Micah.thml">மிக்கேயாஸ் ஆகமம்</a></li>
+          <li><a href="34-Nahum.thml">நாகும் ஆகமம்</a></li>
+          <li><a href="35-Habakkuk.thml">அபாக்கூக் ஆகமம்</a></li>
+          <li><a href="36-Zephaniah.thml">சொப்போனியாஸ் ஆகமம்</a></li>
+          <li><a href="37-Haggai.thml">ஆக்ஹே ஆகமம்</a></li>
+          <li><a href="38-Zechariah.thml">சக்காரியாஸ் ஆகமம்</a></li>
+          <li><a href="39-Malachi.thml">மலாக்கியா ஆகமம்</a></li>
+          <li><a href="40-Matthew.thml">அர்ச். மத்தேயு சுவிசேஷம்</a></li>
+          <li><a href="41-Mark.thml">அர்ச். மாற்கு சுவிசேஷம்</a></li>
+          <li><a href="42-Luke.thml">அர்ச். லூக்காஸ் சுவிசேஷம்</a></li>
+          <li><a href="43-John.thml">அர்ச். அருளப்பர் சுவிசேஷம்</a></li>
+          <li><a href="44-Acts_of_the_Apostles.thml">அப்போஸ்தலருடைய நடபடிகள்</a></li>
+          <li><a href="45-Romans.thml">உரோமாபுரியார் 1</a></li>
+          <li><a href="46-1_Corinthians.thml">கொரிந்தியர் 1</a></li>
+          <li><a href="47-2_Corinthians.thml">கொரிந்தியர் 2</a></li>
+          <li><a href="48-Galatians.thml">கலாத்தியர்</a></li>
+          <li><a href="49-Ephesians.thml">எபேசியர்</a></li>
+          <li><a href="50-Philippians.thml">பிலிப்பியர்</a></li>
+          <li><a href="51-Colossians.thml">கொலோசியர்</a></li>
+          <li><a href="52-1_Thessalonians.thml">தெசலோனிக்கேயர் 1</a></li>
+          <li><a href="53-2_Thessalonians.thml">தெசலோனிக்கேயர் 2</a></li>
+          <li><a href="54-1_Timothy.thml">தீமோத்தேயு 1</a></li>
+          <li><a href="55-2_Timothy.thml">தீமோத்தேயு 2</a></li>
+          <li><a href="56-Titus.thml">தீத்துவுக்கு எழுதிய நிருபம்</a></li>
+          <li><a href="57-Philemon.thml">பிலமோனுக்கு எழுதிய நிருபம்</a></li>
+          <li><a href="58-Hebrews.thml">எபிரேயருக்கு எழுதிய நிருபம்</a></li>
+          <li><a href="59-James.thml">இயாகப்பர் பொது நிருபம்</a></li>
+          <li><a href="60-1_Peter.thml">இராயப்பர் பொது நிருபம் 1</a></li>
+          <li><a href="61-2_Peter.thml">இராயப்பர் பொது நிருபம் 2</a></li>
+          <li><a href="62-1_John.thml">அருளப்பர் முதல் நிருபம்</a></li>
+          <li><a href="63-2_John.thml">அருளப்பர் 2-ம் நிருபம்</a></li>
+          <li><a href="64-3_John.thml">அருளப்பர் 3-ம் நிருபம்</a></li>
+          <li><a href="65-Jude.thml">யூதா எழுதிய நிருபம்</a></li>
+          <li><a href="66-Revelation.thml">காட்சியாகமம்</a></li>
+          <li><a href="67-Tobit.thml">தோபியாஸ் ஆகமம்</a></li>
+          <li><a href="68-Judith.thml">யூதித் ஆகமம்</a></li>
+          <li><a href="69-Wisdom.thml">ஞானாகமம்</a></li>
+          <li><a href="70-Sirach.thml">சர்வப்பிரசங்கி ஆகமம்</a></li>
+          <li><a href="71-Baruch.thml">பாரூக் ஆகமம்</a></li>
+          <li><a href="72-1_Maccabees.thml">மக்காபே ஆகமம் 1</a></li>
+          <li><a href="73-2_Maccabees.thml">மக்காபே ஆகமம் 2</a></li>
+        </ul>
+      </div>
+    </div>
+  </ThML.body>
+</ThML>

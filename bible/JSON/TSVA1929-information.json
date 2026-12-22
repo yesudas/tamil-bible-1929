@@ -1,0 +1,541 @@
+{
+  "info": {
+    "abbr": "TSVA1929",
+    "commonName": "சத்திய வேத ஆகமம் 1929 | Satthiya Veda Aagamam 1929",
+    "shortName": "Tamil SVA 1929",
+    "longName": "சத்திய வேத ஆகமம் 1929",
+    "longEnglishName": "Satthiya Veda Aagamam 1929",
+    "languageCode": "ta",
+    "publishedYear": "21 June 1929",
+    "publishedBy": "Published in Puducherry by Archbishop Élie-Jean-Joseph Morel (எலியாஸ் ஜோசெப்), the Archbishop of Pondicherry",
+    "translatedBy": [
+      "Source Text: Translated into Tamil from the Sixto-Clementine Latin Vulgate (revised under Pope Sixtus V and promulgated by Pope Clement VIII) by several Catholic priests (பல குருக்களால்).",
+      "Reviser / Editor: Revised and edited by Bishop Bottero (கும்பகோணம் மேற்றிராணியாராகிய மிக.வந். பொத்தேரோ ஆண்டவரவர்கள்), the Bishop of Kumbakonam.",
+      "Bishop Hugues-Madelain Bottero, M.E.P. (1837–1913) was a French missionary priest and the first Bishop of Kumbakonam, who led the first complete Catholic translation of the Old Testament into Tamil, published in two parts in 1904 and 1910 before being revised into the 1929 edition. Born on January 20, 1837, in Chambéry, Savoy (France), he studied Greek, Latin, philosophy at the National College of Chambéry, and law at the University of Turin before joining the Paris Foreign Missions Society (M.E.P.) on May 8, 1856. Ordained a priest in December 1859, he arrived in India in 1860 and spent nearly four decades serving in Pondicherry and as Superior of St. Joseph’s School in Cuddalore (1860–1899). When the Diocese of Kumbakonam was carved out of the Archdiocese of Pondicherry on September 1, 1899, Pope Leo XIII appointed Bottero as its first bishop. He was consecrated in Pondicherry on November 30, 1899, and served until his death in Kumbakonam on May 21, 1913.  Fluent in Tamil, he authored several Tamil Catholic works—including lives of the saints, school textbooks, and Our Lady of Lourdes in Tamil—alongside overseeing the Bible translation.",
+      "Ecclesiastical Approval (Imprimatur): Published in Puducherry under an order from Rome with the official approval granted on June 21, 1929 (Imprimatur: + ELIAS JOSEPH, Archiepiscopus, Puducherrii 21 Junii 1929) by Archbishop Élie-Jean-Joseph Morel (எலியாஸ் ஜோசெப்), the Archbishop of Pondicherry.",
+      "Censor Approval (Nihil Obstat): Cleared for publication by Fr. L. Pungier, Censor Deputatus.",
+      "Pairing with Fr. Trincal's Work: Because Bishop Bottero's 1929 Sathiya Vetha Agamam covered the Old Testament (including deuterocanonical books like 1 & 2 Maccabees), it was paired alongside Fr. Jean-Baptiste Trincal's New Testament (ஆண்டவரும் உலக இரட்சகருமான சேசுக்கிறிஸ்து நாதருடைய பரிசுத்த புதிய ஏற்பாடு) to form the complete Catholic Tamil Bible prior to the 1973/1974 and 1995 (Thiruviviliam) revisions. இயேசு என்பதை இவர் \"சேசு\" என்று மூலத்தில் பயன்படுத்தினார். ஆனால் இந்த சத்திய வேத ஆகமம் 1929-இல் \"யேசு\" என்றே பயன்படுத்தப்பட்டுள்ளது.",
+      "Before the 1900s, Tamil Catholics had Fr. Trincal's 1879 New Testament, but they lacked a complete, printed Catholic Old Testament. Bottero's project filled that gap in three stages:",
+      "Stage 1 - 1904: Old Testament — Part 1 (பழைய ஏற்பாட்டின் முதல் பாகம்)  Published under the title Sathiya Vetha Agamam (சத்திய வேத ஆகமம்) in Pondicherry, translated from the Latin Vulgate by a committee of priests under Bishop Bottero's leadership.",
+      "Stage 2 - 1910: Old Testament — Part 2 (பழைய ஏற்பாட்டின் இரண்டாம் பாகம்) Completed the remaining books of the Old Testament (including the deuterocanonical books), giving Tamil Catholics their first complete Old Testament in print.",
+      "Stage 3 - 1929: Revised Complete Old Testament (Published June 21, 1929) Released 16 years after Bottero's death; re-edited and approved with an Imprimatur by Archbishop Élie-Jean-Joseph Morel of Pondicherry.",
+      "1973–1974: Later Linguistic Revision (பரிசுத்த வேதாகமம்) The Tamil Literature Society (தமிழ் இலக்கியக் கழகம்) modernized the Tamil of Bottero's Old Testament and paired it with Fr. Legrand's 1956/1970 New Testament until the 1995 Thiruviviliam replaced both."
+    ],
+    "copyRight": "Public Domain. This version is available in Public Domain.",
+    "additionalInformation": "This version includes cross referrences for many verses across the bible from Genesis till Revelation.",
+    "versification": "vul"
+  },
+  "books": [
+    {
+      "number": 1,
+      "name": "ஆதியாகமம்",
+      "shortName": "ஆதி",
+      "englishName": "Genesis",
+      "chapterCount": 50
+    },
+    {
+      "number": 2,
+      "name": "யாத்திராகமம்",
+      "shortName": "யாத்",
+      "englishName": "Exodus",
+      "chapterCount": 40
+    },
+    {
+      "number": 3,
+      "name": "லேவியராகமம்",
+      "shortName": "லேவி",
+      "englishName": "Leviticus",
+      "chapterCount": 27
+    },
+    {
+      "number": 4,
+      "name": "எண்ணாகமம்",
+      "shortName": "எண்",
+      "englishName": "Numbers",
+      "chapterCount": 36
+    },
+    {
+      "number": 5,
+      "name": "உபாகமம்",
+      "shortName": "உபா",
+      "englishName": "Deuteronomy",
+      "chapterCount": 34
+    },
+    {
+      "number": 6,
+      "name": "ஜோசுவாவின் திருவாகமம்",
+      "shortName": "ஜோசு",
+      "englishName": "Joshua",
+      "chapterCount": 24
+    },
+    {
+      "number": 7,
+      "name": "நியாயாதிபதிகளாகமம்",
+      "shortName": "நியா",
+      "englishName": "Judges",
+      "chapterCount": 21
+    },
+    {
+      "number": 8,
+      "name": "ரூத்தாகமம்",
+      "shortName": "ரூத்",
+      "englishName": "Ruth",
+      "chapterCount": 4
+    },
+    {
+      "number": 9,
+      "name": "அரசராகமம் 1",
+      "shortName": "1 அர",
+      "englishName": "1 Samuel",
+      "chapterCount": 31
+    },
+    {
+      "number": 10,
+      "name": "அரசராகமம் 2",
+      "shortName": "2 அர",
+      "englishName": "2 Samuel",
+      "chapterCount": 24
+    },
+    {
+      "number": 11,
+      "name": "அரசராகமம் 3",
+      "shortName": "3 அர",
+      "englishName": "1 Kings",
+      "chapterCount": 22
+    },
+    {
+      "number": 12,
+      "name": "அரசராகமம் 4",
+      "shortName": "4 அர",
+      "englishName": "2 Kings",
+      "chapterCount": 25
+    },
+    {
+      "number": 13,
+      "name": "நாளாகமம் 1",
+      "shortName": "1 நாளா",
+      "englishName": "1 Chronicles",
+      "chapterCount": 29
+    },
+    {
+      "number": 14,
+      "name": "நாளாகமம் 2",
+      "shortName": "2 நாளா",
+      "englishName": "2 Chronicles",
+      "chapterCount": 36
+    },
+    {
+      "number": 15,
+      "name": "எஸ்திராஸ் ஆகமம் 1",
+      "shortName": "1 எஸ்",
+      "englishName": "Ezra",
+      "chapterCount": 10
+    },
+    {
+      "number": 16,
+      "name": "எஸ்திராஸ் 2 (நேகேமியா)",
+      "shortName": "2 எஸ்",
+      "englishName": "Nehemiah",
+      "chapterCount": 13
+    },
+    {
+      "number": 17,
+      "name": "எஸ்தேர் ஆகமம்",
+      "shortName": "எஸ்தே",
+      "englishName": "Esther",
+      "chapterCount": 16
+    },
+    {
+      "number": 18,
+      "name": "யோபாகமம்",
+      "shortName": "யோபா",
+      "englishName": "Job",
+      "chapterCount": 42
+    },
+    {
+      "number": 19,
+      "name": "சங்கீதங்கள்",
+      "shortName": "சங்",
+      "englishName": "Psalms",
+      "chapterCount": 150
+    },
+    {
+      "number": 20,
+      "name": "பழமொழியாகமம்",
+      "shortName": "பழ",
+      "englishName": "Proverbs",
+      "chapterCount": 31
+    },
+    {
+      "number": 21,
+      "name": "சங்கப் பிரசங்கியாகமம்",
+      "shortName": "சங்கப்",
+      "englishName": "Ecclesiastes",
+      "chapterCount": 12
+    },
+    {
+      "number": 22,
+      "name": "உந்நத சங்கீதம்",
+      "shortName": "உந்",
+      "englishName": "Song of Songs",
+      "chapterCount": 8
+    },
+    {
+      "number": 23,
+      "name": "இசாயாஸ் ஆகமம்",
+      "shortName": "இசா",
+      "englishName": "Isaiah",
+      "chapterCount": 66
+    },
+    {
+      "number": 24,
+      "name": "எரேமியாஸ் ஆகமம்",
+      "shortName": "எரே",
+      "englishName": "Jeremiah",
+      "chapterCount": 52
+    },
+    {
+      "number": 25,
+      "name": "எரேமியாஸ் புலம்பல் ஆகமம்",
+      "shortName": "புல",
+      "englishName": "Lamentations",
+      "chapterCount": 5
+    },
+    {
+      "number": 26,
+      "name": "எசேக்கியேல் ஆகமம்",
+      "shortName": "எசே",
+      "englishName": "Ezekiel",
+      "chapterCount": 48
+    },
+    {
+      "number": 27,
+      "name": "தானியேல் ஆகமம்",
+      "shortName": "தானி",
+      "englishName": "Daniel",
+      "chapterCount": 14
+    },
+    {
+      "number": 28,
+      "name": "ஓசே ஆகமம்",
+      "shortName": "ஓசே",
+      "englishName": "Hosea",
+      "chapterCount": 14
+    },
+    {
+      "number": 29,
+      "name": "யோவேல் ஆகமம்",
+      "shortName": "யோவே",
+      "englishName": "Joel",
+      "chapterCount": 3
+    },
+    {
+      "number": 30,
+      "name": "ஆமோஸ் ஆகமம்",
+      "shortName": "ஆமோ",
+      "englishName": "Amos",
+      "chapterCount": 9
+    },
+    {
+      "number": 31,
+      "name": "அப்தியாஸ் ஆகமம்",
+      "shortName": "அப்",
+      "englishName": "Obadiah",
+      "chapterCount": 1
+    },
+    {
+      "number": 32,
+      "name": "யோனாஸ் ஆகமம்",
+      "shortName": "யோனா",
+      "englishName": "Jonah",
+      "chapterCount": 4
+    },
+    {
+      "number": 33,
+      "name": "மிக்கேயாஸ் ஆகமம்",
+      "shortName": "மிக்",
+      "englishName": "Micah",
+      "chapterCount": 7
+    },
+    {
+      "number": 34,
+      "name": "நாகும் ஆகமம்",
+      "shortName": "நாகு",
+      "englishName": "Nahum",
+      "chapterCount": 3
+    },
+    {
+      "number": 35,
+      "name": "அபாக்கூக் ஆகமம்",
+      "shortName": "அபா",
+      "englishName": "Habakkuk",
+      "chapterCount": 3
+    },
+    {
+      "number": 36,
+      "name": "சொப்போனியாஸ் ஆகமம்",
+      "shortName": "சொப்",
+      "englishName": "Zephaniah",
+      "chapterCount": 3
+    },
+    {
+      "number": 37,
+      "name": "ஆக்ஹே ஆகமம்",
+      "shortName": "ஆக்",
+      "englishName": "Haggai",
+      "chapterCount": 2
+    },
+    {
+      "number": 38,
+      "name": "சக்காரியாஸ் ஆகமம்",
+      "shortName": "சக்",
+      "englishName": "Zechariah",
+      "chapterCount": 14
+    },
+    {
+      "number": 39,
+      "name": "மலாக்கியா ஆகமம்",
+      "shortName": "மல",
+      "englishName": "Malachi",
+      "chapterCount": 4
+    },
+    {
+      "number": 40,
+      "name": "அர்ச். மத்தேயு சுவிசேஷம்",
+      "shortName": "மத்",
+      "englishName": "Matthew",
+      "chapterCount": 28
+    },
+    {
+      "number": 41,
+      "name": "அர்ச். மாற்கு சுவிசேஷம்",
+      "shortName": "மாற்",
+      "englishName": "Mark",
+      "chapterCount": 16
+    },
+    {
+      "number": 42,
+      "name": "அர்ச். லூக்காஸ் சுவிசேஷம்",
+      "shortName": "லூக்",
+      "englishName": "Luke",
+      "chapterCount": 24
+    },
+    {
+      "number": 43,
+      "name": "அர்ச். அருளப்பர் சுவிசேஷம்",
+      "shortName": "அரு",
+      "englishName": "John",
+      "chapterCount": 21
+    },
+    {
+      "number": 44,
+      "name": "அப்போஸ்தலருடைய நடபடிகள்",
+      "shortName": "அப்போ",
+      "englishName": "Acts of the Apostles",
+      "chapterCount": 28
+    },
+    {
+      "number": 45,
+      "name": "உரோமாபுரியார் 1",
+      "shortName": "உரோ",
+      "englishName": "Romans",
+      "chapterCount": 16
+    },
+    {
+      "number": 46,
+      "name": "கொரிந்தியர் 1",
+      "shortName": "1 கொரி",
+      "englishName": "1 Corinthians",
+      "chapterCount": 16
+    },
+    {
+      "number": 47,
+      "name": "கொரிந்தியர் 2",
+      "shortName": "2 கொரி",
+      "englishName": "2 Corinthians",
+      "chapterCount": 13
+    },
+    {
+      "number": 48,
+      "name": "கலாத்தியர்",
+      "shortName": "கலா",
+      "englishName": "Galatians",
+      "chapterCount": 6
+    },
+    {
+      "number": 49,
+      "name": "எபேசியர்",
+      "shortName": "எபே",
+      "englishName": "Ephesians",
+      "chapterCount": 6
+    },
+    {
+      "number": 50,
+      "name": "பிலிப்பியர்",
+      "shortName": "பிலி",
+      "englishName": "Philippians",
+      "chapterCount": 4
+    },
+    {
+      "number": 51,
+      "name": "கொலோசியர்",
+      "shortName": "கொலோ",
+      "englishName": "Colossians",
+      "chapterCount": 4
+    },
+    {
+      "number": 52,
+      "name": "தெசலோனிக்கேயர் 1",
+      "shortName": "1 தெச",
+      "englishName": "1 Thessalonians",
+      "chapterCount": 5
+    },
+    {
+      "number": 53,
+      "name": "தெசலோனிக்கேயர் 2",
+      "shortName": "2 தெச",
+      "englishName": "2 Thessalonians",
+      "chapterCount": 3
+    },
+    {
+      "number": 54,
+      "name": "தீமோத்தேயு 1",
+      "shortName": "1 தீமோ",
+      "englishName": "1 Timothy",
+      "chapterCount": 6
+    },
+    {
+      "number": 55,
+      "name": "தீமோத்தேயு 2",
+      "shortName": "2 தீமோ",
+      "englishName": "2 Timothy",
+      "chapterCount": 4
+    },
+    {
+      "number": 56,
+      "name": "தீத்துவுக்கு எழுதிய நிருபம்",
+      "shortName": "தீத்",
+      "englishName": "Titus",
+      "chapterCount": 3
+    },
+    {
+      "number": 57,
+      "name": "பிலமோனுக்கு எழுதிய நிருபம்",
+      "shortName": "பிலே",
+      "englishName": "Philemon",
+      "chapterCount": 1
+    },
+    {
+      "number": 58,
+      "name": "எபிரேயருக்கு எழுதிய நிருபம்",
+      "shortName": "எபி",
+      "englishName": "Hebrews",
+      "chapterCount": 13
+    },
+    {
+      "number": 59,
+      "name": "இயாகப்பர் பொது நிருபம்",
+      "shortName": "யாக்",
+      "englishName": "James",
+      "chapterCount": 5
+    },
+    {
+      "number": 60,
+      "name": "இராயப்பர் பொது நிருபம் 1",
+      "shortName": "1 இரா",
+      "englishName": "1 Peter",
+      "chapterCount": 5
+    },
+    {
+      "number": 61,
+      "name": "இராயப்பர் பொது நிருபம் 2",
+      "shortName": "2 இரா",
+      "englishName": "2 Peter",
+      "chapterCount": 3
+    },
+    {
+      "number": 62,
+      "name": "அருளப்பர் முதல் நிருபம்",
+      "shortName": "1 அரு",
+      "englishName": "1 John",
+      "chapterCount": 5
+    },
+    {
+      "number": 63,
+      "name": "அருளப்பர் 2-ம் நிருபம்",
+      "shortName": "2 அரு",
+      "englishName": "2 John",
+      "chapterCount": 1
+    },
+    {
+      "number": 64,
+      "name": "அருளப்பர் 3-ம் நிருபம்",
+      "shortName": "3 அரு",
+      "englishName": "3 John",
+      "chapterCount": 1
+    },
+    {
+      "number": 65,
+      "name": "யூதா எழுதிய நிருபம்",
+      "shortName": "யூதா",
+      "englishName": "Jude",
+      "chapterCount": 1
+    },
+    {
+      "number": 66,
+      "name": "காட்சியாகமம்",
+      "shortName": "காட்",
+      "englishName": "Revelation",
+      "chapterCount": 22
+    },
+    {
+      "number": 67,
+      "name": "தோபியாஸ் ஆகமம்",
+      "shortName": "தோபி",
+      "englishName": "Tobit",
+      "chapterCount": 14
+    },
+    {
+      "number": 68,
+      "name": "யூதித் ஆகமம்",
+      "shortName": "யூதி",
+      "englishName": "Judith",
+      "chapterCount": 16
+    },
+    {
+      "number": 69,
+      "name": "ஞானாகமம்",
+      "shortName": "ஞான",
+      "englishName": "Wisdom",
+      "chapterCount": 19
+    },
+    {
+      "number": 70,
+      "name": "சர்வப்பிரசங்கி ஆகமம்",
+      "shortName": "சர்வ",
+      "englishName": "Sirach",
+      "chapterCount": 51
+    },
+    {
+      "number": 71,
+      "name": "பாரூக் ஆகமம்",
+      "shortName": "பாரூ",
+      "englishName": "Baruch",
+      "chapterCount": 6
+    },
+    {
+      "number": 72,
+      "name": "மக்காபே ஆகமம் 1",
+      "shortName": "1 மக்",
+      "englishName": "1 Maccabees",
+      "chapterCount": 16
+    },
+    {
+      "number": 73,
+      "name": "மக்காபே ஆகமம் 2",
+      "shortName": "2 மக்",
+      "englishName": "2 Maccabees",
+      "chapterCount": 15
+    }
+  ]
+}

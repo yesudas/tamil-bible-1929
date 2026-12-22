@@ -1,0 +1,49 @@
+{
+  "name": "சத்திய வேத ஆகமம் 1929 | Satthiya Veda Aagamam 1929",
+  "short_name": "TSVA1929",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffdf8",
+  "theme_color": "#8a4b08",
+  "lang": "ta",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "images/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Continue reading",
+      "url": "index.html"
+    },
+    {
+      "name": "Verse of the day",
+      "url": "contents.html#votd"
+    },
+    {
+      "name": "Today's reading",
+      "url": "contents.html#plan"
+    },
+    {
+      "name": "Bookmarks and notes",
+      "url": "contents.html#my"
+    }
+  ]
+}

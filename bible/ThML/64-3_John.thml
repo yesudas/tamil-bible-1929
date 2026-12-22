@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ThML PUBLIC "-//CCEL//DTD ThML 1.04//EN"
+  "http://www.ccel.org/ThML/ThML1.04.dtd">
+<ThML>
+  <ThML.head>
+    <electronicEdInfo>
+      <title>சத்திய வேத ஆகமம் 1929 | Satthiya Veda Aagamam 1929</title>
+      <creator role="translator">Source Text: Translated into Tamil from the Sixto-Clementine Latin Vulgate (revised under Pope Sixtus V and promulgated by Pope Clement VIII) by several Catholic priests (பல குருக்களால்). Reviser / Editor: Revised and edited by Bishop Bottero (கும்பகோணம் மேற்றிராணியாராகிய மிக.வந். பொத்தேரோ ஆண்டவரவர்கள்), the Bishop of Kumbakonam. Bishop Hugues-Madelain Bottero, M.E.P. (1837–1913) was a French missionary priest and the first Bishop of Kumbakonam, who led the first complete Catholic translation of the Old Testament into Tamil, published in two parts in 1904 and 1910 before being revised into the 1929 edition. Born on January 20, 1837, in Chambéry, Savoy (France), he studied Greek, Latin, philosophy at the National College of Chambéry, and law at the University of Turin before joining the Paris Foreign Missions Society (M.E.P.) on May 8, 1856. Ordained a priest in December 1859, he arrived in India in 1860 and spent nearly four decades serving in Pondicherry and as Superior of St. Joseph’s School in Cuddalore (1860–1899). When the Diocese of Kumbakonam was carved out of the Archdiocese of Pondicherry on September 1, 1899, Pope Leo XIII appointed Bottero as its first bishop. He was consecrated in Pondicherry on November 30, 1899, and served until his death in Kumbakonam on May 21, 1913. Fluent in Tamil, he authored several Tamil Catholic works—including lives of the saints, school textbooks, and Our Lady of Lourdes in Tamil—alongside overseeing the Bible translation. Ecclesiastical Approval (Imprimatur): Published in Puducherry under an order from Rome with the official approval granted on June 21, 1929 (Imprimatur: + ELIAS JOSEPH, Archiepiscopus, Puducherrii 21 Junii 1929) by Archbishop Élie-Jean-Joseph Morel (எலியாஸ் ஜோசெப்), the Archbishop of Pondicherry. Censor Approval (Nihil Obstat): Cleared for publication by Fr. L. Pungier, Censor Deputatus. Pairing with Fr. Trincal's Work: Because Bishop Bottero's 1929 Sathiya Vetha Agamam covered the Old Testament (including deuterocanonical books like 1 &amp; 2 Maccabees), it was paired alongside Fr. Jean-Baptiste Trincal's New Testament (ஆண்டவரும் உலக இரட்சகருமான சேசுக்கிறிஸ்து நாதருடைய பரிசுத்த புதிய ஏற்பாடு) to form the complete Catholic Tamil Bible prior to the 1973/1974 and 1995 (Thiruviviliam) revisions. இயேசு என்பதை இவர் "சேசு" என்று மூலத்தில் பயன்படுத்தினார். ஆனால் இந்த சத்திய வேத ஆகமம் 1929-இல் "யேசு" என்றே பயன்படுத்தப்பட்டுள்ளது. Before the 1900s, Tamil Catholics had Fr. Trincal's 1879 New Testament, but they lacked a complete, printed Catholic Old Testament. Bottero's project filled that gap in three stages: Stage 1 - 1904: Old Testament — Part 1 (பழைய ஏற்பாட்டின் முதல் பாகம்) Published under the title Sathiya Vetha Agamam (சத்திய வேத ஆகமம்) in Pondicherry, translated from the Latin Vulgate by a committee of priests under Bishop Bottero's leadership. Stage 2 - 1910: Old Testament — Part 2 (பழைய ஏற்பாட்டின் இரண்டாம் பாகம்) Completed the remaining books of the Old Testament (including the deuterocanonical books), giving Tamil Catholics their first complete Old Testament in print. Stage 3 - 1929: Revised Complete Old Testament (Published June 21, 1929) Released 16 years after Bottero's death; re-edited and approved with an Imprimatur by Archbishop Élie-Jean-Joseph Morel of Pondicherry. 1973–1974: Later Linguistic Revision (பரிசுத்த வேதாகமம்) The Tamil Literature Society (தமிழ் இலக்கியக் கழகம்) modernized the Tamil of Bottero's Old Testament and paired it with Fr. Legrand's 1956/1970 New Testament until the 1995 Thiruviviliam replaced both.</creator>
+      <publisher>Published in Puducherry by Archbishop Élie-Jean-Joseph Morel (எலியாஸ் ஜோசெப்), the Archbishop of Pondicherry</publisher>
+      <subject>Bible</subject>
+      <description>சத்திய வேத ஆகமம் 1929</description>
+      <date>21 June 1929</date>
+      <type>Text</type>
+      <format>ThML</format>
+      <identifier>TSVA1929</identifier>
+      <language>ta</language>
+      <rights>Public Domain. This version is available in Public Domain.</rights>
+      <source>Converted using Bible Converter https://github.com/yesudas/bible-converter-python</source>
+    </electronicEdInfo>
+    <revisionHistory>
+      <revision date="2026-12-22">
+        <description>Created using Bible Converter https://github.com/yesudas/bible-converter-python</description>
+      </revision>
+    </revisionHistory>
+  </ThML.head>
+  <ThML.body>
+    <div1 type="book" id="3John">
+      <head>அருளப்பர் 3-ம் நிருபம்</head>
+      <div2 type="chapter" n="1" id="3John.1">
+        <head>அருளப்பர் 3-ம் நிருபம் 1</head>
+        <scripRef passage="3John.1.1"><sup>1</sup> மூத்தோனாகிய நான் மெய்யாகவே சிநேகிக்கிற மிகவும் பிரியமான காயு என்பவனுக்கு எழுதுவது:</scripRef>
+        <scripRef passage="3John.1.2"><sup>2</sup> எனக்கு மிகவும் பிரியமுள்ளவனே, உன் ஆத்துமம் நன்றாய் வாழ்ந்திருப்பதுபோல், நீ எல்லாவற்றிலும் வாழ்ந்து சுகமாயிருக்கும்படிக்குப் பிரார்த்திக்கிறேன்.</scripRef>
+        <scripRef passage="3John.1.3"><sup>3</sup> சகோதரர் வந்து, நீ சத்தியத்தில் நடக்கிறாயென்று உன்னுடைய உண்மையைக் குறித்துச் சாட்சி கொடுத்ததினால், மிகவும் சந்தோஷப்பட்டேன்.</scripRef>
+        <scripRef passage="3John.1.4"><sup>4</sup> என் பிள்ளைகள் சத்தியத்திலே நடக்கிறார்கள் என்று நான் கேள்விப் படுகிறதைவிட அதிகமான சந்தோஷம் எனக்கு வேறே இல்லை.</scripRef>
+        <scripRef passage="3John.1.5"><sup>5</sup> எனக்கு மிகவும் அன்பனே, நீ சகோதரர்களுக்கும் விசேஷமாய் அந்நியர்களுக்கும் செய்கிற யாவற்றையும் பிரமாணிக்கமாய்ச் செய்கிறாய்.</scripRef>
+        <scripRef passage="3John.1.6"><sup>6</sup> அவர்கள் உன்னுடைய சிநேகத்தைக் குறித்துச் சபைக்கு முன்பாகச் சாட்சி சொன்னார்கள். நீயும் அவர்களைத் தேவசமுகத்துக்கு ஏற்கையான படி வழிவிட்டு அனுப்புவது நலமாயிருக்கும்.</scripRef>
+        <scripRef passage="3John.1.7"><sup>7</sup> ஏனெனில், அவர்கள் புறஜாதியார்களிடத்தில் ஒன்றும் வாங்காமல், அவருடைய நாமத்தினிமித்தம் பயணப்பட்டார்கள்.</scripRef>
+        <scripRef passage="3John.1.8"><sup>8</sup> ஆகையால் நாம் சத்தியத்திற்கு உடன்வேலையாட்களாய்இருக்கும்படி அப்படிப்பட்டவர்களை ஏற்றுக்கொள்ளுவது நமது கடமை.</scripRef>
+        <scripRef passage="3John.1.9"><sup>9</sup> நான் ஒருவேளை சபைக்கு எழுதியிருப்பேன். ஆனாலும் அவர்களில் முதன்மையாயிருக்க விரும்புகிற தியோத்திரப்பன் எங்களை ஏற்றுக்கொள்ளவில்லை.</scripRef>
+        <scripRef passage="3John.1.10"><sup>10</sup> ஆகையால் நான் வந்தால், துர்ச்சன வார்த்தைகளால் அவன் எங்களுக்கு விரோதமாய்ப் பிதற்றி, செய்துவருகிற கிரியைகளைப்பற்றிக் கண்டிப்பேன். அவன் அப்படிச் செய் வதும் போதாதென்றாற்போல், தானே சகோதரர்களை ஏற்றுக்கொள்ளாம லிருப்பதுமன்றி, ஏற்றுக்கொள்ளுகிற வர்களையும் தடுத்து, அவர்களைச் சபைக்குப் புறம்பாக்குகிறான்.</scripRef>
+        <scripRef passage="3John.1.11"><sup>11</sup> எனக்கு மிக அன்பனே, நீ தின்மையைப் பின்பற்றாமல், நன்மையைப் பின்பற்று. நன்மையைச் செய்கிறவன் சர்வேசுரனிடத்திலிருந்து வருகிறான். தின்மையைச் செய்கிறவன் சர்வேசுரனைக் காணாதவன்.</scripRef>
+        <scripRef passage="3John.1.12"><sup>12</sup> தெமேத்திரியு எல்லோராலும் நற்சாட்சியம் பெற்றிருக்கிறதுமன்றி, சத்தியத்தாலும் நற்சாட்சியம் பெற்றிருக்கிறான். நாங்களும் சாட்சியம் கொடுக்கிறோம். எங்கள் சாட்சியம் உண்மை என்பது உனக்குத் தெரியும்.</scripRef>
+        <scripRef passage="3John.1.13"><sup>13</sup> நான் உனக்கு எழுதவேண்டிய காரியங்கள் அநேகமுண்டு. ஆனால், மையினாலும் இறகினாலும் எழுத எனக்கு மனமில்லை.</scripRef>
+        <scripRef passage="3John.1.14"><sup>14</sup> சீக்கிரத்தில் உன்னைக் காண்பேன் என்று நம்புகிறேன். அப்பொழுது முகமுகமாய்ப் பேசிக்கொள்வோம். உனக்குச் சமாதானம் உண்டாவதாக. சிநேகிதர் உனக்கு மங்களம் சொல்லுகிறார்கள். நீயும் சிநேகிதர்களுக்குப் பெயர்பெயராக மங்களம் சொல்லுவாயாக.</scripRef>
+      </div2>
+    </div1>
+  </ThML.body>
+</ThML>

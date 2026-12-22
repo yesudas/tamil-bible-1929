@@ -1,0 +1,1039 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ThML PUBLIC "-//CCEL//DTD ThML 1.04//EN"
+  "http://www.ccel.org/ThML/ThML1.04.dtd">
+<ThML>
+  <ThML.head>
+    <electronicEdInfo>
+      <title>சத்திய வேத ஆகமம் 1929 | Satthiya Veda Aagamam 1929</title>
+      <creator role="translator">Source Text: Translated into Tamil from the Sixto-Clementine Latin Vulgate (revised under Pope Sixtus V and promulgated by Pope Clement VIII) by several Catholic priests (பல குருக்களால்). Reviser / Editor: Revised and edited by Bishop Bottero (கும்பகோணம் மேற்றிராணியாராகிய மிக.வந். பொத்தேரோ ஆண்டவரவர்கள்), the Bishop of Kumbakonam. Bishop Hugues-Madelain Bottero, M.E.P. (1837–1913) was a French missionary priest and the first Bishop of Kumbakonam, who led the first complete Catholic translation of the Old Testament into Tamil, published in two parts in 1904 and 1910 before being revised into the 1929 edition. Born on January 20, 1837, in Chambéry, Savoy (France), he studied Greek, Latin, philosophy at the National College of Chambéry, and law at the University of Turin before joining the Paris Foreign Missions Society (M.E.P.) on May 8, 1856. Ordained a priest in December 1859, he arrived in India in 1860 and spent nearly four decades serving in Pondicherry and as Superior of St. Joseph’s School in Cuddalore (1860–1899). When the Diocese of Kumbakonam was carved out of the Archdiocese of Pondicherry on September 1, 1899, Pope Leo XIII appointed Bottero as its first bishop. He was consecrated in Pondicherry on November 30, 1899, and served until his death in Kumbakonam on May 21, 1913. Fluent in Tamil, he authored several Tamil Catholic works—including lives of the saints, school textbooks, and Our Lady of Lourdes in Tamil—alongside overseeing the Bible translation. Ecclesiastical Approval (Imprimatur): Published in Puducherry under an order from Rome with the official approval granted on June 21, 1929 (Imprimatur: + ELIAS JOSEPH, Archiepiscopus, Puducherrii 21 Junii 1929) by Archbishop Élie-Jean-Joseph Morel (எலியாஸ் ஜோசெப்), the Archbishop of Pondicherry. Censor Approval (Nihil Obstat): Cleared for publication by Fr. L. Pungier, Censor Deputatus. Pairing with Fr. Trincal's Work: Because Bishop Bottero's 1929 Sathiya Vetha Agamam covered the Old Testament (including deuterocanonical books like 1 &amp; 2 Maccabees), it was paired alongside Fr. Jean-Baptiste Trincal's New Testament (ஆண்டவரும் உலக இரட்சகருமான சேசுக்கிறிஸ்து நாதருடைய பரிசுத்த புதிய ஏற்பாடு) to form the complete Catholic Tamil Bible prior to the 1973/1974 and 1995 (Thiruviviliam) revisions. இயேசு என்பதை இவர் "சேசு" என்று மூலத்தில் பயன்படுத்தினார். ஆனால் இந்த சத்திய வேத ஆகமம் 1929-இல் "யேசு" என்றே பயன்படுத்தப்பட்டுள்ளது. Before the 1900s, Tamil Catholics had Fr. Trincal's 1879 New Testament, but they lacked a complete, printed Catholic Old Testament. Bottero's project filled that gap in three stages: Stage 1 - 1904: Old Testament — Part 1 (பழைய ஏற்பாட்டின் முதல் பாகம்) Published under the title Sathiya Vetha Agamam (சத்திய வேத ஆகமம்) in Pondicherry, translated from the Latin Vulgate by a committee of priests under Bishop Bottero's leadership. Stage 2 - 1910: Old Testament — Part 2 (பழைய ஏற்பாட்டின் இரண்டாம் பாகம்) Completed the remaining books of the Old Testament (including the deuterocanonical books), giving Tamil Catholics their first complete Old Testament in print. Stage 3 - 1929: Revised Complete Old Testament (Published June 21, 1929) Released 16 years after Bottero's death; re-edited and approved with an Imprimatur by Archbishop Élie-Jean-Joseph Morel of Pondicherry. 1973–1974: Later Linguistic Revision (பரிசுத்த வேதாகமம்) The Tamil Literature Society (தமிழ் இலக்கியக் கழகம்) modernized the Tamil of Bottero's Old Testament and paired it with Fr. Legrand's 1956/1970 New Testament until the 1995 Thiruviviliam replaced both.</creator>
+      <publisher>Published in Puducherry by Archbishop Élie-Jean-Joseph Morel (எலியாஸ் ஜோசெப்), the Archbishop of Pondicherry</publisher>
+      <subject>Bible</subject>
+      <description>சத்திய வேத ஆகமம் 1929</description>
+      <date>21 June 1929</date>
+      <type>Text</type>
+      <format>ThML</format>
+      <identifier>TSVA1929</identifier>
+      <language>ta</language>
+      <rights>Public Domain. This version is available in Public Domain.</rights>
+      <source>Converted using Bible Converter https://github.com/yesudas/bible-converter-python</source>
+    </electronicEdInfo>
+    <revisionHistory>
+      <revision date="2026-12-22">
+        <description>Created using Bible Converter https://github.com/yesudas/bible-converter-python</description>
+      </revision>
+    </revisionHistory>
+  </ThML.head>
+  <ThML.body>
+    <div1 type="book" id="Prov">
+      <head>பழமொழியாகமம்</head>
+      <div2 type="chapter" n="1" id="Prov.1">
+        <head>பழமொழியாகமம் 1</head>
+        <scripRef passage="Prov.1.1"><sup>1</sup> இஸ்ராயேலின் அரசனுந் தாவீதின் குமாரனுமான சலோமோனின் உவமைகள்.</scripRef>
+        <scripRef passage="Prov.1.2"><sup>2</sup> ஞானத்தையும் ஒழுக்கத்தையும் அறியவும்,</scripRef>
+        <scripRef passage="Prov.1.3"><sup>3</sup> விமரிசையின் வார்த்தைகளைக் கண்டுபிடிக்கவும், சாஸ்திரத்தையும், அறிவையுந் தரவும் (உதவும்).</scripRef>
+        <scripRef passage="Prov.1.4"><sup>4</sup> பாலகர்களுக்குச் சூட்சத்தையும், வாலனுக்குச் சாஸ்திரத்தையும், அறிவையுந் தரவும் (உதவும்).</scripRef>
+        <scripRef passage="Prov.1.5"><sup>5</sup> ஞானவான் கேட்டு மிக ஞானி யாவான்; அறிவுடையோனும் ஆளுகையைக் கைக்கொள்ளுவான்.</scripRef>
+        <scripRef passage="Prov.1.6"><sup>6</sup> அவன் உவமையையும், வியாக் கியானத்தையும், ஞானிகளுடைய வார்த்தைகளையும், அவர்களுடைய மறை சொற்களையும் அவதானித் தறிவான்.</scripRef>
+        <scripRef passage="Prov.1.7"><sup>7</sup> தேவ பயமே ஞானத்தின் ஆதி யாம்; மதியீனர் ஞானத்தையும், போதனையையும் புறக்கணிக்கிறார்கள்.<note type="crossReference">சங்.110:10; சர்வ.1:16</note></scripRef>
+        <scripRef passage="Prov.1.8"><sup>8</sup> என் மகனே! உன் பிதாவின் போதனையைக் கேள்; உன் மாதாவின் கட்டளையைக் கைவிடாதே.</scripRef>
+        <scripRef passage="Prov.1.9"><sup>9</sup> (அது) உன் பிதாவின் போதனை னையைக் கேள்; உன் சரப்பளியையும் போலிருக்கும்.</scripRef>
+        <scripRef passage="Prov.1.10"><sup>10</sup> என் மகனே! பாவிகள் (புகழ்ந்து) ஏமாற்றப் பார்த்தாலும் நீ அவர்களுக்கு இணங்காதே.</scripRef>
+        <scripRef passage="Prov.1.11"><sup>11</sup> அவர்கள் சொல்வதாவது; எங்களுடன் வா; தந்திரமாகிய இரத்தம் சிந்துவோம், குற்றமற்றவனுக்கு விரோதமாய்க் கண்ணி மறைத்து வைப்போம்.</scripRef>
+        <scripRef passage="Prov.1.12"><sup>12</sup> குழியில் இறங்கினவனை நரக பாதாளம் (விழுங்குவது) போல் அவனைச் சீவனுடன் ஒன்றாய் விழுங்கி விடுவோம்.</scripRef>
+        <scripRef passage="Prov.1.13"><sup>13</sup> அவனது ஏராளமானதும் விலை பெற முடியாததுமான சொத்தும், உடைமையும் எங்களுடையதாகும்; அவைகளால் எங்கள் வீடுகள் நிரம்பும். (ஆதலால்)</scripRef>
+        <scripRef passage="Prov.1.14"><sup>14</sup> நீயும் எங்களுடன் பங்குக்கு நில்; நம் அனைவருடைய பை ஒன்றா யிருக்கட்டும் (என்றாலும்,)</scripRef>
+        <scripRef passage="Prov.1.15"><sup>15</sup> என் மகனே! நீ அவர்களோடு நடவாமல், அவர்களுடைய வழிகளில் நின்று உன் பாதத்தை விலக்கு.</scripRef>
+        <scripRef passage="Prov.1.16"><sup>16</sup> ஏனெனில், அவர்களுடைய கால்கள் தின்மைக்கோடி இரத்தத்தைச் சிந்தத் தீவிரிக்கின்றன.<note type="crossReference">இசை. 59:7</note></scripRef>
+        <scripRef passage="Prov.1.17"><sup>17</sup> ஆனால் இறகுடைய பட்சிகளின் கண்முன் வலை விரிப்பது வியர்த்தமாமே.</scripRef>
+        <scripRef passage="Prov.1.18"><sup>18</sup> அவர்கள் தங்கள் உதிரத்துக்கே பதிவிடை வைக்கிறார்களன்றியே, தங்களான்மாவுக்கு விரோதமாய் வஞ்சனையையும் ஏற்படுத்துகிறார்கள்.</scripRef>
+        <scripRef passage="Prov.1.19"><sup>19</sup> எல்லாப் பேராசைக்காரருடைய வழிகள் அவ்விதமானவை; அதுகள் பொருளாசை யுடையவர்களின் ஆண்மாக்களைக் கவருகின்றன.</scripRef>
+        <scripRef passage="Prov.1.20"><sup>20</sup> ஞானம் வெளியில் பிரசங்கிக்கின்றது. தெருக்களில் தன் தொனியை இடுகின்றது.</scripRef>
+        <scripRef passage="Prov.1.21"><sup>21</sup> அது ஜன சமுதாயத் தலையில் கூவுகின்றது; நகரத்தின் வாசல்களில் தன் வசனங்களைப் பிரசித்தப்படுத்தி உரைப்பதாவது:</scripRef>
+        <scripRef passage="Prov.1.22"><sup>22</sup> பாலகர்களே, எதுவரைக்கும் பாலத்துவத்தை நேசிப்பீர்கள்? மதியீனர் எதுவரைக்குந் தங்களுக்குக் கேடானவைகளை ஆசிப்பார்கள்! அவிவேகிகள் எதுவரைக்கும் அறிவைப் பகைத்துமிருப்பார்கள்?</scripRef>
+        <scripRef passage="Prov.1.23"><sup>23</sup> என் கண்டனை வார்த்தைகளைக் கேட்டுத் திரும்புங்கள்; இதோ என் (ஏவுதலை) உங்களுக்குத் தோற்று விப்பேன்; என் வார்த்தைகளையும் உங்களுக்குக் காண்பிப்பேன்.</scripRef>
+        <scripRef passage="Prov.1.24"><sup>24</sup> நான் கூப்பிட்டேன், நீங்கள் கேட்கமாட்டோமென மறுத்தீர்கள்; நான் என் கரத்தை நீட்டினேன், அதை உற்றுப் பார்த்தவனுமில்லை.<note type="crossReference">இசை. 75:12; 66:4; எரே. 7:13</note></scripRef>
+        <scripRef passage="Prov.1.25"><sup>25</sup> நீங்கள் என் ஆலோசனை அனைத்தையும் இகழ்ந்தீர்கள்; என் கண்டனைகளையுங் கைவிட்டு விட்டீர்கள்.</scripRef>
+        <scripRef passage="Prov.1.26"><sup>26</sup> நீங்கள் மரணத் தருவாயி லிருக்கிறபோது நான் நகைப்பேன்; நீங்கள் (அதற்கு) பயந்திருக்கிறீர்கள்; அது உங்களுக்கு நேரிடுகையில் உங்களைக் கேலி செய்வேன்.</scripRef>
+        <scripRef passage="Prov.1.27"><sup>27</sup> சடுதி ஆபத்து உங்கள்மேல் விழுகையில், புயலைப்போல் சாவு தாக்குகையில் உபத்திரவமும், துன்பமும் உங்கள்மீது வருகையில்.</scripRef>
+        <scripRef passage="Prov.1.28"><sup>28</sup> அப்போது என்னைக் கூவி அழைப்பீர்கள், நானுங் கேளேன்; அதிகாலையில் எழுந்திருப்பார்கள், என்னைக் காணவுமாட்டார்கள்.</scripRef>
+        <scripRef passage="Prov.1.29"><sup>29</sup> ஏனெனில், அவர்கள் போதகத்தை மிகப் பகைத்தார்களன்றியே தேவ பயத்தையுங் கைக்கொண்டார் களில்லை.</scripRef>
+        <scripRef passage="Prov.1.30"><sup>30</sup> என் ஆலோசனைக்கு அமை யாததுமன்றி, என் கண்டனையனைத்தையும் புறக்கணித்தும் விட்டார்கள்.</scripRef>
+        <scripRef passage="Prov.1.31"><sup>31</sup> ஆனதினிமித்தம் அவர்கள் தங்கள் நடத்தையின் பலனை அடைவார்கள்; தங்களுடைய ஆலோசனைகளில் திருப்தியடைவார்கள்.</scripRef>
+        <scripRef passage="Prov.1.32"><sup>32</sup> பாலரின் அரோசிகம் அவர்களைக் கொல்லும்; மதியீனரின் செல் வாக்கு அவர்களை நாசமாக்கும்.</scripRef>
+        <scripRef passage="Prov.1.33"><sup>33</sup> ஆனால் எனக்குச் செவி கொடுத்திருப்பவன் எவனோ அவன் பயமின்றி இளைப்பாறுவான்; தீயவைகளில் அச்சமற்றவனாய்ச் சம்பிரமத்தைச் சுகித்துமிருப்பான்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="2" id="Prov.2">
+        <head>பழமொழியாகமம் 2</head>
+        <scripRef passage="Prov.2.1"><sup>1</sup> என் மகனே! என் வாக்கியங்களைச் சுவீகரித்துக்கொண்டு, என் கற்பனைகளை உன்னகத்து மறைத்து வைப்பாயானால் (பயனடைவாய்).</scripRef>
+        <scripRef passage="Prov.2.2"><sup>2</sup> உன் செவியானது ஞானத்தைக் கேட்கும்படியாகவும், உன் இருதயமானது விவேகத்தை அறியும்படி யாகவுஞ் சாய்ப்பாயாக!</scripRef>
+        <scripRef passage="Prov.2.3"><sup>3</sup> ஏனெனில், ஞானத்தைக் கெஞ்சி மன்றாடி, உன் இருதயத்தை விவேகத் துக்குச் சாய்ப்பாயானால்.</scripRef>
+        <scripRef passage="Prov.2.4"><sup>4</sup> பணத்தைப்போல் அதைத் தேடி, பொக்கிஷத்தைப்போல் அதை வெட்டி எடுப்பாயானால்,</scripRef>
+        <scripRef passage="Prov.2.5"><sup>5</sup> அப்போது நீ தேவ பயத்தை உணருவாய்; சர்வேசுரனுடைய போதகத்தையும் கண்டுபிடிப்பாய்.</scripRef>
+        <scripRef passage="Prov.2.6"><sup>6</sup> ஏனென்றால், ஞானத்தை தரு கிறவர் ஆண்டவர் தாமே; அவருடைய வாயினின்றே விவேகமுஞ் சாஸ்திரமும் புறப்படுகின்றது.</scripRef>
+        <scripRef passage="Prov.2.7"><sup>7</sup> அவர் நேர்மையுடையோரின் இரட்சிப்பைக் காப்பாற்றுகிறார்; எதார்த்தமாய் நடக்கிறவர்களையும் ஆதரிக்கிறார்.</scripRef>
+        <scripRef passage="Prov.2.8"><sup>8</sup> நீதியின் வழிகளிலும், மாசற்ற வரின் மார்க்கங்களின் அவர்களை ஸ்திரப்படுத்துவார்.</scripRef>
+        <scripRef passage="Prov.2.9"><sup>9</sup> நீ அப்போதுமல்லோ நீதியையும், நியாயத்தையும், நேர்மையையும், நன்னெறியனைத்தையுங் கண்டுபிடிப்பாய்.</scripRef>
+        <scripRef passage="Prov.2.10"><sup>10</sup> ஞானம் உன் மனத்திற்குள் நுழைந்து, தேவ போதகம் உன் ஆத்துமத்துக்குப் பிரியப்படுமானால்,</scripRef>
+        <scripRef passage="Prov.2.11"><sup>11</sup> ஆலோசனை உன்னை ஆதரிக்கும், விமரிசை உன்னைக் காக்கும்.</scripRef>
+        <scripRef passage="Prov.2.12"><sup>12</sup> அதனால் தீயவழியினின்றும், அக்கிரமங்களைப் பேசுகிற மனிதர் களினின்றும் நீ இரட்சிக்கப்படு வாய்.</scripRef>
+        <scripRef passage="Prov.2.13"><sup>13</sup> இவர்கள் செவ்வழியை விட்டு அந்தகார மார்க்கங்களில் உலாவுகிறார்கள்;</scripRef>
+        <scripRef passage="Prov.2.14"><sup>14</sup> தீமைசெய்யுங்கால் சந்தோ ஷிக்கிறார்கள்; மிக துஷ்ட கிரியைகளில் அக்களித்துக்கொண்டிருக்கிறார்கள்;</scripRef>
+        <scripRef passage="Prov.2.15"><sup>15</sup> இவர்களுடைய வழிகள் தீயவையும், இவர்களுடைய பாதச்சுவடுகள் அவமானமானவையுமாயிருக் கின்றன.</scripRef>
+        <scripRef passage="Prov.2.16"><sup>16</sup> நீயோ (ஞானத்தைப் பெற்று) பிற ஸ்திரீயினின்றும், இனிய சொற்களைப் பகருகிற அந்நிய ஸ்திரீயினின்றும் தப்பித்துக்கொள்வாய்.</scripRef>
+        <scripRef passage="Prov.2.17"><sup>17</sup> அவ்வித மாதர் தங்கள் பாலியத்தின் காவலனைக் கைநெகிழ்ந்தார்கள்.</scripRef>
+        <scripRef passage="Prov.2.18"><sup>18</sup> தங்கள் தேவனுடன் செய்த உடன்படிக்கையையும் மறந்துவிட்டார்கள்; ஆகையால் அவர்களுடைய வீடு மரணத்தைத் தரும். அவர்களுடைய காலடிகள் பாதாளங் களுக்குக் கூட்டிக்கொண்டு போம்.</scripRef>
+        <scripRef passage="Prov.2.19"><sup>19</sup> அவர்களிடம் நுழைகின்ற அனைவருந் திரும்பமாட்டார்களன் றியே சீவிய பாதைகளையுங் கண்டு பிடியார்கள்.</scripRef>
+        <scripRef passage="Prov.2.20"><sup>20</sup> நன்னெறியில் நீ நடந்து, நீதிமான்களுடைய மார்க்கங்களைக் காக்கக்கடவாய்.</scripRef>
+        <scripRef passage="Prov.2.21"><sup>21</sup> ஏனெனில், நேர்மையானோர் பூமியில் வசிப்பார்கள்; எதார்த்த வாளர் அதில் நிலைமையாயிருப்பார்கள்.</scripRef>
+        <scripRef passage="Prov.2.22"><sup>22</sup> பாவாக்கிரமிகளோ பூமியினின்று அழிக்கப்படுவார்கள்; அநீதஞ் செய்வோரும் அதினின்று அகற்றப்படுவார்கள்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="3" id="Prov.3">
+        <head>பழமொழியாகமம் 3</head>
+        <scripRef passage="Prov.3.1"><sup>1</sup> என் மகனே! என் பிரமாணத்தை மறக்க வேண்டாம்; என் கற்பனைகளையும் உன்னிருதயங் காப்பதாக!</scripRef>
+        <scripRef passage="Prov.3.2"><sup>2</sup> ஏனெனில், அவை உனக்கு நீடிய ஆயுளையும், சீவியத்தின் அநேக வருஷங்களையும், சமாதானத்தையுந் தரும்.</scripRef>
+        <scripRef passage="Prov.3.3"><sup>3</sup> இரக்கமுஞ் சத்தியமும் உன்னை விட்டுவிடாதிருக்கும்; அவற்றை உன் கழுத்துக்கு (ஆரமாய்ச்) சூடு வாய்; உன் இருதயத்தில் பதியவைப் பாய்.</scripRef>
+        <scripRef passage="Prov.3.4"><sup>4</sup> அப்போது நீ தேவனுக்கும் மனுஷருக்கும் முன்பாகக் கிருபையையும், நல்லறிவையுங் கண்டடை வாய்.</scripRef>
+        <scripRef passage="Prov.3.5"><sup>5</sup> நீ உன் விமரிசையில் ஊன்றி நில்லாமல், உன் முழு இருதயத்துடனே ஆண்டவரில் நம்பிக்கை வை.</scripRef>
+        <scripRef passage="Prov.3.6"><sup>6</sup> உன் சகல வழிகளிலும் அவரை நினைப்பாயாகில் அவர் உன் பாதச் சுவடுகளை நடத்துவார்.</scripRef>
+        <scripRef passage="Prov.3.7"><sup>7</sup> உனக்குத்தானே ஞானியா யிராதே; தேவனுக்குப் பயந்து தின்மையினின்று விலகு.<note type="crossReference">உரோ.12:16</note></scripRef>
+        <scripRef passage="Prov.3.8"><sup>8</sup> அப்பொழுது உன் திரேகத் திற்கு சுகம் இருக்கும்; உன் எலும்புகளும் நன்னீரால் இறைக்கப்படும்.</scripRef>
+        <scripRef passage="Prov.3.9"><sup>9</sup> உன் ஆஸ்தியைக் கொண்டு ஆண்டவரைச் சங்கி; உன் எல்லா விளைவுகளின் முதல் பலன்களையும் அவருக்கு ஒப்புக்கொடு.<note type="crossReference">தோபி.4:7; லூக். 14:13</note></scripRef>
+        <scripRef passage="Prov.3.10"><sup>10</sup> அப்போது உன் களஞ்சியங்கள் தானியத்தால் நிறையும்; உன் திராட்சை ஆலைகளும் இரசத்தால் நிரப்பப்படும்.</scripRef>
+        <scripRef passage="Prov.3.11"><sup>11</sup> ஆண்டவருடைய கண்டிதத்தை என் மகனே! நீ தள்ளிவிடாதே; அவரால் கண்டிக்கப்படுகையிலுஞ் சோர்ந்து போகாதே.<note type="crossReference">எபி.12:5; காட்சி.3:19</note></scripRef>
+        <scripRef passage="Prov.3.12"><sup>12</sup> ஏனெனில், ஆண்டவர் தாம் சிநேகிக்கிறவனைக் கண்டிக்கிறார்; தகப்பன் தன் மகளில் சந்தோஷிப் பதுபோல் அவருஞ் சந்தோஷிக்கிறார்.</scripRef>
+        <scripRef passage="Prov.3.13"><sup>13</sup> ஞானத்தைக் கண்டுபிடித்து, விமரிசையால் மிகுந்திருக்கும் மனிதனே பாக்கியவான்.</scripRef>
+        <scripRef passage="Prov.3.14"><sup>14</sup> அதின் சம்பாவனை வெள்ளி வியாபாரத்தை விடவும், அதின் கனிகள் முதல்தரமான சுத்தத் தங்கத்தை விடவும் உத்தமமாம்.</scripRef>
+        <scripRef passage="Prov.3.15"><sup>15</sup> (ஞானமானது) ஆஸ்திகளனைத்திலும் அதி விலையுளளது. அதற்கு இணையிடக் கூடியவையல்ல.</scripRef>
+        <scripRef passage="Prov.3.16"><sup>16</sup> அதின் வலதுபாரிசத்தில் நாட்களின் நீட்சியும், அதின் இடது பாரிசத்தில் ஆஸ்தியும் மகிமையு முண்டு.</scripRef>
+        <scripRef passage="Prov.3.17"><sup>17</sup> அதின் வழிகள் அழகான வழிகளும், அதின் பாதச் சுவடுகளெல் லாஞ் சமாதானமானவையுமாம்.</scripRef>
+        <scripRef passage="Prov.3.18"><sup>18</sup> தன்னைக் கைக்கொள்பவர்களுக்கு அது சீவிய விருட்சமாம்; அதைப் பிடித்துக்கொண்டிருப்பவனும் பாக்கியவான்.</scripRef>
+        <scripRef passage="Prov.3.19"><sup>19</sup> ஆண்டவர் ஞானத்தால் பூலோகத்துக்கு அஸ்திவாரமிட்டு, விமரிசையால் வானமண்டலங்களை ஸ்தாபித்தார்.</scripRef>
+        <scripRef passage="Prov.3.20"><sup>20</sup> (ஏனெனில்) அவருடைய ஞானத்தாலேயே கடலினின்று ஜல தாரைகள் கிளம்பினதும், நீராவிகள் மேகங்களாகிப் பனியை வருஷிப் பதும்.</scripRef>
+        <scripRef passage="Prov.3.21"><sup>21</sup> என் மகனே! இவை உன் கண்களினின்று ஒழியாதிருக்க, கற்பனையையும், ஆலோசனையையுங் கைக்கொண்டு நிறைவேற்று.</scripRef>
+        <scripRef passage="Prov.3.22"><sup>22</sup> அது உன் ஆத்மாவுக்கு உயி ராகவும், உன் கண்டத்துக்கு ஒர் அருள் (ஆதாரமாகவும்) இருக்கும்.</scripRef>
+        <scripRef passage="Prov.3.23"><sup>23</sup> அப்போது நீ நம்பிக்கையாய் உன் வழியில் நடப்பாய்; உன் பாதமும் இடற மாட்டாது.</scripRef>
+        <scripRef passage="Prov.3.24"><sup>24</sup> நீ உறங்கினால் பயப்பட மாட்டாய்; நீ இளைப்பாறுவாய்; உன் நித்திரை இன்பமாயிருக்கு மன்றி.</scripRef>
+        <scripRef passage="Prov.3.25"><sup>25</sup> சடுதியான பயங்கரத்தாலும், உன் மேல் தாக்கும் அநீதருடைய வலுமையாலும் நீ பயப்படமாட்டாய்.</scripRef>
+        <scripRef passage="Prov.3.26"><sup>26</sup> ஏனெனில், ஆண்டவர் உன்னுடைய பக்கத்திலிருப்பார்; அவரே நீ சிக்கிக்கொள்ளாதபடி உன் பாதத்தையுங் காப்பார்.</scripRef>
+        <scripRef passage="Prov.3.27"><sup>27</sup> நன்மைபுரிய முயலுகின்ற வனை நீ விலக்காதே; உன்னால் இயலு மானால் நீயும் நன்மை செய்.</scripRef>
+        <scripRef passage="Prov.3.28"><sup>28</sup> நீ தட்சணமே தருமஞ் செய் யக்கூடியவனாயிருக்கையில், போய் திரும்பி வா, உனக்கு நாளைக்குத் தருவேனென்று உன் சிநேகிதனுக்குச் சொல்லாதே.</scripRef>
+        <scripRef passage="Prov.3.29"><sup>29</sup> உன்னிலே தன் நம்பிக்கையை வைத்திருக்கையில் உன் சிநேகிதனுக்குத் தீமையைப் புரியக் கருதாதே.</scripRef>
+        <scripRef passage="Prov.3.30"><sup>30</sup> ஒருவன் உனக்கு யாதொரு தீங்கு புரியாதிருக்கையில் அம்மனிதனுக்கு விரோதமாய் வீணாய் வழக் காடாதே.</scripRef>
+        <scripRef passage="Prov.3.31"><sup>31</sup> அநீதனைக் கண்டுபாவியாதே; அவன் வழிகளையும் பின்செல்லாதே.<note type="crossReference">சங். 36:1</note></scripRef>
+        <scripRef passage="Prov.3.32"><sup>32</sup> ஏனெனில், சூதுக்காரன் எவனோ அவனே ஆண்டவருக்கு அருவருப் பாயிருக்கிறான்; எதார்த்தரோடு தான் அவருடைய சம்பாஷணை.</scripRef>
+        <scripRef passage="Prov.3.33"><sup>33</sup> அக்கிரமியின் வீட்டில் ஆண்டவரால் வறுமை (அனுப்பப்படும்); நீதிமான்களின் வாசஸ்தலங்கள் ஆசீர்வதிக்கப்படும்.</scripRef>
+        <scripRef passage="Prov.3.34"><sup>34</sup> அவர் கபடமுள்ளவரை புறக்கணித்து சாந்தமுடையோருக்குத் (தம்முடைய) வரப்பிரசாதத்தைத் தந்தருளுவார்.</scripRef>
+        <scripRef passage="Prov.3.35"><sup>35</sup> ஞானிகள் மகிமையைப் பெற்றிருப்பார்கள்; மதியீனரின் உயர்வோ இழிவேயாம்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="4" id="Prov.4">
+        <head>பழமொழியாகமம் 4</head>
+        <scripRef passage="Prov.4.1"><sup>1</sup> மக்களே! (உங்கள்) பிதாவின் போதனையைக் கேளுங்கள்; விவேகத்தை அறியும்படியாகக் கவனமாயிருங்கள்.</scripRef>
+        <scripRef passage="Prov.4.2"><sup>2</sup> நான் உங்களுக்கு நற்கொடையைக் கொடுப்பேன்; என் பிரமாணத்தைக் கைநெகிழாதீர்கள்.</scripRef>
+        <scripRef passage="Prov.4.3"><sup>3</sup> ஏனெனில், நான் என் பிதாவுக்கு ஒர் இளம் புதல்வனாகவும், என் மாதாவின் முன்பாக ஒர் ஏக புதல் வனாகவுமிருந்தேன்.</scripRef>
+        <scripRef passage="Prov.4.4"><sup>4</sup> அவர் எனக்குப் படிப்பித்து உரைத்தாவது; உன் இருதயம் என் வார்த்தைகளை அங்கீகரிப்பதாக! என் கற்பனைகளை அநுசரித்துக் கொள்; அப்படிச் செய்தாலே சீவிப் பாய்.</scripRef>
+        <scripRef passage="Prov.4.5"><sup>5</sup> ஞானமுடையவனும், விவேக முடையவனுமாயிரு; என் வாயின் வார்த்தைகளை மறக்கவும் வேண்டாம்; விட்டு விலகவும் வேண்டாம்.</scripRef>
+        <scripRef passage="Prov.4.6"><sup>6</sup> அதைக் கைநெகிழாதே, அது உன்னைக் காக்கும்; அதை நேசி, அது உன்னை ஆதரிக்கும்.</scripRef>
+        <scripRef passage="Prov.4.7"><sup>7</sup> ஞானத்தைத் தேடுவது, ஞானத்தின் துவக்கமாம், உன் சொத்து அனைத்திலும் விமரிசையை அடைய முயலு.</scripRef>
+        <scripRef passage="Prov.4.8"><sup>8</sup> நீ அதைப் பற்றிக்கொள், அது உன்னை உயர்த்தும்; நீ அதைக் தழுவிக்கொண்டாயாகில், அதனால் மகிமைப்படுத்தப்படுவாய்.</scripRef>
+        <scripRef passage="Prov.4.9"><sup>9</sup> அது உன் தலைக்கு அதிக ஞான செளந்திரியத்தைத் தந்து, மகிமை பொருந்திய மகுடத்தால் உன்னைக் காக்கும்.</scripRef>
+        <scripRef passage="Prov.4.10"><sup>10</sup> கேள் என் மகனே! உன் சீவிய வருஷங்கள் மிகும்படியாக என் வார்த்தைகளைக் கைக்கொள்.</scripRef>
+        <scripRef passage="Prov.4.11"><sup>11</sup> நான் உனக்கு ஞானத்தின் மார்க்கத்தைக் காண்பிப்பேன்; நேர் மையின் மார்க்கங்களில் உன்னை நடத்துவேன்.</scripRef>
+        <scripRef passage="Prov.4.12"><sup>12</sup> அவற்றுள் நீ நுழைந்தால் உன் அடிகள் நெருங்குவனவல்ல; ஓடினாலும் உனக்கு இடறலிராது.</scripRef>
+        <scripRef passage="Prov.4.13"><sup>13</sup> போதகத்தைக் காத்துக்கொள்; அதை விட்டுவிடாதே; அதுவே உன் சீவியமாயிருப்பதால் அதைக் கை விடாதே.</scripRef>
+        <scripRef passage="Prov.4.14"><sup>14</sup> அக்கிரமிகளின் மார்க்கங்களில் சந்தோஷமாய் பின்செல்லாதே; தீயோரின் வழியில் பிரிய மாய்ப் போகாதே.</scripRef>
+        <scripRef passage="Prov.4.15"><sup>15</sup> அதினின்று ஒடி விலகு; அதின் வழியாயுங் கடந்து செல்லாதே; அதை அகற்றி விலகு.</scripRef>
+        <scripRef passage="Prov.4.16"><sup>16</sup> தீங்கு செய்தல்லாமல் அவர்கள் தூங்குகிறதில்லை; ஒருவனை வஞ்சியாவிடில் உறக்கம் அவர்களைப் பிடிக்காது.</scripRef>
+        <scripRef passage="Prov.4.17"><sup>17</sup> அவர்கள் அக்கிரமத்தின் அப்பத்தைப் புசித்து, அநீதத்தின் இரசத்தைக் குடிக்கின்றார்கள்.</scripRef>
+        <scripRef passage="Prov.4.18"><sup>18</sup> நீதிமான்களுடைய நெறியோ ஒளிவீசும் பிரகாசம்போல் உதித்து, பூரண நாள் வரையும் வளர்ந்தே துலங்குகின்றது.</scripRef>
+        <scripRef passage="Prov.4.19"><sup>19</sup> அக்கிரமிகளின் வழி அந்த காரமுள்ளது; அவர்கள் வீழ்ந்து மடிவது எங்கேயென்று அறியார்கள்.</scripRef>
+        <scripRef passage="Prov.4.20"><sup>20</sup> என் மகனே! என் வசனங்களைச் செவியுற்றுக் கேள்; என் வாய் மொழிகட்கும் உன் செவியைச் செய்.</scripRef>
+        <scripRef passage="Prov.4.21"><sup>21</sup> அவை உன் கண்களில் நின்று அகலாதிருப்பன; உன் இருதயத் திற்குள்ளேயே அவற்றை காபந்தாய் வைத்திரு.</scripRef>
+        <scripRef passage="Prov.4.22"><sup>22</sup> ஏனெனில், அவற்றைக் கண்டு பிடிப்பவனுக்குச் சீவியமும் மாமிசம் அனைத்திற்கும் சுகமுமாம்.</scripRef>
+        <scripRef passage="Prov.4.23"><sup>23</sup> உன் இருதயத்தை எவ்வித எச்சரிக்கையுடனும் பாதுகாத்துக் கொள்! ஏனெனில், சீவியமே அதினின்று புறப்படுகின்றது.</scripRef>
+        <scripRef passage="Prov.4.24"><sup>24</sup> அடாத வாயை உன்னின்று அகற்று; அவதூறு பேசும் உதடுகளும் உனக்கு அகலவிருப்பன.</scripRef>
+        <scripRef passage="Prov.4.25"><sup>25</sup> உன் நேத்திரங்கள் நேரான வற்றை நோக்குவன; உன் கண் இமைகளும் உன் பாத அடிகளை முன் செல்வன.</scripRef>
+        <scripRef passage="Prov.4.26"><sup>26</sup> உன் பாதங்களுக்குப் பாதையைச் செவ்வையாக்கு; உன் வழிகளெல்லாம் ஸ்திரப்படும்.</scripRef>
+        <scripRef passage="Prov.4.27"><sup>27</sup> வலத்திலும் இடத்திலுந் திரும் பாதே; உன் பாதத்தையுந் தின்மையினின்று விலக்கு; ஏனெனில், வலத் திலிருக்கின்ற வழிகளை ஆண்டவர் அறிகிறார்; இடத்திலிருக்கின்ற வையோ பொல்லாதவைகளாயிருக் கின்றன; ஆனால் அவர் உன் நடைகளைச் செவ்வையாக்குவார்; உன்னைச் சமாதானத்தில் நடத்து வார்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="5" id="Prov.5">
+        <head>பழமொழியாகமம் 5</head>
+        <scripRef passage="Prov.5.1"><sup>1</sup> என் மகனே! நான் உனக்குக் கற்றுக்கொடுக்கிற ஞானத்தைக் கவனி, என் விமரிசையான வார்த்தைகளுக்கும் உன் செவியைச் சாய்.</scripRef>
+        <scripRef passage="Prov.5.2"><sup>2</sup> அதைச் செய்தாலே நீ உன் நினைவுகளைக் காக்கவும், உன் உதடுகள் என் போதனையை ஆசரிக் கவுமாட்டுவாய்; ஸ்திரீயின் பசப்புக்கு இணங்காதே.</scripRef>
+        <scripRef passage="Prov.5.3"><sup>3</sup> வேசியின் உதடுகள் துளிக் கின்ற தேனும், அவளுடைய தொண்டை தைலத்தைவிட அதிமிருதுவுமான தாம்.</scripRef>
+        <scripRef passage="Prov.5.4"><sup>4</sup> ஆனால் அவளுடைய முடிவுகள் மருக்கொழுந்துபோல் கசப்பானவையும் இருபுறமுந் துவைந்த பட்டயம் போல் கூரானவையுமாம்.</scripRef>
+        <scripRef passage="Prov.5.5"><sup>5</sup> அவளுடைய கால்கள் மரணத்துக்கு இறங்குகின்றன; அவளுடைய பாதவடிகளும் பாதாளமட்டும் உருவிச் செல்கின்றன.</scripRef>
+        <scripRef passage="Prov.5.6"><sup>6</sup> சீவிய மார்க்கத்தில் அவைகள் நடக்கிறதில்லை; அவளுடைய அடிகள் நிலையற்றனவும் ஆராய்ச்சிக்கு எட்டாதனவாயுமிருக்கின்றன.</scripRef>
+        <scripRef passage="Prov.5.7"><sup>7</sup> இப்படியிருக்க, என் மகனே! இப்போது எனக்குச் செவிகொடு; என் வாயின் வார்த்தைகளைப் புறக் கணிக்காதே.</scripRef>
+        <scripRef passage="Prov.5.8"><sup>8</sup> உன் வழியை அவனை விட்டுத் தூரமாக்கு, அவருடைய வீட்டு வாசலுக்கும் அண்டிப்போகாதே.</scripRef>
+        <scripRef passage="Prov.5.9"><sup>9</sup> உன் மானத்தை அந்நியருக்கும், உன்னாலே சக்தியுடையவராகக் கூடும்; மேலும்; உன் பிரயாசைகளில் பலன் அவர்கள் வீட்டில் போகும்.</scripRef>
+        <scripRef passage="Prov.5.10"><sup>10</sup> மூலத்தில் தனியாக இல்லை; மேலே/கீழே உள்ள வசனத்தோடு இணைந்துள்ளது</scripRef>
+        <scripRef passage="Prov.5.11"><sup>11</sup> அப்பொழுது உன் மாமிசத்தையும், உன் சரீரத்தையும் அழித்துக் கெடுத்த பின்பு கடைசியில் நீ பெரு மூச்செறிந்து புலம்பி:</scripRef>
+        <scripRef passage="Prov.5.12"><sup>12</sup> ஐயோ! நான் புத்திமதியைத் துவேஷித்ததும், என் இருதயமானது கண்டனைகளுக்கு அமையாததும் ஏன்?</scripRef>
+        <scripRef passage="Prov.5.13"><sup>13</sup> நான் என்னைப் படிப்பித்தவர்களுடைய வாக்கைக் கேட்கவுமில்லை; என் உபாத்திமார்களுக்கு என் செவியைச் சாய்க்கவுமில்லை; (ஆகையால்)</scripRef>
+        <scripRef passage="Prov.5.14"><sup>14</sup> ஏறக்குறைய எல்லாத் தீமைகளும் சபையிலுஞ் சங்கத்தின் மத்தியிலும் என் மேல் விழுந்தன.</scripRef>
+        <scripRef passage="Prov.5.15"><sup>15</sup> நீ உன் சொந்தக் கேணியின் சலத்தையும், உன் சொந்த ஊற்றின் தண்ணீரையுங் குடி.</scripRef>
+        <scripRef passage="Prov.5.16"><sup>16</sup> உன் ஊற்றுகள் வெளியில் புறப்பட்டு ஒடக்கடவதாக! தெருக்களில் உன் சலங்களைப் பாய்ச்சிப் பகிரக்கடவாயாக!</scripRef>
+        <scripRef passage="Prov.5.17"><sup>17</sup> நீ (மாத்திரம்) ஏகனாய் அவற்றைக் கொண்டிரு; அந்நியர் அவ்விஷயத்திலே உன் பங்காளி களாயிருப்பது தகாதது.</scripRef>
+        <scripRef passage="Prov.5.18"><sup>18</sup> உன் ஊற்று ஆசிபெறுவதாக! உன் யெளவனத்தின் மனைவியோடும் சந்தோஷித்திரு.</scripRef>
+        <scripRef passage="Prov.5.19"><sup>19</sup> அவள் உனக்கு மகா நேசத்துக் குரிய பெட்டை மானும், மிகப் பிரியமுள்ள மான்குட்டியும் போல் இருக் கக்கடவாளாக! அவளுடைய கொங்கைகள் உன்னை எப்போதும் இன்பத்தால் நிறைப்பன; இடைவிடாமல் அவளுடைய நேசத்தில் இன்பத்தை அடைவாயாக!</scripRef>
+        <scripRef passage="Prov.5.20"><sup>20</sup> என் மகனே! அன்னிய ஸ்திரீயால் மயங்கப்படுவானேன்! பரமாதரின் நெஞ்சத்தைத் தழுவுவானேன்?</scripRef>
+        <scripRef passage="Prov.5.21"><sup>21</sup> ஆண்டவர் மனிதனுடைய வழிகளை உற்றுப்பார்த்து அவனுடைய காலடிகள் எல்லாவற்றையுங் கவனிக்கிறார்.<note type="crossReference">யோபு. 31:4; 34:21</note></scripRef>
+        <scripRef passage="Prov.5.22"><sup>22</sup> அக்கிரமிகள் தங்கள் சொந்த அநீதங்களாகிய கண்ணிக்குள்ளே சிக்கிப்போய் பாவக் கயிறுகளா லேயே கட்டவும்படுகிறார்கள்.</scripRef>
+        <scripRef passage="Prov.5.23"><sup>23</sup> அக்கிரமி கண்டிதத்தைக் கைக் கொள்ளாததால் (தன் அக்கிரமத்தில்) மதீயீனத்தால் ஏய்ப்புண்டு போவான்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="6" id="Prov.6">
+        <head>பழமொழியாகமம் 6</head>
+        <scripRef passage="Prov.6.1"><sup>1</sup> என் மகனே! நீ உன் சிநேகிதனுக்குப் பிணையாளியாகிவிட்டா யானால், அந்நியனிடம் உன் கையைச் சிக்க வைத்துவிட்டாய்.</scripRef>
+        <scripRef passage="Prov.6.2"><sup>2</sup> உன் வாயின் வார்த்தைகளா லேயே வலையில் உட்பட்டும், உன் சொந்த வசனங்களால் தானே பிடி பட்டும் போனாய்.</scripRef>
+        <scripRef passage="Prov.6.3"><sup>3</sup> ஆகையால் நான் சொல்வதைச் செய்து, என் மகனே! உன்னைத்தானே விடுவித்துக்கொள்; உன் அயலானின் கையில் விழுந்துவிட்டாய்; ஆகையால் சுற்றியோடத் துரிதப் படு; உன் சிநேகிதனைத் தூண்டி விடு.</scripRef>
+        <scripRef passage="Prov.6.4"><sup>4</sup> உன் கண்களுக்கு உறக்கத்தைத் தராதே; உன் நேத்திரங்களும் தூங்கு வனவல்ல.</scripRef>
+        <scripRef passage="Prov.6.5"><sup>5</sup> வேடன் கையினின்று பட்சியைப் போலவும், அவன் கையினின்று மான் குட்டியைப்போலவுந் தப்பித் துக்கொள்ளப் பார்.</scripRef>
+        <scripRef passage="Prov.6.6"><sup>6</sup> ஒ! சோம்பேறியே, எறும்பினிடம் போய் அதின் வழிகளைக் கவனித்துப் பார்த்து, ஞானத்தைக் கற்றுக் கொள்.</scripRef>
+        <scripRef passage="Prov.6.7"><sup>7</sup> அதற்குத் தலைவனும், கற்பிப் போனும் இராசனும் இல்லாதிருக் கையிலேயே,</scripRef>
+        <scripRef passage="Prov.6.8"><sup>8</sup> அது தானே கோடைகாலத்தில் தனக்கு ஆகாரத்தைக் சித்தஞ் செய்து, தான் பிற்காலத்தில் தின்னவேண் டியதை அறுப்புக்காலத்தில் சேகரிக்கின்றது.</scripRef>
+        <scripRef passage="Prov.6.9"><sup>9</sup> சோம்பேறியே! எற்றைவரைக் குந் தூங்குவாய்? உன் தூக்கத்தினின்று எப்போது எழுந்திருப்பாய்?</scripRef>
+        <scripRef passage="Prov.6.10"><sup>10</sup> கொஞ்சந் தூங்குவேன்; சற்று நேரம் உறங்குவேன்; தூங்கும் பொருட்டாய்க் கொஞ்சங் கைகளைக் கட்டுவேனென்கிறாய்.<note type="crossReference">யோபு. 2433</note></scripRef>
+        <scripRef passage="Prov.6.11"><sup>11</sup> அதற்குள்ளே எளிமை யாத் திரைக்காரன் போலவும், தரித்திரம் ஆயுதந் தரித்தவனைப்போலவும் உனக்கு வந்துவிடும்; நீ சுறுசுறுப் புள்ளவனாயிருந்தாலோ உன் வெள்ளாண்மை நீருற்றைப்போல் சுரக்க, எளிமைத்தனம் உன்னை விட்டகல ஒடிப்போகும்.</scripRef>
+        <scripRef passage="Prov.6.12"><sup>12</sup> சத்தியத்தை (மறுதலித்த) துரோகி ஒன்றுக்கும் உதவாத மனுஷன்; அவன் வாயினின்று பொல்லாத வாக்கு புறப்படும்.</scripRef>
+        <scripRef passage="Prov.6.13"><sup>13</sup> அவன் கண்களால் சைகை காட்டி, காலால் பூமியைத் கைச் சைக்கினையாய்ப் பேசுகிறான்.</scripRef>
+        <scripRef passage="Prov.6.14"><sup>14</sup> அவன் துஷ்ட இருதயத்தில் தின்மையையே ஆலோசித்து, எக்காலத்தும் அவன் சச்சரவுகளையே விதைக்கிறான்.</scripRef>
+        <scripRef passage="Prov.6.15"><sup>15</sup> அசுப்பிலே அவனுக்குத் தன் நாசமே வந்துவிடும் திடீரென நசுக்கவும் படுவான்; அதற்குமேல் அவனுக்கு அவுஷதமுமிராது.</scripRef>
+        <scripRef passage="Prov.6.16"><sup>16</sup> ஆண்டவருக்கு அருவருப்பான காரியங்கள்; ஏழாவது காரியம் கூட அவருடைய மதிப்புக்கு அருவருப் பாயிருக்கும். (அவைகள் என்னவெனில்: )</scripRef>
+        <scripRef passage="Prov.6.17"><sup>17</sup> மேட்டிமையான கண்களும், பொய் பகரும் நாவும், மாசற்ற குருதியைச் சிந்துங் கைகளும்,</scripRef>
+        <scripRef passage="Prov.6.18"><sup>18</sup> மாகொடிய சிந்தனைகளைக் கருதுகின்ற இருதயமும், தீமையில் ஒடத் தீவரிக்கின்ற கால்களும்,</scripRef>
+        <scripRef passage="Prov.6.19"><sup>19</sup> பொய்களைச் சொல்லுகின்ற கள்ளச்சாட்சியும், தன் சகோதரருக் குள் பிரிவினைகளை விதைக்கின் றவனுமேயாம்.</scripRef>
+        <scripRef passage="Prov.6.20"><sup>20</sup> என் மகனே! உன் பிதாவின் கற்பனையை அநுசரி; உன் மாதாவின் கட்டளையையுங் கைநெகிழாதே.</scripRef>
+        <scripRef passage="Prov.6.21"><sup>21</sup> இடைவிடாமல் அவற்றை உன் இருதயத்தில் பந்தித்து, உன் கண்டத்தைச் சுற்றி வைத்துக்கொள்.</scripRef>
+        <scripRef passage="Prov.6.22"><sup>22</sup> நீ உலாவுகையில் அவை உன்னுடன் நடப்பன; நீ உறங்குகையில் உன்னைக் காப்பன; நீ விழிக்கையில் அவற்றுடன் பேசுவாயாக!</scripRef>
+        <scripRef passage="Prov.6.23"><sup>23</sup> ஏனெனில், கற்பனையானது விளக்குப் பிரமாணப் பிரகாசமும்; புத்திமதியின் கண்டனையானது சீவிய பாதையுமாமே.</scripRef>
+        <scripRef passage="Prov.6.24"><sup>24</sup> அவற்றைக் கைக்கொண்டால் துஷ்ட ஸ்திரீயினின்றும், அந்நிய ஸ்திரீயின் இச்சக நாவினின்றுங் காப்பாற் றப்படுவாய்.</scripRef>
+        <scripRef passage="Prov.6.25"><sup>25</sup> உன் இருதயம் அவளுடைய அழகை இச்சியாமலிருக்கும்; அவளுடைய சைக்கினைகளிலும் நீ சிக்கிக் கொள்ளவுமாட்டாய்.<note type="crossReference">மத்.5:28</note></scripRef>
+        <scripRef passage="Prov.6.26"><sup>26</sup> ஏனெனில், வேசியின் விலை ஒரு அற்பமாக்கும்; அப்படிப்பட்ட ஸ்திரீயோ ஆண்மக்களின் அருமையான ஆன்மாவையே கவருகின்றாள்.</scripRef>
+        <scripRef passage="Prov.6.27"><sup>27</sup> தன் வஸ்திரங்கள் வேகாமல் மனிதன் தன் நெஞ்சத்து அக்கினியை ஒளிக்கக்கூடுமோ என்ன?</scripRef>
+        <scripRef passage="Prov.6.28"><sup>28</sup> அல்லது தன் உள்ளங்கால் வேகாமல் அனலை மிதிக்கக்கூடுமோ?</scripRef>
+        <scripRef passage="Prov.6.29"><sup>29</sup> அப்படியே தன் அயலானின் ஸ்திரீயினிடம் போய் அவளைத் தீண்டி விட்டவன் எவனோ அவன் சுத்தனா யிரான்.</scripRef>
+        <scripRef passage="Prov.6.30"><sup>30</sup> ஒருவன் திருடிவிட்டாலுங் குற்றம் பெரிதல்ல; ஏனெனில், பசியால் வருந்த பிராணனைக் காப்பாற்ற (திருடுகிறான்).</scripRef>
+        <scripRef passage="Prov.6.31"><sup>31</sup> அவன் பிடிபட்டாலோ ஏழுமடங்கு உத்தரிப்பான்; மேலுந் தன் வீட்டின் பொருள் முழுவதுங் கூடக் கையளிப்பான்.</scripRef>
+        <scripRef passage="Prov.6.32"><sup>32</sup> அவனே தனக்கு வெட்கத்தையும் ஈனத்தையுஞ் சேகரிக்கின்றான்; அவனுடைய மானபங்கம் ஒருபோதும் அழியாது.</scripRef>
+        <scripRef passage="Prov.6.33"><sup>33</sup> அவனே தனக்கு வெட்கத்தையும் ஈனத்தையுஞ் சேகரிக்கின்றான்; அவனுடைய மானபங்கம் ஒருபோதும் அழியாது.</scripRef>
+        <scripRef passage="Prov.6.34"><sup>34</sup> ஏனெனில், இந்த ( விபசாரி) புருஷனின் காய்மகாரமும், எரிச்சலும் பழி நாளில் விபசாரனை மன்னியாது.</scripRef>
+        <scripRef passage="Prov.6.35"><sup>35</sup> அவன் எவனுடைய வேண்டு கோளுக்கும் இணங்கான்; பரிகாரமாக ஏராளமான தானங்களையும் ஏற்றுக்கொள்ளான்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="7" id="Prov.7">
+        <head>பழமொழியாகமம் 7</head>
+        <scripRef passage="Prov.7.1"><sup>1</sup> என் மகனே! என் வசனங்களைக் காத்து அநுசரி; என் கட்டளைகளையும் உன் மனதிலே (பொக்கிஷம் போல்) காபந்தாய் வை.</scripRef>
+        <scripRef passage="Prov.7.2"><sup>2</sup> என் கற்பனைகளை உன் கண் விழியைப்போல் காத்திரு; என் பிரமாணத்தை அநுசரித்து வந்தால் ஜீவிப்பாய்.</scripRef>
+        <scripRef passage="Prov.7.3"><sup>3</sup> அதை உன் விரல்களிலுங் கட்டு; உன் இருதயத்தில் பலகைகளில் (எழுதிவைத்தாற்போல) அதை எழுதி வை.</scripRef>
+        <scripRef passage="Prov.7.4"><sup>4</sup> ஞானத்தை நோக்கி: நீ என் சகோதரியென்று சொல்; விமரிசையை உன் சிநேகிதியென்று அழை.</scripRef>
+        <scripRef passage="Prov.7.5"><sup>5</sup> அவைகள் நயவசனமாயும் மதுரமாயும் பேசுகிற அன்னிய ஸ்திரீயினின்று உன்னைக் காக்கும்.</scripRef>
+        <scripRef passage="Prov.7.6"><sup>6</sup> ஏனெனில் என் வீட்டுப் பலகணி வழியாய் வெளியில் பார்த்தேன்.</scripRef>
+        <scripRef passage="Prov.7.7"><sup>7</sup> (சில) பாலர்களையும் அவர்களில் ஒரு மதிகெட்ட வாலனையுங் கண்டேன்.</scripRef>
+        <scripRef passage="Prov.7.8"><sup>8</sup> அவன் மூலையோரமாய்த் தெருவில் சென்று ஒருத்தியுடைய வீட்டு வழியாய் நடக்கிறான்.</scripRef>
+        <scripRef passage="Prov.7.9"><sup>9</sup> பொழுது சாய்ந்து, மாலை மங்கி, இராவிருளும் அந்தகாரமும் உண்டாகிற நேரமாயிற்று.</scripRef>
+        <scripRef passage="Prov.7.10"><sup>10</sup> இதோ தாசியின் வேஷம் பூண்டு, ஆத்துமங்களைக் கவரும்படியாக ஆயத்தமான ஒர் ஸ்திரீ அவனுக்கு எதிர்ப்படுகிறாள்; (அவள்) வாயாடியும், எங்கும் போகிறவளும்.</scripRef>
+        <scripRef passage="Prov.7.11"><sup>11</sup> அமரிக்கையும் பொறுமையும் அற்றவளும் தன் கால் வைத்துத் தன் வீட்டில் தங்கமாட்டாதவளுமாம்.</scripRef>
+        <scripRef passage="Prov.7.12"><sup>12</sup> அவள் மாறி மாறி வீட்டுக்கு வெளியிலும், தெருவிலும், மூலை ஒரங்களிலும் பதிவிருக்கின்றாள்.</scripRef>
+        <scripRef passage="Prov.7.13"><sup>13</sup> அவள் அவ்வாலிபனைக் கட்டிப் பிடித்து, முத்தமிட்டு, நாணமற்ற முகத்தோடு கொஞ்சிச் சொல்வதாவது:</scripRef>
+        <scripRef passage="Prov.7.14"><sup>14</sup> என் கருத்து நிறைவேறும்படி நான் பலியை நேர்ந்து இன்றுதானே என் பொருத்தனைகளைச் செலுத்தினேன்.</scripRef>
+        <scripRef passage="Prov.7.15"><sup>15</sup> ஆகையால் உன்னைக் காண ஆசைப்பட்டே நான் உனக்கு எதிர் கொண்டு புறப்பட்டு வந்தபோது இதோ உன்னைக் கண்டுபிடித்தேன்.</scripRef>
+        <scripRef passage="Prov.7.16"><sup>16</sup> என் கட்டிலைக் கயிறு கொண்டு பின்னியிருக்கிறேன். எஜிப்த்தினின்று கொண்டு வரப்பட்ட சித்திர இரத் தினச் கம்பளியாலும் மூடினேன்.</scripRef>
+        <scripRef passage="Prov.7.17"><sup>17</sup> என் படுக்கையை வெள்ளைப் போளம், கரிய போளம், இலவங்க முதலிய தைலத்தாலுந் தெளித்திருக்கிறேன்.</scripRef>
+        <scripRef passage="Prov.7.18"><sup>18</sup> வா. பொழுது உதிக்கிறவரையுங் கொங்கைகளின் இன்பஞ் சுகித்து ஆசைப்பட்ட கட்டி அரவணைப்புகளை அனுபவிப்போம்.</scripRef>
+        <scripRef passage="Prov.7.19"><sup>19</sup> ஏனெனில், என் புருஷன் தன் வீட்டிலில்லை; வெகுதூர யாத்திரை போயிருக்கிறான்.</scripRef>
+        <scripRef passage="Prov.7.20"><sup>20</sup> அவன் பணப் பையைத் தன்னுடன் கொண்டுபோயிருக்கிறான்; அவன் பெளர்ணமியன்றுதான் தன் வீட்டுக்குத் திரும்பி வருவான்.</scripRef>
+        <scripRef passage="Prov.7.21"><sup>21</sup> (என்றிவ்வாறு) அவள் மாயப் பேச்சுகளால் அவனைச் சிக்கவைத்து, தன் உதடுகளின் கொஞ்சுதல்களால் அவனை இழுத்துக்கொண்டாள்.</scripRef>
+        <scripRef passage="Prov.7.22"><sup>22</sup> பலிக்காகக் கூட்டிக்கொண்டு போகும் எருதுபோலும்; மோக வெறியால் குதித்து நிற்குஞ் செம்மறிக் கடாவைப்போலும் மதியீனனான அவன் தான் சங்கிலியிலிடப்பட இழுத்துக்கொண்டு போகப்படுகிறான் என்று அறியாமல் உடனே அவளைப் பின்செல்கிறான்.</scripRef>
+        <scripRef passage="Prov.7.23"><sup>23</sup> தன் உயிர் சேதமாகப்போகிறதென்று அறியாத பட்சியானது, வலைக்குள் வேகமாய்ப் பறந்தோடு வதுபோல் அவனும் போகிறான்; ஈட்டியானது அவனுடைய ஈரலைக் குத்தி ஊடுருவும் மட்டும் (காரியத்தைக் கண்டுபிடித்தறியமாட்டான்.)</scripRef>
+        <scripRef passage="Prov.7.24"><sup>24</sup> ஆகையினால் என் மகனே! என்னைக் கேள்; என் வாயின் வார்த்தைகளை கவனித்துக்கொள்.</scripRef>
+        <scripRef passage="Prov.7.25"><sup>25</sup> உன் மனம் அவளுடைய வழிகளில் இழுக்கப்படாதிருப்பதாக, அவளுடைய பாத அடிகளால் வஞ்சிக்கப்படாதிருப்பதாக.</scripRef>
+        <scripRef passage="Prov.7.26"><sup>26</sup> ஏனென்றால், அவள் அநேகரைக் காயப்படுத்தி விழத்தாட்டினாள்; மகா வல்லவர்களுங் கூட அவளால் கொல்லப்பட்டார்கள்.</scripRef>
+        <scripRef passage="Prov.7.27"><sup>27</sup> அவளுடைய வீடு மரணத்தின் அந்தரங்கம் வரைக்கும் ஊடுருவிச் செல்லுகின்ற நரக வாசலேயாம்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="8" id="Prov.8">
+        <head>பழமொழியாகமம் 8</head>
+        <scripRef passage="Prov.8.1"><sup>1</sup> ஞானமானது கூவுகிறதில்லையோ? விமரிசையுந் தன் ஒசையைத் தருகிறதில்லையோ?</scripRef>
+        <scripRef passage="Prov.8.2"><sup>2</sup> வழியின்மேல் மிகவும் உயர்ந்த பர்வதங்களிலும், நடு வழிகளிலும் நின்றுகொண்டு,</scripRef>
+        <scripRef passage="Prov.8.3"><sup>3</sup> நகரத்தின் கதவுகள் அண்டையில் வாசல்களிலுந்தானே பேசி உரைப்பதாவது:</scripRef>
+        <scripRef passage="Prov.8.4"><sup>4</sup> ஓ! மனிதரே, உங்களை நோக்கிக் கூப்பிடுகிறேன்; என் குரலோசை மனுமக்களை நோக்கிச் சப்திக்கிறது.</scripRef>
+        <scripRef passage="Prov.8.5"><sup>5</sup> பாலரே! சூட்சத்தை அடையுங்கள்; ஞானமற்றோரே! யோசனை பண்ணி உணர்வடையுங்கள்.</scripRef>
+        <scripRef passage="Prov.8.6"><sup>6</sup> நான் மகத்துவமான காரியங்களைக் குறித்துப் பேசப்போகிறபடியால் கேளுங்கள்; நேர்மையானவைகளைப் பிரசங்கிப்பதற்காக என் உதடுகள் திறக்கப்படும்.</scripRef>
+        <scripRef passage="Prov.8.7"><sup>7</sup> என் தொண்டையானது சத்தி யத்தைப் படிப்பிக்கும்; என் உதடுகளும் அக்கிரமத்தை அருவருக்கும்.</scripRef>
+        <scripRef passage="Prov.8.8"><sup>8</sup> என் வசனங்கள் யாவும் நீதி யானவை; அவைகளில் தீங்கும் பொல் லாப்புமானது யாதுமே கிடையாது.</scripRef>
+        <scripRef passage="Prov.8.9"><sup>9</sup> அதை அறிகின்றவர்களுக்கு நேர்மையானவையும், சாஸ்திரத்தைக் கண்டுபிடிப்பவர்களுக்கு நீதியானவையுமாயிருக்கின்றன.</scripRef>
+        <scripRef passage="Prov.8.10"><sup>10</sup> பணத்தையல்ல, என் போதகத் தையே பெற்றுக்கொள்ளுங்கள்; பசும்பொன்னைவிட என் படிப்பினை யையே அதிகமாய் விரும்பிக்கொள்ளுங்கள்.<note type="crossReference">சங்.110:10; பழ. 1:7; சர்வ. 1:16</note></scripRef>
+        <scripRef passage="Prov.8.11"><sup>11</sup> மகா விலையுயர்ந்தது அனைத்திலும் அதியுத்தமமானது ஞானம்; ஆசிக்கத்தக்கதெதுவும் அதற்கு இணை யாக்கக்கூடியதல்ல.</scripRef>
+        <scripRef passage="Prov.8.12"><sup>12</sup> ஞானமாகிய நான் (தேவ) ஆலோசனையில் வசிக்கின்றேன்; கற்றறிந்த சிந்தனைகளின் இடையிலு மிருக்கின்றன.</scripRef>
+        <scripRef passage="Prov.8.13"><sup>13</sup> தேவ பயந் தீமையைப் பகைக்கின்றது; நானும் அகந்தையையும், ஆங்காரத்தையும், தீய வழியையும். இரட்டிக்கிற மொழியையும் நாவையும் அரோசிக்கின்றேன்.</scripRef>
+        <scripRef passage="Prov.8.14"><sup>14</sup> ஆலோசனையும், நடு நீதியும் என்னுடையானது; விமரிசையும் என்னுடையது; திடமும் என்னுடை யதாம்.</scripRef>
+        <scripRef passage="Prov.8.15"><sup>15</sup> அரசர் ஆளுவதும், அதிகாரச் சட்டங்களை இடுகிறவர்கள் நியாய மானவைகளைக் கற்பிப்பதும் என் னாலேதான்.</scripRef>
+        <scripRef passage="Prov.8.16"><sup>16</sup> என்னாலேயே தலைவர்கள் ஆக்கியாபித்தும், வல்வவர்கள் நீதியை விதித்தும் வருகிறார்கள்,</scripRef>
+        <scripRef passage="Prov.8.17"><sup>17</sup> என்னை நேசிக்கிறவர்களை நானும் நேசிக்கிறேன்; என்னை நோக்கி அதிகாலையில் விழிப்பவர்கள் என்னைக் கண்டுபிடிப்பார்கள்.</scripRef>
+        <scripRef passage="Prov.8.18"><sup>18</sup> ஆஸ்தியும், மகிமையும், மேலான செல்வமும், நீதியும் என்னோடிருக் கின்றன.</scripRef>
+        <scripRef passage="Prov.8.19"><sup>19</sup> ஏனெனில், என் கனி பொன்னையும் இரத்தினக் கல்லையும் விட அருமையானதும், என் துளிர்கள் தெரிந்தெடுக்கப்பட்ட வெள்ளியை விட அதிக நலமுமாயிருக்கின்றன.</scripRef>
+        <scripRef passage="Prov.8.20"><sup>20</sup> நான் நீதியின் பாதைகளிலும், நியாய வழிகள் மத்தியிலும் உலாவு கின்றேன்.</scripRef>
+        <scripRef passage="Prov.8.21"><sup>21</sup> என்னை நேசிக்கின்றவர்களைச் சம்பன்னராக்கவும், அவர்களுடைய பொக்கிஷங்களை நிறைக்கும்படி யாகவுந்தான்.</scripRef>
+        <scripRef passage="Prov.8.22"><sup>22</sup> ஆண்டவர் தமது வழிகளின் துவக்கத்திலேயே, ஆதியில் யாதொன் மையும் உண்டாக்குமுன்னரே என்னைச் சுதந்தரித்திருந்தார்.</scripRef>
+        <scripRef passage="Prov.8.23"><sup>23</sup> பூர்வங்களில் பூமி உண்டாகு முன்னமே நித்தியந் தொட்டு நான் ஏற்படுத்தப்பட்டிருக்கின்றேன்.</scripRef>
+        <scripRef passage="Prov.8.24"><sup>24</sup> பாதாளங்கள் இன்னம் இருக்கவில்லை; நான் ஏற்கனவே கர்ப்பந் தரிக்கப்பட்டிருந்தேன்; நீர் ஊற்றுகள் இன்னமும் புறப்படவில்லை.</scripRef>
+        <scripRef passage="Prov.8.25"><sup>25</sup> பாரச் சுமையுள்ள பர்வதங்களும் இன்னமும் உண்டாகவில்லை; குன்றுகளுக்கு முன்னமே நான் பிறப் பிக்கப்பட்டிருந்தேன்.</scripRef>
+        <scripRef passage="Prov.8.26"><sup>26</sup> இன்னமும் பூலோகத்தையும், அருவிகளையும், பூச்சக்கரத்தின் துரு வங்களையும் (தேவன்) உண்டாக்கவில்லை.</scripRef>
+        <scripRef passage="Prov.8.27"><sup>27</sup> அவர் வானமண்டலங்களைச் சித்தஞ்செய்கையில் நான் கூடவிருந் தேன்; அவர் நிச்சயமான சட்டத் தாலும் வட்டத்தாலும் பாதாளங்களைச் சுற்றி அடைக்கையிலும்.</scripRef>
+        <scripRef passage="Prov.8.28"><sup>28</sup> அவர் மேலே ஆகாசத்தை உறுதிப்படுத்தி, நீர்க் கங்கைகளே நிறையாக நிறுத்திவைக்கையிலும்.</scripRef>
+        <scripRef passage="Prov.8.29"><sup>29</sup> சமுத்திரத்திற்குக் கோடியைக் கட்டி தன் எல்லையைக் கடக்காத படி சலத்திற்குச் சட்டத்தை வைக்கையிலும், பூமியின் அஸ்திவாரங்களை நிறுத்திடுகையிலும்,</scripRef>
+        <scripRef passage="Prov.8.30"><sup>30</sup> அவரோடுதானே சகலத்தையுஞ் சீர்படுத்தி வைத்துக்கொண்டிருந்தேன்; தினங்கள் தோறுஞ் சந்தோஷித்துக்கொண்டும், எக்காலத்தும் அவர் முன்பாக விளையாடிக் கொண்டும்,</scripRef>
+        <scripRef passage="Prov.8.31"><sup>31</sup> சர்வ உலகத்திலும் விளை யாடிக்கொண்டும் (இருந்தேன்); என் சந்தோஷமோ மனுமக்களுடன் இருத்தலேயாம்.</scripRef>
+        <scripRef passage="Prov.8.32"><sup>32</sup> ஆகையால் இப்பொழுது என் மக்களே! எனக்குச் செவிகொடுங்கள்; என் வழிகளைக் காப்பவர் எவர்களோ அவர்கள் பாக்கியசாலிகள்.</scripRef>
+        <scripRef passage="Prov.8.33"><sup>33</sup> என் படிப்பினையைக் கேட்டு ஞானிகளாயிருங்கள்; அதை இகழ்ந்து தள்ளிவிடாதீர்கள்.</scripRef>
+        <scripRef passage="Prov.8.34"><sup>34</sup> நான் சொல்வதைக் கேட்டு, நாள்தோறும் என் வாசலண்டை விழித்திருந்து, என் கதவு நிலைகளைக் கவனித்துக்கொண்டிருப்பவனே பாக்கியவான்.</scripRef>
+        <scripRef passage="Prov.8.35"><sup>35</sup> என்னைக் கண்டுபிடித்திருப் பவனெவனோ அவன் சீவியத்தைக் கண்டுபிடிப்பான்; ஆண்டவரிடத்தில் இரட்சிப்பையும் பெற்றுக்கொள் வான்.</scripRef>
+        <scripRef passage="Prov.8.36"><sup>36</sup> எனக்கு விரோதமாய்ப் பாவஞ் செய்திருப்பவனோவெனில், தன் ஆத்துமத்தைக் காயப்படுத்துவான்; என்னைப் பகைக்கின்ற சமஸ்தரும் மரணத்தை நேசிக்கின்றார்கள்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="9" id="Prov.9">
+        <head>பழமொழியாகமம் 9</head>
+        <scripRef passage="Prov.9.1"><sup>1</sup> ஞானமானது தனக்கோர் வீட்டைக் கட்டி, ஏழு தூண்களையும் அறுத்து நிறுத்தினது.</scripRef>
+        <scripRef passage="Prov.9.2"><sup>2</sup> தன் பலி மிருகங்களையும் கொன்று, இரசத்தையுங் கலந்து வார்த்து தன் பந்தியை வைத்தது.</scripRef>
+        <scripRef passage="Prov.9.3"><sup>3</sup> தன் ஊழியக்காரிகளை கோட் டைக்கும், நகரத்தின் அலங்கங்களுக்கும் அனுப்பிச் சொல்லிவித்ததாவது:</scripRef>
+        <scripRef passage="Prov.9.4"><sup>4</sup> பாலனாய் இருப்பவனெவனும் என்னிடம் வருவானாக; நான் கலந்து வைத்திருக்கும் உரைத்ததாவது:</scripRef>
+        <scripRef passage="Prov.9.5"><sup>5</sup> வாருங்கள், என் அப்பத்தைச் சாப்பிட்டு உங்களுக்காக நான் கலந்து வைத்திருக்கும் இரசத்தையுங் குடியுங்கள்.</scripRef>
+        <scripRef passage="Prov.9.6"><sup>6</sup> பாலத்துவத்தை விட்டுவிட்டுச் சீவியுங்கள்; விமரிசையின் வழிகளிலும் நடவுங்கள்.</scripRef>
+        <scripRef passage="Prov.9.7"><sup>7</sup> பகடிக்காரனைப் படிப்பிக்கிறவன் தனக்குத்தானே தீமையைச் செய்கிறான்; துஷ்டனைக் கண்டிக்கிறவன் தனக்கே குறைச்சலைப் பிறப் பிக்கிறான்.</scripRef>
+        <scripRef passage="Prov.9.8"><sup>8</sup> பகடிக்காரனைக் கண்டியாதே, கண்டித்தால் உன்னைப் பகைப் பான்; ஞானியைக் கடிந்துகொண்டாலோ அவன் உன்னை நேசிப்பான்.</scripRef>
+        <scripRef passage="Prov.9.9"><sup>9</sup> ஞானிக்குத் தருணம் தா, அவனுக்கு ஞானஞ் சேரும்; நீதிமானைப் படிப்பி, அவனும் (படிப் பைப்) பெற்றுக்கொள்ளத் தீவிரிப் பான்.</scripRef>
+        <scripRef passage="Prov.9.10"><sup>10</sup> தேவ பயமே ஞானத்தின் துவக்கம்; பரிசுத்தர்களின் சாஸ்திர மாம் விமரிசை.</scripRef>
+        <scripRef passage="Prov.9.11"><sup>11</sup> ஏனெனில், என்னால் உன் ஜீவிய நாட்கள் அதிகரிக்கும்; சீவியத்தின் வருஷங்களுங் கூடும்.</scripRef>
+        <scripRef passage="Prov.9.12"><sup>12</sup> நீ ஞானியாயிருந்தால் உனக்கே இலாபம் இருக்கும்; நீ கேலிக்காரனா யிருந்தாலோ நீயே தீமையைச் சுமப் பாய்.</scripRef>
+        <scripRef passage="Prov.9.13"><sup>13</sup> மதிகெட்டவளும், சண்டைக் காரியும், பசப்பால் நிறைந்தவளும், வேறென்றும் அறியாதவளுமான ஒர் ஸ்திரீ.</scripRef>
+        <scripRef passage="Prov.9.14"><sup>14</sup> நகரத்தின் ஒர் உயர்ந்த ஸ்தலத்திலிருந்து தன் வீட்டு வாசலில் ஒர் ஆசனத்திலே உட்கார்ந்தாள்.</scripRef>
+        <scripRef passage="Prov.9.15"><sup>15</sup> வழிகடந்து செல்கின்றவர்களையும், தங்கள் பாட்டையில் செல்கின்றவர்களையும் அழைத்து:</scripRef>
+        <scripRef passage="Prov.9.16"><sup>16</sup> பாலனாயிருப்பவன் என்னிடந் திரும்புவானாக என்றாள். புத்தியில் லாதவனையும் பார்த்து:</scripRef>
+        <scripRef passage="Prov.9.17"><sup>17</sup> திருடின இரசம் அதிக மதுர மானதும், திருடின அப்பம் அதிக சுவையுள்ளதுமாம் என்றாள்.</scripRef>
+        <scripRef passage="Prov.9.18"><sup>18</sup> ஆனால் அங்கே இரட்சதர்கள் இருக்கிறார்களென்றும், அவளுடைய விருந்தாடிகள் நரக பாதாளங்களில் விழத் திரிகிறார்கள் என்றும் (புத்தியில்லாதவர்) அறிகிறதில்லை.</scripRef>
+      </div2>
+      <div2 type="chapter" n="10" id="Prov.10">
+        <head>பழமொழியாகமம் 10</head>
+        <scripRef passage="Prov.10.1"><sup>1</sup> ஞானமுள்ள புதல்வன் தன் பிதாவைச் சந்தோஷப்படுத்துகிறான்; ஆனால் மதிகெட்ட மகன் தன் மாதாவுக்குக் கஸ்தியை வருவிக்கிறான்.</scripRef>
+        <scripRef passage="Prov.10.2"><sup>2</sup> அநியாயமாய் சேகரித்த திரவி யங்கள்யாதொரு பயனையுந் தராது; நீதியோவெனில் மரணத்தினின்று விடுவிக்கும்.</scripRef>
+        <scripRef passage="Prov.10.3"><sup>3</sup> நீதிமானின் ஆன்மாவைக் கர்த்தர் பசியால் வருத்தார்; தீயோரின் பதிவிடைகளை அவர் அழித்து விடுவார்.</scripRef>
+        <scripRef passage="Prov.10.4"><sup>4</sup> பலவீனனின் எளிமையை உண் டாக்கினது; வல்லவரின் கையோ திரவியத்தைச் சித்தஞ் செய்கிறது. பொய்யானதை ஆதரவாகக் கொள் பவன் காற்றைத் தின்கிறவனைப் போதும், பறக்கும் பட்சிகளைப் பிடிக்க முயலுகிறவனைப்போலும் ஏமாறுவான்.</scripRef>
+        <scripRef passage="Prov.10.5"><sup>5</sup> அறுப்புக் காலத்தில் சேகரித்து வைக்கும் மகன் ஞானமுள்ளவன்; ஆனால் கோடைகாலத்தில் குறட்டை விட்டு உறங்குகிற மகன் வெட்கத்தைச் சம்பாதிப்பான்.</scripRef>
+        <scripRef passage="Prov.10.6"><sup>6</sup> நீதிமானின் தலைமேல் ஆண்டவருடைய ஆசீர்வாதம்; அக்கிரமிகளின் வாயில் அநீதம் மறைந்திருக்கிறது.</scripRef>
+        <scripRef passage="Prov.10.7"><sup>7</sup> நீதிமானின் நாமம் புகழப்படும்; அக்கிரமிகளின் நாமமோ நாறிப்போகும் (இகழப்படும்.)</scripRef>
+        <scripRef passage="Prov.10.8"><sup>8</sup> இருதயத்தில் ஞானமுள்ளவன் கற்பனைகளைக் கைக்கொள்ளுகிறான்; மதிகெட்டவனோ உதடுகளால் அடிபடுகிறான்.</scripRef>
+        <scripRef passage="Prov.10.9"><sup>9</sup> எதார்த்தமாய் நடக்கிறவன் நம்பிக்கையாய் நடக்கிறான்; தன் வழிகளைக் கெடுக்கிறவனோ வெளிப் படுத்தப்படுவான்.</scripRef>
+        <scripRef passage="Prov.10.10"><sup>10</sup> கண்சாடை செய்கிறவன் கஸ்தியைக் கொடுப்பான்; மதி யீனனோ உதடுகளால் அடிபடுவான்.<note type="crossReference">சர்வ. 27:25</note></scripRef>
+        <scripRef passage="Prov.10.11"><sup>11</sup> நீதிமானின் வாய் சீவிய ஊற்று; அக்கிரமிகளின் வாயில் அநீதம் மறைந்திருக்கிறது.</scripRef>
+        <scripRef passage="Prov.10.12"><sup>12</sup> பகை சச்சரவுகளை எழுப்புகின்றது; சிநேகமோ சகல பிழைகளையும் மூடுகின்றது.<note type="crossReference">1 கொரி. 13:4; 1 இரா. 4:8</note></scripRef>
+        <scripRef passage="Prov.10.13"><sup>13</sup> ஞானியின் உதடுகளில் ஞானங் காணப்படும்; இருதயமற்ற மதியீனரின் முதுகிலோ பிரம்பு காணப்படும்.</scripRef>
+        <scripRef passage="Prov.10.14"><sup>14</sup> ஞானிகள் தங்கள் மேலான அறிவைப் பாராட்டாமலிருக்கிறார்கள். மதியீனனின் வாயோ அவமானத் திற்கு அடுத்திருக்கின்றது.</scripRef>
+        <scripRef passage="Prov.10.15"><sup>15</sup> ஐஸ்வரியவானின் பொருள் அவனுக்கு அரணிக்கப்பட்ட நகர மாம்; ஏழையின் தரித்திரம் அவனை பயப்படும்படி காரணமாயிருக்கும்.</scripRef>
+        <scripRef passage="Prov.10.16"><sup>16</sup> நீதிமானின் கிரிகை சீவியத் திற்கு வழியாம்; அக்கிரமியின் வினைகளோ பாவத்திற்கு வழியாம்.</scripRef>
+        <scripRef passage="Prov.10.17"><sup>17</sup> புத்திமதியை அனுசரிப்பவன் சீவிய பாதையிலே நடக்கிறான்; கண்டனைகளைக் கைநெகிழ்பவனே அலைந்து திரிகிறான்.</scripRef>
+        <scripRef passage="Prov.10.18"><sup>18</sup> பொய்யான உதடுகளில் பகை மறைகின்றது. நிந்தையைச் சொல்லுகிறவன் மதிகேடன்.</scripRef>
+        <scripRef passage="Prov.10.19"><sup>19</sup> அதிக பேச்சில் பாவமிராமல் போகாது; தன் உதடுகளை மட்டு கட்டுகிறவனோ மகா விவேகி.</scripRef>
+        <scripRef passage="Prov.10.20"><sup>20</sup> நீதிமானின் நாவு சுத்தப்படுத் தின வெள்ளியாம்; அக்கிரமிகளின் இருதயமோ ஒரு காசும் பெறாது.</scripRef>
+        <scripRef passage="Prov.10.21"><sup>21</sup> நீதிமானின் உதடுகள் அநேகரைப் படிப்பிக்கின்றன; ஆனால் கற்றறியாதோர் இருதய அறியாமையில் மரிப்பார்கள்.</scripRef>
+        <scripRef passage="Prov.10.22"><sup>22</sup> தேவாசீர்வாதத்தால் மனிதர் திரவிய சம்பன்னராவார்கள்; துன்பமும் அவர்களைச் சேராது.</scripRef>
+        <scripRef passage="Prov.10.23"><sup>23</sup> மதிகேடன் விளையாட்டுத் தனமாய் அக்கிரமத்தைச் செய்கிறான்; ஞானத்தாலோவெனில் மனிதன் சாமர்த்தியமுள்ளவனா வான்.</scripRef>
+        <scripRef passage="Prov.10.24"><sup>24</sup> அக்கிரமி எதற்குப் பயந்திருக் கிறானோ அது அவன்மேல் வந்து விடும்; நீதிமான்களோ அவர்கள் ஆசித்த நன்மைகளைப் பெறுவார்கள்.</scripRef>
+        <scripRef passage="Prov.10.25"><sup>25</sup> கடந்துபோகிற புயலைப் போல் அக்கிரமி (நிலையாய்) இரான்; நீதிமானோ நித்திய அஸ்திவாரம் போல் ( இருப்பான்).</scripRef>
+        <scripRef passage="Prov.10.26"><sup>26</sup> பற்களுக்குப் புளிப்புங் கண்களுக்குப் புகையும் எப்படியோ அப்படியானவனாம் சோம்பேறி, தன்னை அனுப்பினவர்களுக்கு.</scripRef>
+        <scripRef passage="Prov.10.27"><sup>27</sup> தேவ பயம் தினங்களை நீடிக்கும்; அக்கிரமிகளின் வருடங்களும் குறைக்கப்படும்.<note type="crossReference">1 திமோ. 4:8 காண்க</note></scripRef>
+        <scripRef passage="Prov.10.28"><sup>28</sup> நீதிமான்களின் நம்பிக்கை ஆனந்தம்; அக்கிரமிகளின் எண்ணமோ நாசமடையும்.</scripRef>
+        <scripRef passage="Prov.10.29"><sup>29</sup> கர்த்தருடைய வழி எதார்த்த வாதிக்குத் திடனாம்; தீமையைச் செய்கின்றவர்களுக்குத் திகிலே பங்காம்.</scripRef>
+        <scripRef passage="Prov.10.30"><sup>30</sup> நீதிமான் நித்தியத்துக்கும் அசை படான்; அக்கிரமிகளோவெனில் பூமியின்மேல் வசிக்கமாட்டார்கள்.</scripRef>
+        <scripRef passage="Prov.10.31"><sup>31</sup> நீதிமானின் வாய் ஞானத்தைப் பிறப்பிக்கும், துஷ்டரின் நாவு நாச மடையும்.</scripRef>
+        <scripRef passage="Prov.10.32"><sup>32</sup> நீதிமானின் உதடுகள் பிரிய மானவைகளையும், அக்கிரமிகளின் வாய் பொல்லாதவைகளையுங் கவனிக்கிறது.</scripRef>
+      </div2>
+      <div2 type="chapter" n="11" id="Prov.11">
+        <head>பழமொழியாகமம் 11</head>
+        <scripRef passage="Prov.11.1"><sup>1</sup> கள்ளத் தராசு ஆண்டவருக்கு அருவருப்பானது; சரி நிறையே அவருடைய சித்தமாம்.</scripRef>
+        <scripRef passage="Prov.11.2"><sup>2</sup> ஆங்காரம் எங்கே இருந்ததோ அங்கேயே அவமானமும்; தாழ்ச்சி எங்கேயோ அங்கே ஞானமும் (உண்டு).</scripRef>
+        <scripRef passage="Prov.11.3"><sup>3</sup> நீதிமான்களின் எதார்த்தம் அவர்களை நடத்தும்; துஷ்டரின் சதியோ அவர்களையே நாசமாக்கும்.</scripRef>
+        <scripRef passage="Prov.11.4"><sup>4</sup> (சர்வேசுரன்) பழிவாங்கும் நாளில் செல்வம் பயன்படாது; நீதியோவெனில் மரணத்தினின்று விடுவிக்கும்.</scripRef>
+        <scripRef passage="Prov.11.5"><sup>5</sup> எதார்த்தவாளியின் நீதி அவன் மார்க்கத்தைக் காக்கும்; அக்கிரமி தன் அக்கிரமத்தில் வீழ்ந்து மடிவான்.</scripRef>
+        <scripRef passage="Prov.11.6"><sup>6</sup> செவ்வையானோரின் நீதி அவர்களை விடுவிக்கும்; துஷ்டர் தங்கள் சதிமார்க்கங்களிலே சிக்கிக் கொள்வார்கள்.</scripRef>
+        <scripRef passage="Prov.11.7"><sup>7</sup> தீய மனிதன் சாகவே அப்புறம் யாதொரு நம்பிக்கையுமிராது; பெருமை பிரீதியுள்ளோரின் எண்ணமும் அழிந்துபோகும்.</scripRef>
+        <scripRef passage="Prov.11.8"><sup>8</sup> நீதிமான் இடுக்கத்தினின்று விடுவிக்கப்பட்டான்; அக்கிரமியோ அவனுக்குப் பதிலாகக் கையளிக்கப் படுவான்.</scripRef>
+        <scripRef passage="Prov.11.9"><sup>9</sup> கபடன் தன் சிநேகிதனை வாயால் ஏய்க்கிறான்; நீதிமான்களோ நன்மையான போதகத்தால் காப்பாற்றப்படுவார்கள்.</scripRef>
+        <scripRef passage="Prov.11.10"><sup>10</sup> நீதிமான்களின் பாக்கியத்தைப் பார்த்து நகரம் களிகூரும்; அக்கிரமிகளின் அழிவைப் பார்த்து மங்கலம் கூறுவார்கள்.</scripRef>
+        <scripRef passage="Prov.11.11"><sup>11</sup> நீதிமான்களின் ஆசீர்வாதத் தாலே நகரஞ் செழித்தோங்கும்; துஷ்டரின் வாக்கால் அழியும்.</scripRef>
+        <scripRef passage="Prov.11.12"><sup>12</sup> தன் சிநேகிதனை இகழ்பவன் எவனோ அவன் மதியீனன்; ஆனால் விமரிசையுடைய மனிதன் பேசான்.</scripRef>
+        <scripRef passage="Prov.11.13"><sup>13</sup> வஞ்சனையாய் நடக்கிறவன் இரகசியங்களை வெளியாக்குகிறான்; மனப் பிரமாணியோ தன் சிநேகிதனின் இரகசியத்தை மறைக்கிறான்.</scripRef>
+        <scripRef passage="Prov.11.14"><sup>14</sup> ஆள்பவனில்லாத நாட்டுப் பிரசை அழிந்து கெடும்; ஆனால் மிக்க ஆலோசனைக்காரர் எவ் விடமோ அவ்விடம் பிரசை வாழும்.</scripRef>
+        <scripRef passage="Prov.11.15"><sup>15</sup> அந்நியனுக்காகப் பிணை யாகிறவன் துன்பத்தால் வருந்துவான்; வஞ்சனைகளுக்கு தப்பித்துக் கொள்பவனோவெனில் சுகமாயிருப் பான்.</scripRef>
+        <scripRef passage="Prov.11.16"><sup>16</sup> நாணமுடைய பெண் மகிமை பெறுவாள்; பலவான்களோ ஆஸ்திகளை அடைவார்கள்.</scripRef>
+        <scripRef passage="Prov.11.17"><sup>17</sup> இரக்கமுடைய மனிதன் தன் ஆன்மாவுக்கு நன்மைசெய்கிறான். குரூரனோ தன் சுற்றத்தாரைப் புறக்கணிக்கிறான்.</scripRef>
+        <scripRef passage="Prov.11.18"><sup>18</sup> அக்கிரமி செய்த வேலை நிலை கொள்ளாது; நீதியை விதைப் பவனுக்கோவெனில் பிரமாணிக்கமான சம்பாவனையாம்.</scripRef>
+        <scripRef passage="Prov.11.19"><sup>19</sup> சாந்தஞ் சீவியத்தையும், தீமையைச் செய்தால் மரணத்தையுஞ் சித்தஞ் செய்கின்றது.</scripRef>
+        <scripRef passage="Prov.11.20"><sup>20</sup> தீய இருதயம் ஆண்டவருக்கு அருவருப்புக்குரியது; எதார்த்தமாய் நடக்கிறவர்களில் பிரியங்கொள் வார்.</scripRef>
+        <scripRef passage="Prov.11.21"><sup>21</sup> கைக்குள் கைவைத்தாலும் தீயோன் குற்றமற்றவனாயிரான்; நீதிமான்களின் சந்ததியோ இரட்சிக்கப்படும்.</scripRef>
+        <scripRef passage="Prov.11.22"><sup>22</sup> மதியில்லா பெண்ணுடைய அழகு பன்றியின் மூக்கிலுள்ள பொன் வளையம் போலிருக்கும்.</scripRef>
+        <scripRef passage="Prov.11.23"><sup>23</sup> நீதிமான்களின் ஆசை சர்வ நலமாம்; அக்கிரமிகளின் நம்பிக் கையோ கோபாவேசமாம்.<note type="crossReference">உரோமர் 2.</note></scripRef>
+        <scripRef passage="Prov.11.24"><sup>24</sup> சிலர் தங்கள் சொத்துகளைப் பகிர்ந்து அதிக திரவியவந்தராகிறார்கள்; சிலர் தங்களுக்குச் சொந்த மல்லாதவைகளை அபகரித்தும் எப் போதுமே ஏழ்மையிலிருக்கிறார்கள்.</scripRef>
+        <scripRef passage="Prov.11.25"><sup>25</sup> நன்மையை ஆசிக்கிற ஆன்மா பூரணமடையும்; (மற்றவர்களைப்) பூரிக்கச்செய்கிறவன் தானும் பூரிக்கப் படுவான்.</scripRef>
+        <scripRef passage="Prov.11.26"><sup>26</sup> தானியத்தை மறைத்து வைக்கிறவன் பிரசைகளால் சபிக்கப்படு வான்; விற்கிறவர்களுடைய தலை மேலோவெனில் தேவ ஆசீர்வாத மிருக்கும்.</scripRef>
+        <scripRef passage="Prov.11.27"><sup>27</sup> நன்மையைச் செய்யத் தேடுகிறவன் அதிகாலையில் எழுந்திருக்கிறான்; ஆனால் தீமையைத் தேடித் திரிபவன் இவைகளாலேயே நசுக்கப் படுவான்.</scripRef>
+        <scripRef passage="Prov.11.28"><sup>28</sup> தன் ஆஸ்தியில் நம்பிக்கை வைக்கிறவன் வீழ்ந்தழிவான்; நீதிமான்களோவெனில் பசுந்துளிரைப் போல் தளிர்த்திருப்பார்கள்.</scripRef>
+        <scripRef passage="Prov.11.29"><sup>29</sup> தன் இல்லத்தைக் குழப்புகிறவன் காற்றைக் கொண்டிருப்பான்; மதியீனனும் ஞானிக்குச் சேவிப் பான்.</scripRef>
+        <scripRef passage="Prov.11.30"><sup>30</sup> நீதிமானுடைய கனி சீவிய விருட்சமாம்; ஆன்மாக்களை ஆதாயப்படுத்துகிறவன் ஞானியாயிருக்கிறான்.</scripRef>
+        <scripRef passage="Prov.11.31"><sup>31</sup> நீதிமானே இவ்வுலகில் தண்டனை பெற்றுக் கொள்ளுவானாகில் அக்கிரமியும் பாவியும் எம்மாத்திரம் அதிகமாய் (பெற மாட்டார்கள்.)<note type="crossReference">1இரா. 4:18</note></scripRef>
+      </div2>
+      <div2 type="chapter" n="12" id="Prov.12">
+        <head>பழமொழியாகமம் 12</head>
+        <scripRef passage="Prov.12.1"><sup>1</sup> போதனையைச் சிநேகிக்கிறவன் அறிவைச் சிநேகிக்கிறான்; கண்டனைகளைப் புறக்கணிக்கிறவனோவெனில் ஞானமற்றவனாம்.</scripRef>
+        <scripRef passage="Prov.12.2"><sup>2</sup> நல்லவனாயிருக்கிறவன் ஆண் டவரிடமிருந்து வரப்பிரசாதத்தை அடைவான்; தன் சுய எண்ணங்களில் ஊன்றியிருக்கிறவனோ அக்கிரமமாய் நடக்கிறான்.</scripRef>
+        <scripRef passage="Prov.12.3"><sup>3</sup> அக்கிரமத்தால் மனிதன் திடப் படமாட்டான்; நீதிமான்களுடைய வேரும் அசைக்கப்படாது.</scripRef>
+        <scripRef passage="Prov.12.4"><sup>4</sup> சுறுசுறுப்புள்ள ஸ்திரீ தன் கணவனுக்கு ஒர் கிரீடமாம்; அவமானத்துக்குரிய காரியங்களைச் செய்கிறவளோ அவனுடைய எலும்புகளின் அழுகலாம்.</scripRef>
+        <scripRef passage="Prov.12.5"><sup>5</sup> நீதிமான்களின் சிந்தனைகள் நீதியுள்ளன; அக்கிரமிகளின் ஆலோ சனைகளோ வஞ்சனையுள்ளன வாம்.</scripRef>
+        <scripRef passage="Prov.12.6"><sup>6</sup> அக்கிரமிகளின் வார்த்தைகள் பிறர் இரத்தத்தைச் சிந்தும் பதிவிடைகள்; நீதிமான்களுடைய வாக்கி யமோ அவர்களை விடுவிக்கும்.</scripRef>
+        <scripRef passage="Prov.12.7"><sup>7</sup> அக்கிரமிகளைப் புரட்டிவிட்டாலோ அவர்கள் இரார்கள்; நீதிமான்களுடைய வீடோவெனில் நிலைபெற்றிருக்கும்.</scripRef>
+        <scripRef passage="Prov.12.8"><sup>8</sup> மனிதன் தன் போதகத்தால் அறியப்படுவான்; வீணனாகவும் மூடனாகவும் இருக்கிறவனே அவமானத்துக்கு உட்படுவான்.</scripRef>
+        <scripRef passage="Prov.12.9"><sup>9</sup> தனக்கு அவசரமானவைகளைச் சம்பாதிக்கிற ஏழையானவன் பெருமை சாலியான அன்னமில்லாதவனை விட அதிக நல்லவன்.<note type="crossReference">சர்வ. 20:30</note></scripRef>
+        <scripRef passage="Prov.12.10"><sup>10</sup> நீதிமான் தன் மிருகங்களுடைய ஜீவனைக் காப்பாற்றுகிறான்; அக்கிரமிகளுடைய குடல்கள் குரூர முள்ளன.</scripRef>
+        <scripRef passage="Prov.12.11"><sup>11</sup> தன் நிலத்தை உழுபவன் அப்பத்தால் திருத்தியடைவான்; இளைப்பாற்றியைத் தேடுகிறவன் மகா மதிகெட்டவன்; மதுரசங் குடிப்பதில் காலங் கழித்துச் சந்தோஷிக்கிறவன் நிந்தையைத் தன் கொத்தளங்களில் மீத்துவைக்கிறான்.</scripRef>
+        <scripRef passage="Prov.12.12"><sup>12</sup> அக்கிரமியின் ஆசையே மகா துஷ்டருடைய ஆதரவாம்; நீதிமான்களுடைய வேரோவெனில் சுதித்து வரும்.</scripRef>
+        <scripRef passage="Prov.12.13"><sup>13</sup> உதடுகளின் பாவங்களின் நிமித்தமே துஷ்டனுக்கு நாசம் அணுகுகின்றது; நீதிமானோவெனில் இக்கட் டினின்று தப்பித்துக்கொள்வான்.</scripRef>
+        <scripRef passage="Prov.12.14"><sup>14</sup> அவனவன் தன் சுய வாக்கின் கனியாகிய நலத்தால் நிறையப்படு வான்; தன் கைகளின் கிரிகைகளுக்கேற்கவும் அவனவனுக்குப் பதிலளிக்கப்படும்.</scripRef>
+        <scripRef passage="Prov.12.15"><sup>15</sup> மதியீனன் வழியே அவன் கண்களுக்கு நல்ல வழியாக (தோன்றும்); ஞானமுள்ளவனோவெனில் ஆலோசனைகளைக் கேட்கிறான்.</scripRef>
+        <scripRef passage="Prov.12.16"><sup>16</sup> மதிகேடன் தன் கோபத்தை உடனே காட்டுகிறான்; பொல்லாப்பைச் சட்டை பண்ணாதவன் ஞான முள்ளவனாம்.</scripRef>
+        <scripRef passage="Prov.12.17"><sup>17</sup> தான் அறிந்ததைப் பேசுகிறவன் நியாயத்துக்கு சாட்சியாயிருக்கிறான்; பொய் சொல்லுகிறவனோவெனில் வஞ்சகச் சாட்சியாம்.</scripRef>
+        <scripRef passage="Prov.12.18"><sup>18</sup> வார்த்தைப்பாடு கொடுக்கிற வனுண்டு; பின் தன் மனச்சாட்சியால் கத்திபோல் குத்தப்படுகிறான்; விவேகிகளின் நாவோவெனில் சுகமாயிருக்கின்றது.</scripRef>
+        <scripRef passage="Prov.12.19"><sup>19</sup> சத்தியத்தை யுரைக்கும் உதடு என்றென்றைக்கும் ஸ்திரமாயிருக்கும்; படபடத்த சாட்சியானவனோ பொய்க்குத் (தன்) நாவை இசைக்கிறான்.</scripRef>
+        <scripRef passage="Prov.12.20"><sup>20</sup> தீமையைக் கருதுகிறவர்களின் இருதயத்தில் வஞ்சனையாம்; ஆனால் சமாதான ஆலோசனைகளைச் செய் கிறவர்களைச் சந்தோஷம் பின் தொடருகின்றது.</scripRef>
+        <scripRef passage="Prov.12.21"><sup>21</sup> நீதிமானுக்கு யாது நேரிட் டாலும் அவனைக் கஸ்திப்படுத் தாது; அக்கிரமிகளோவெனில் தின்மையால் நிரப்பப்படுவார்கள்.</scripRef>
+        <scripRef passage="Prov.12.22"><sup>22</sup> பொய்யான உதடுகள் ஆண்டவருக்கு அருவருப்பாயிருக்கின்றன; பிரமாணிக்கமாய் நடக்கிறவர்கள் அவருக்குப் பிரியப்படுகிறார்கள்.</scripRef>
+        <scripRef passage="Prov.12.23"><sup>23</sup> விவேகமுள்ள மனிதன் சாஸ் திரத்தைப் பாராட்டாமல் மறைக்கிறான்; மதியீனரின் இருதயமோ புத்தியீனத்தைக் காட்டுகின்றது.</scripRef>
+        <scripRef passage="Prov.12.24"><sup>24</sup> வல்லவர்களின் புஜம் ஆட்சி செலுத்தும்; அசமந்தமான கரமோவெனில் கப்பங்களுக்குச் சேவிக்கும்.</scripRef>
+        <scripRef passage="Prov.12.25"><sup>25</sup> மனிதனுடைய இருதயத்தில் (உள்ள) கஸ்தி அவனைத் தாழ்த்தும்; நல்ல வசனத்தால் சந்தோஷிப் பிக்கப்படுவான்.</scripRef>
+        <scripRef passage="Prov.12.26"><sup>26</sup> தன் சிநேகிதனைப்பற்றி நஷ்டத்தைக் கவனியாதவன் நீதிமானாயிருக்கிறான்; துஷ்டரின் பாதையோ அவர் களையே வஞ்சிக்கும்.</scripRef>
+        <scripRef passage="Prov.12.27"><sup>27</sup> வஞ்சகன் இலாபத்தைக் காணான்; (நீதிமானான) மனிதனின் பொருள் பொன் போல் விலைமதிக் கப்படும்.</scripRef>
+        <scripRef passage="Prov.12.28"><sup>28</sup> நீதியின் மார்க்கத்தில் சீவியம் (உண்டு); நேரற்ற வழியோ மரணத் திற்குக்கூட்டிச் செல்லுகின்றது.</scripRef>
+      </div2>
+      <div2 type="chapter" n="13" id="Prov.13">
+        <head>பழமொழியாகமம் 13</head>
+        <scripRef passage="Prov.13.1"><sup>1</sup> ஞானமுடைய மகன் பிதாவின் போதகத்தைக் (கைக்கொண்டு நடக்கிறான்); கேலிக்காரனோவெனில் கண்டிக்கப்படுகையில் செவி கொடான்.</scripRef>
+        <scripRef passage="Prov.13.2"><sup>2</sup> தன் வாயின் கனியால் மனிதன் திருப்தியடைவான்; துரோகிகளுடைய ஆன்மாவோ தீயதாம்.</scripRef>
+        <scripRef passage="Prov.13.3"><sup>3</sup> தன் வாயைக் காக்கிறவன் தன் ஆன்மாவையே காப்பாற்றுகிறான். ஆனால் பேச்சில் கவனமில்லாதிருக்கிறவன் தீமையைச் சகிப்பான்.</scripRef>
+        <scripRef passage="Prov.13.4"><sup>4</sup> வேண்டும், வேண்டாம் என்கிறான் சோம்பேறி; உழைப்போரின் ஆன்மாவோவெனில் பூரிப்படையும்.</scripRef>
+        <scripRef passage="Prov.13.5"><sup>5</sup> நீதிமான் பொய் வார்த்தையை அருவருப்பான்; அக்கிரமியோவெனில் அனுமானிக்கிறான்; தானும் அவமானப்படுவான்.</scripRef>
+        <scripRef passage="Prov.13.6"><sup>6</sup> நீதியானது நிமலனின் வழியைக் காக்கும்; அக்கிரமமோவெனில் பாவியை விழத்தாட்டுகின்றது.</scripRef>
+        <scripRef passage="Prov.13.7"><sup>7</sup> இல்லாதவன் ஒருவன் (ஒர் சமயம்) ஐசுவரியவான் போலிருக்கிறான்; ஐசுவரியவான் ஒர் சமயம் ஏழையைப் போலிருக்கிறான்.<note type="crossReference">1கொரி. 7:29-31</note></scripRef>
+        <scripRef passage="Prov.13.8"><sup>8</sup> மனிதனின் ஆஸ்தி அவனுடைய பிராணனின் மீட்பாம்; ஏழையா யிருக்கிறவனோவெனில் கஷ்டத்தைச் சகிக்கிறதில்லை.</scripRef>
+        <scripRef passage="Prov.13.9"><sup>9</sup> நீதிமான்களின் பிரகாசம் சந்தோஷத்திற்குரியது; தீயோரின் விளக்கோவெனில் அவிந்துபோகும்.</scripRef>
+        <scripRef passage="Prov.13.10"><sup>10</sup> அகங்காரிகளுக்குள் எப்போதும் சச்சரவுகளிருக்கின்றன; ஆனால் ஆலோசனையோடு எல்லாத்தையுஞ் செய்கிறவர்கள் ஞானத்தால் நடத்தப் படுகிறார்கள்.</scripRef>
+        <scripRef passage="Prov.13.11"><sup>11</sup> சடுதியான சம்பாத்தியம் குறைந்துபோகும்; மெதுவாய்க் கையில் சேர்ந்ததோ மிகுந்து வரும்.</scripRef>
+        <scripRef passage="Prov.13.12"><sup>12</sup> தாமதிக்கப்படுகிற நம்பிக்கை ஆன்மாவை வருத்துகிறது; சீவிய விருட்சமாம் நிறைவேறுகிற ஆசை.</scripRef>
+        <scripRef passage="Prov.13.13"><sup>13</sup> ஒரு காரியத்தைப் புறக்கணிக்கிறவன் எதிர்காலத்திற்குத் தன்னைக் கடமைக்கு உட்படுத்துகிறவன், கட்டளைக்குப் பயப்படுகிறவனோவெனில் சமாதானத்தில் நிலைத் திருப்பான்; வஞ்சனையுள்ள ஆன்மாக்கள் பாவங்களில் அலைகின்றன; நீதிமான்களோவெனில் இரக்க முடையவர்களாயிருக்கிறார்கள், இரக்கமும் புரிகிறார்கள்.</scripRef>
+        <scripRef passage="Prov.13.14"><sup>14</sup> மரண நாசத்தினின்று விலகும் படியாகச் சீவியச் சுனையாம் ஞானியின் கற்பனை.</scripRef>
+        <scripRef passage="Prov.13.15"><sup>15</sup> நற்போதும் நற்கீர்த்தியைத் தரும்; புறக்கணிக்கிறவர்களின் பாதை யிலோ கேடாம்.</scripRef>
+        <scripRef passage="Prov.13.16"><sup>16</sup> சூட்சமுடையோன் ஆலோ சனையோடு அனைத்தையும் செய்கிறான்; பேதையோவெனில் தன் பேதமையைத் திறந்து காட்டுகிறான்.</scripRef>
+        <scripRef passage="Prov.13.17"><sup>17</sup> துஷ்ட தூதன் தீமையில் விழுவான்; பிரமாணிக்கமுள்ள ஸ்தானா பதிக்கோவெனில் சுகமேயாம்.</scripRef>
+        <scripRef passage="Prov.13.18"><sup>18</sup> படிப்பினையைக் கை நெகிழ் பவனுக்கு வறுமையும் சிறுமையும் நேரிடும்; தன்னைக் கண்டிக்கிற வனுக்கு இணங்குகிறவனேவெனில் மகிமைப்படுத்தப்படுவான்.</scripRef>
+        <scripRef passage="Prov.13.19"><sup>19</sup> ஆசை நிறைவேறுகையில் ஆன்மா அக்களிக்கின்றது; ஆனதினால் தீமையை விட்டொழிகின்றவர்களைப் பேதைகள் அருவருக்கிறார்கள்.</scripRef>
+        <scripRef passage="Prov.13.20"><sup>20</sup> ஞானிகளுடன் நடக்கிறவன் ஞானியாவான்; மதியீனரின் சிநேகிதன் (அவர்களைப் போலாவான்).</scripRef>
+        <scripRef passage="Prov.13.21"><sup>21</sup> பொல்லாப்பு பாவிகளைப் பின்தொடருகிறது. நீதிமான்களுக்கு நன்மையே நித்திய சீவியம்.<note type="crossReference">உரோ. 6:23</note></scripRef>
+        <scripRef passage="Prov.13.22"><sup>22</sup> நல்லவன் புத்திரர் பெளத் திரரை உரிமைக்காரராக விடுகிறான்; பாவியின் சம்பத்தும் நீதிமானுக்குக் காப்பாற்றி வைக்கப்படுகிறது.</scripRef>
+        <scripRef passage="Prov.13.23"><sup>23</sup> பிதாக்களின் நிலங்களில் ஏராளமான போசனம் (உண்டு); அவையும் தீர்வையின்றியே மற்றவர்களுக்குச் சேகரிக்கப்படுகின்றன.</scripRef>
+        <scripRef passage="Prov.13.24"><sup>24</sup> பிரம்பாலடிக்கப் பயப்படுகிறவன் தன் பிள்ளையைப் பகைக்கிறான்; அவனை நேசிக்கிறவனோ கட்டாயமாய்ப் படிப்பிக்கிறான்.</scripRef>
+        <scripRef passage="Prov.13.25"><sup>25</sup> நீதிமான் புசித்துத் தன் ஆன்மா வைத் திருப்தியாக்குகிறான்; அக்கிரமிகளின் வயிறோவெனில் ஆறாததாம்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="14" id="Prov.14">
+        <head>பழமொழியாகமம் 14</head>
+        <scripRef passage="Prov.14.1"><sup>1</sup> ஞானமுடைய ஸ்திரீ தன் வீட்டைக் கட்டுகிறான்; ஞானமற்ற வனோ கட்டினதையுங் கூடக் கைகளால் அழிப்பான்.</scripRef>
+        <scripRef passage="Prov.14.2"><sup>2</sup> நேரான மார்க்கத்தில் நடந்து தேவனுக்குப் பயப்படுகிறவன். அக்கிரம வழியில் நடக்கிறவனால் இகழப்படுகிறான்.<note type="crossReference">யோபு.12:4</note></scripRef>
+        <scripRef passage="Prov.14.3"><sup>3</sup> மதி கெட்டவனின் வாயில் ஆங்காரக் கோலாம்; ஞானிகளின் உதடுகள் அவர்களைக் காக்கும்.</scripRef>
+        <scripRef passage="Prov.14.4"><sup>4</sup> எங்கே மாடுகள் இல்லையோ (அங்கே) தொழுவும் வெறுமை யாகும்; மிகுவெள்ளாண்மை எங்கேயோ அங்கே மாட்டின் பலம் வெளியாகின்றது,</scripRef>
+        <scripRef passage="Prov.14.5"><sup>5</sup> பிரமாணிக்கமுள்ள சாட்சி பொய் சொல்லான்; வஞ்சகச் சாட்சியோவெனில் பொய் சொல்லுகிறான்.</scripRef>
+        <scripRef passage="Prov.14.6"><sup>6</sup> பகடிக்காரன் ஞானத்தைத் தேடினும் கண்டுபிடியான்; விவேகிகளின் போதகம் எளிதாம்.</scripRef>
+        <scripRef passage="Prov.14.7"><sup>7</sup> மதியீனனுடன் தர்க்கம் செய்தால் அவன் விவேக வாக்கியங்களைக் கண்டுபிடியான்.</scripRef>
+        <scripRef passage="Prov.14.8"><sup>8</sup> தன் மார்க்கத்தை அறிதல் விவேக முடையவனின் ஞானமாம்; மதியீனரின் அவிவேகம் அலைதலாம்.</scripRef>
+        <scripRef passage="Prov.14.9"><sup>9</sup> மதியீனன் பாவத்தைக் கேலி பண்ணுகிறான்; பரிசுத்தமோ நீதி மான்களிடத்தில் நிலை கொள்ளும்.</scripRef>
+        <scripRef passage="Prov.14.10"><sup>10</sup> எவன் தன் ஆன்மாவின் துக்கத்தைக் கண்டுபிடித்தானோ அவன் இருதயத்தின் சந்தோஷத்திலே அந்நியன் கலக்கமாட்டான்.</scripRef>
+        <scripRef passage="Prov.14.11"><sup>11</sup> அக்கிரமிகளின் வீடு அழிக்கப்படும்; நீதிமான்களின் கூடாரங் களோவெனில் மேலோங்கி வளரும்.</scripRef>
+        <scripRef passage="Prov.14.12"><sup>12</sup> மனிதனுக்குச் சரியெனக் காணப்படுகிற வழியுண்டு; அதின் முடிவுகளோ மரணத்துக்குக் கூட்டிச் செல்லுகின்றன.</scripRef>
+        <scripRef passage="Prov.14.13"><sup>13</sup> சிரிப்பு கஸ்தியுடன் கலந் திருக்கும்; சந்தோஷம் அற்றுப் போகவே அழுகை வரும்.</scripRef>
+        <scripRef passage="Prov.14.14"><sup>14</sup> மதியீனன் தன் (அக்கிரம) கர்மங்களால் திருப்தியடைவாள்; அவனைவிட நீதிமான் திருப்தியடைவான்.</scripRef>
+        <scripRef passage="Prov.14.15"><sup>15</sup> கபடமற்றவன் எவ்வார்த் தையையும் நம்புகிறான்; சூட்ச முள்ளவனோ தன் பாத அடிகளைக் கவனிக்கிறான். வஞ்சகனான மகன் எதிலும் விர்த்தியடையான்; ஞானமுடைய அடிமைக்கோவெனில் (தன்) கிரியைகள் அனுகூலமாயிருக்கும், அவனுடைய வழியும் சீராகும்.</scripRef>
+        <scripRef passage="Prov.14.16"><sup>16</sup> ஞானவான் பயந்து தீமையினின்று விலகுகிறான்; மதியீனனோ (தன்னை) நம்பிக்கொண்டு (தீமையைப் ) புறக்கணிக்கிறான்.</scripRef>
+        <scripRef passage="Prov.14.17"><sup>17</sup> பொறுமையில்லாதவன் மதி யீனத்தைச் செய்வான்; கபடமுள்ள மனிதனோ பகைக்கப்படுவான்.</scripRef>
+        <scripRef passage="Prov.14.18"><sup>18</sup> சிறிய அறிவுடையோர் மதி யீனத்தைச் சுதந்தரிப்பார்கள்; சூட்ச முடையோர் சாஸ்திரத்தை எதிர்ப்பார்கள்.</scripRef>
+        <scripRef passage="Prov.14.19"><sup>19</sup> தீயோர் நல்லோர் முன்னும், அக்கிரமிகள் நீதிமான்களுடைய வாசல்படி முன்னிலையிலும் வீழ்ந்து கிடப்பார்கள்.</scripRef>
+        <scripRef passage="Prov.14.20"><sup>20</sup> எளியவன் தன் பந்துக்களால் (முதலாய்) பகைக்கப்படுவான்; ஆஸ்திக்காரருக்கு மித்திரர் அநேகராம்.</scripRef>
+        <scripRef passage="Prov.14.21"><sup>21</sup> தன் அயலானைப் புறக்கணிக்கிறவன் பாவஞ் செய்கிறான்; ஏழைக்கு இரங்குகிறவன் பாக்கிய வானாவான். ஆண்டவரில் நம்பிக்கையாயிருக்கிறவன் இரக்கத்தை நேசிக்கிறான்.<note type="crossReference">பழ.17:5</note></scripRef>
+        <scripRef passage="Prov.14.22"><sup>22</sup> தீமையைச் செய்கிறவர்கள் தப்பிப் போகிறார்கள்; இரக்கமுஞ் சத்தியமும் நலங்களைச் சித்தஞ் செய்கின்றன.</scripRef>
+        <scripRef passage="Prov.14.23"><sup>23</sup> எவ்வகைத் தொழிலிலுஞ் சம்பத்துண்டு; மிகு பேச்சு எங்கேயோ அங்கே அடிக்கடி எளிமையாம்.</scripRef>
+        <scripRef passage="Prov.14.24"><sup>24</sup> ஞானிகளுடைய ஆஸ்தி அவர்களுடைய முடியாம்; மூடரின் பைத்தியம் அவிவேகமாம்.</scripRef>
+        <scripRef passage="Prov.14.25"><sup>25</sup> பிரமாணிக்கமுள் சாட்சி ஆன்மாக்களை விடுவிக்கிறது; வஞ்சக முள்ளவன் அபத்தத்தைக் கக்குகிறான்.</scripRef>
+        <scripRef passage="Prov.14.26"><sup>26</sup> ஆண்டவருடைய பயம் திடத்தின் நம்பிக்கையாம்; அவனுடைய புத்திரருக்கும் நம்பிக்கையிருக்கும்.</scripRef>
+        <scripRef passage="Prov.14.27"><sup>27</sup> (ஏனெனில்) ஆண்டவருடைய பயம் மரண நாசத்தினின்று விடுதலை செய்யும் சீவியத்தின் ஊற்றாம்.</scripRef>
+        <scripRef passage="Prov.14.28"><sup>28</sup> பிரசையின் மிகுதியில் அரசனின் மேன்மை; சனத்தின் குறைவில் அரசனின் தாழ்மை.</scripRef>
+        <scripRef passage="Prov.14.29"><sup>29</sup> பொறுமையாயிருக்கிறவன் மிகு விவேகத்தைக் காட்டுகிறான்; பொறாமையாயிருக்கிறவனோவெனில் தன் மதியீனத்தை எடுத்துக் காட்டுகிறான்.</scripRef>
+        <scripRef passage="Prov.14.30"><sup>30</sup> மன பரிசுத்தம் சரீரத்தின் சுக மாம்; காய்மகாரமேவெனில் எலும்புகளின் அழுகலாம்.</scripRef>
+        <scripRef passage="Prov.14.31"><sup>31</sup> எளியவனை வருத்துகிறவன் அவனை உண்டாக்கினவரை அவமா னப்படுத்துகிறான்; ஏழைக்கு இரங்கு கிறவனோவெனில் அவரை மகிமைப் படுத்துகிறான்.</scripRef>
+        <scripRef passage="Prov.14.32"><sup>32</sup> அக்கிரமி தன் அக்கிரமத் திலேயே தள்ளப்படுவான்; நீதிமானோவென்றால் தன் மரணத்திலே நம்பியிருக்கிறான்.</scripRef>
+        <scripRef passage="Prov.14.33"><sup>33</sup> விவேகியின் இருதயத்தில் ஞானம் தங்குகிறது; அவனோ அறி வில்லாதவர்கள் அனைவரையும் படிப்பிப்பான்.</scripRef>
+        <scripRef passage="Prov.14.34"><sup>34</sup> நீதியானது மனிதனை உயர்த்துகிறது; பாவமோவெனில் அவனை நிற்பாக்கியவானாக்குகிறது.</scripRef>
+        <scripRef passage="Prov.14.35"><sup>35</sup> அறிவுடைய மந்திரி அரசனுக்குப் பிரியப்படுகிறான்; பிரயோசன மற்றவன் அவனுடைய கோபத்தை அனுபவிப்பான்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="15" id="Prov.15">
+        <head>பழமொழியாகமம் 15</head>
+        <scripRef passage="Prov.15.1"><sup>1</sup> சாந்தமான பதில் கோபத்தை அடக்கும்; கடுஞ் சொல் கோபத்தை மூட்டும்.<note type="crossReference">பழ.25:15</note></scripRef>
+        <scripRef passage="Prov.15.2"><sup>2</sup> ஞானிகளுடைய நாவு சாஸ்திரத்தை அலங்கரிக்கும்; மதிகேடரின் வாய் மதியீனத்தைக் கக்குகின்றது.</scripRef>
+        <scripRef passage="Prov.15.3"><sup>3</sup> ஆண்டவருடைய கண்கள் நல்லோரையும், தீயோரையும் எவ்விடத்திலும் நோக்குகின்றன.<note type="crossReference">சர்வ. 24:21</note></scripRef>
+        <scripRef passage="Prov.15.4"><sup>4</sup> சமாதான வாக்கு சீவிய விருட்சமாம்; அடக்கப்படாத வாய் பிராணனை நசுக்கும்.</scripRef>
+        <scripRef passage="Prov.15.5"><sup>5</sup> மதிகேடன் தன் பிதாவின் கண்டனையை நகைக்கிறான்; ஆனால் கண்டனைகளைக் காக்கிறவன் மிக விவேகியாவான். நீதித் துவம் எவ்வளவு மிகுவோ அவ்வள வாக அதிக மனத் திடனுண்டாகும்; அக்கிரமிகளின் சிந்தனைகளோவெனில் வேருடன் கலைக்கப்படும்.</scripRef>
+        <scripRef passage="Prov.15.6"><sup>6</sup> நீதிமான்களின் வீட்டில் ஏராளமான தைரியம் உண்டு; அக்கிரமியின் கிரியைகளில் கலக்கமேயாம்.</scripRef>
+        <scripRef passage="Prov.15.7"><sup>7</sup> ஞானிகளின் உதடுகள் சாஸ்திரத்தை விதைக்கின்றன; மதிகேடரின் இருதயம் விகற்பமானது.</scripRef>
+        <scripRef passage="Prov.15.8"><sup>8</sup> அக்கிரமிகளின் பலிகள் ஆண்டவருக்கு அவருப்பானவை; நீதிமான்களின் பொருத்தனைகள் அங்கீகரிக் கப்பட்டவைகள்.</scripRef>
+        <scripRef passage="Prov.15.9"><sup>9</sup> அக்கிரமியின் வழி ஆண்டவருக்கு அருவருப்பானது; நீதியைப் பின்பற்றி நடக்கிறவன் அவரால் சிநேகிக்கப்படுகிறான்.</scripRef>
+        <scripRef passage="Prov.15.10"><sup>10</sup> சீவிய வழியை விட்டு விலகின வனுக்குக் கடிய போதனை; கண்டனைகளைப் பகைக்கிறவன் சாவான்.</scripRef>
+        <scripRef passage="Prov.15.11"><sup>11</sup> நரகமும் நாசமும் (எப்பொழுதும்) ஆண்டவர் முன்னிலையில்; (இருக்கிறதுபோல) மனுமக்களுடைய இருதயங்கள் அப்படியே அதிகமாய் இருக்கின்றன.</scripRef>
+        <scripRef passage="Prov.15.12"><sup>12</sup> துஷ்டன் தன்னைக் கண்டிக் கிறவனைச் சிநேகிக்கிறதுமில்லை, ஞானிகளிடம் போகிறதுமில்லை.</scripRef>
+        <scripRef passage="Prov.15.13"><sup>13</sup> இருதயத்திலுள்ள சந்தோஷம் முகத்தில் தெரியும். மனசஞ்சலம் ஆத்துமத்தை வாதிக்கும்; மனச் சஞ்ச லத்தில் ஆன்மா குன்றிப்போகின்றது.<note type="crossReference">பழ. 17:22</note></scripRef>
+        <scripRef passage="Prov.15.14"><sup>14</sup> ஞானியின் இருதயம் போதகத்தைத் தேடுகின்றது; மதிகேடரின் வாய் அறிவீனத்தால் போஷிக்கப்படுகின்றது.</scripRef>
+        <scripRef passage="Prov.15.15"><sup>15</sup> தரித்திரனின் நாட்கள் எல்லாந் தீயன; கவலையற்ற மனமோ இடை விடாத விருந்துபோலாம்.</scripRef>
+        <scripRef passage="Prov.15.16"><sup>16</sup> தேவ பயத்துடன் கூடிய சொற்பப் பொருள் திருப்தியைத் தராத மிகு பொக்கிஷங்களையும் விட அதிக நலமாம்.</scripRef>
+        <scripRef passage="Prov.15.17"><sup>17</sup> கொழுத்த கன்றுக்குட்டி (விருந்துக்கு) பகையுடன் அழைக்கப் படுவதைவிட, வெறுங் கீரை (விருந்துக்கு) சினேகத்துடன் அழைக்கப் பட்டிருக்கிறது நன்று.</scripRef>
+        <scripRef passage="Prov.15.18"><sup>18</sup> கோபமுள்ள மனிதன் சண்டையை மூட்டுகிறான்; பொறுமைசாலி மூண்டதையுந் தணிக்கிறான்.</scripRef>
+        <scripRef passage="Prov.15.19"><sup>19</sup> சோம்பேறிகளுடைய வழி முள் வேலி போலாம்; நீதிமான்களுடைய பாதை இடறலில்லாததாம்.</scripRef>
+        <scripRef passage="Prov.15.20"><sup>20</sup> ஞானமுள்ள மகன் தன் பிதாவைச் சந்தோஷிப்பிக்கிறான்; மதிகெட்ட மனிதன் தன் மாதாவை இகழ்கிறான்.</scripRef>
+        <scripRef passage="Prov.15.21"><sup>21</sup> மதிகேடனுக்குத் (தன்) மதி கேடே சந்தோஷம்; விவேகமுள்ள மனிதன் தன் அடிகளைச் செவ்வை யாக்குகிறான்.</scripRef>
+        <scripRef passage="Prov.15.22"><sup>22</sup> ஆலோசனை எங்கே இல்லையோ அங்கே சிந்தனைகள் சிதைந்துபோகின்றன; யோசனைக் காரர் எங்கே அதிகமோ அங்கே (சிந்தனைகள்) பலப்படுகின்றன.</scripRef>
+        <scripRef passage="Prov.15.23"><sup>23</sup> மனிதன் தன் வாயின் வாக்கில் சந்தோஷிக்கிறான்; காலத்துக்கேற்ற வசனமே உத்தமமாம்.</scripRef>
+        <scripRef passage="Prov.15.24"><sup>24</sup> கற்றவன் அடி நரகத்தினின்று விலகும்படியாய்ச் சீவிய பாதை அவனுக்கு மேலானதாம்.</scripRef>
+        <scripRef passage="Prov.15.25"><sup>25</sup> ஆங்காரிகளின் வீட்டை ஆண்டவர் இடித்தழிப்பார்; விதவையின் காணி எல்லைகளையும் உறுதிப்படுத்துவார்.</scripRef>
+        <scripRef passage="Prov.15.26"><sup>26</sup> தீய சிந்தனைகள் ஆண்டவருக்கு அருவருப்பாம்; சுத்தமும் மகா அழகானதுமாகிய வசனம் அவரால் உறுதிப்படுத்தப்படும்.</scripRef>
+        <scripRef passage="Prov.15.27"><sup>27</sup> உலோபத்தைப் பின்பற்றுகிறவன் தன் வீட்டைக் குழப்புகிறான்; சம்பத்துக்களைப் பகைக்கிறவனோவெனில் சீவிப்பான்; இரக்கத்தாலும் விசுவாசத்தாலும் பாவங்கள் நிவாரண மாகின்றன; தேவ பயத்தாலோவெனில் எவனுந் தீமையினின்று விலகுகிறான்.<note type="crossReference">பழ.16:6</note></scripRef>
+        <scripRef passage="Prov.15.28"><sup>28</sup> நீதிமானின் மனஞ் சிரவணத்தைத் தியானிக்கின்றது; அக்கிரமிகளின் வாய் தின்மைகளால் நிறைந்து தளம்புகின்றது.</scripRef>
+        <scripRef passage="Prov.15.29"><sup>29</sup> ஆண்டவர் அக்கிரமிகளுக்கு அகல இருக்கின்றார்; நீதிமான்களுடைய பிரார்த்தனைகளைக் கேட்டருளுகிறார்.</scripRef>
+        <scripRef passage="Prov.15.30"><sup>30</sup> நேத்திர வெளிச்சம் ஆன்மா வைச் சந்தோஷிப்பிக்கின்றது; நற்கீர்த்தி எலும்புகளைப் புஷ்டி யாக்குகின்றது.</scripRef>
+        <scripRef passage="Prov.15.31"><sup>31</sup> சீவியத்தின் கண்டனைகளைக் கேட்கிற செவியுடையவன் ஞானிகளின் மத்தியில் குடியிருப்பான்.</scripRef>
+        <scripRef passage="Prov.15.32"><sup>32</sup> போதனையை நிந்திக்கிறவன் தன் ஆன்மாவைப் புறக்கணிக்கிறான்; கண்டனைகளுக்கு இணங்குகிறவனோவெனில் தன் இருதயத்தை ஆண்டு கொள்ளுவான்.</scripRef>
+        <scripRef passage="Prov.15.33"><sup>33</sup> தேவ பயமே ஞான போதினி; தாழ்மை மகிமைக்கு முன்செல்கின்றது.</scripRef>
+      </div2>
+      <div2 type="chapter" n="16" id="Prov.16">
+        <head>பழமொழியாகமம் 16</head>
+        <scripRef passage="Prov.16.1"><sup>1</sup> ஆன்மாவிலுங் கருத்து கொள்ளு தல் மனிதனுடையது; அவனது நாவை ஆளுவது சர்வேசுரனுடையது.<note type="crossReference">அரு.15:5; 2 கொரி. 3:5</note></scripRef>
+        <scripRef passage="Prov.16.2"><sup>2</sup> மனிதனுடைய கிரியைகள் எவையும் அவனுடைய கண்களுக்கு நன்றாயிருக்கின்றன; (ஆனால்) அவன் உள்ளதை (பரிசோதித்து) நிற்கிறவர் ஆண்டவரே.</scripRef>
+        <scripRef passage="Prov.16.3"><sup>3</sup> உன் கிரிகைகளை ஆண்டவருக்குத் திறந்து காட்டினால் உன் சிந்தனைகள் சீர்படுத்தப்படும்.</scripRef>
+        <scripRef passage="Prov.16.4"><sup>4</sup> ஆண்டவர் சகலமானவை களையுந் தமக்காகவே செய்திருக்கிறார்; அக்கிரமியையுங்கூடத் தண்டனை தினத்துக்காகத்தான்.</scripRef>
+        <scripRef passage="Prov.16.5"><sup>5</sup> ஆங்காரிகளனைவரும் ஆண்டவருக்கு அருவருப்பாயிருக்கிறார்கள் (அவருக்கு உதவியாக அவனை) கைக்குள் கையை வைத்தாலும் அவன் தண்டனைக்குத் தப்பபித்துக் கொள்ளான்; சன்மார்க்கத்தின் துவக்கம் நீதியைச் செய்தலாம்; அதுவும் பலிகளைப் படைப்பதை விட தேவனுக்கு அதிக பிரியமானது.</scripRef>
+        <scripRef passage="Prov.16.6"><sup>6</sup> இரக்கமும் சத்தியமும் அக்கிரமத்தை நிவர்த்தி செய்யும். ஆண்டவரின் பயமிருந்தால் பாவத்தை விட்டு விலகக் கூடுமாயிருக்கும்.<note type="crossReference">பழ. 15:27</note></scripRef>
+        <scripRef passage="Prov.16.7"><sup>7</sup> மனிதன் வழிகள் ஆண்டவருக்குப் பிரியப்படுமாயின், இம்மனி தன் தன் சத்துருக்களையுங் கூடச் சமாதானப்படுத்துவான்.</scripRef>
+        <scripRef passage="Prov.16.8"><sup>8</sup> அக்கிரமத்தோடு திருப்தி யடைவதைவிட நீதியோடு வறுமைப் படுகிறது நன்று.</scripRef>
+        <scripRef passage="Prov.16.9"><sup>9</sup> மனிதனுடைய இருதயம் தன் வழியைச் சீர்படுத்துகின்றது; ஆனால் சர்வேசுரன் தாமே அவனுடைய பாத வடிகளை நடத்திக்கொண்டு வருகிறார்.</scripRef>
+        <scripRef passage="Prov.16.10"><sup>10</sup> அரசனின் வாக்கியம் தேவ வாக்கியமாம்; அவனுடைய வாயும் நீதித் தீர்வையில் தவறாது.</scripRef>
+        <scripRef passage="Prov.16.11"><sup>11</sup> ஆண்டவருடைய தீர்வைகள் நிறையுந் தராசுமாம்; அவருடைய கிரிகைகளெல்லாஞ் சாக்கிலுள்ள நிறை கற்களாம்.</scripRef>
+        <scripRef passage="Prov.16.12"><sup>12</sup> அக்கிரமஞ் செய்வோர் அரசனுக்கு அருவருப்பானவர்கள்; ஏனெனில், நீதியாலே (அவன்) சிம்மாசனம் நிலைபெறுகின்றது.</scripRef>
+        <scripRef passage="Prov.16.13"><sup>13</sup> சத்தியத்தை உரைக்கும் உதடுகளே அரசனுக்குப் பிரியமானவைகள்; நேர்மையானவற்றைப் பேசுகிறவன் நேசிக்கப்படுவான்.</scripRef>
+        <scripRef passage="Prov.16.14"><sup>14</sup> இராஜ கோபமே மரணத்தின் தூதர்; ஞானமுடைய மனிதன் இக் கோபத்தை அமர்த்துவான்.</scripRef>
+        <scripRef passage="Prov.16.15"><sup>15</sup> அரசனுடைய முக சந்தோ ஷத்தில் சீவியம்; அவருடைய சாந்தமும் வசந்த காலத்து மழை போலாம்.</scripRef>
+        <scripRef passage="Prov.16.16"><sup>16</sup> பொன்னைவிட உத்தமமாயிருக்கிற ஞானத்தைக் கொண்டிரு; வெள்ளியிலும் விலையுயர்ந்ததாய் இருக்கிற விவேகத்தை அடைந்து கொள்.</scripRef>
+        <scripRef passage="Prov.16.17"><sup>17</sup> நீதிமான்களுடைய பாதை தீமையை விலக்குகின்றது; தன் ஆன்மாவை எவன் காக்கிறனோ அவன் தன் வழியைக் காக்கிறான்.</scripRef>
+        <scripRef passage="Prov.16.18"><sup>18</sup> ஆங்காரம் முன்னும் நஷ்டம் பின்னும் வருமுன்னே மனம் செருக் குறும்.</scripRef>
+        <scripRef passage="Prov.16.19"><sup>19</sup> ஆங்காரிகளுடன் கொள்ளைப் பொருட்களைப் பங்கிடுவதை விடச் சாந்தமுள்ளவர்களுடன் சிறுமைப் படுவது அதிக நல்லது.</scripRef>
+        <scripRef passage="Prov.16.20"><sup>20</sup> வார்த்தையில் கதித்தவன் நன்மையைக் கண்டுபிடிப்பான்; ஆண்டவரில் நம்பிக்கையாயிருக் கிறவனே பாக்கியவானாம்.</scripRef>
+        <scripRef passage="Prov.16.21"><sup>21</sup> இருதயத்தில் ஞானமுடை யோன் விவேகியென்றும் அழைக்கப் படுவான்; வாய்ச்சாலக மதுரனோ மேலானவற்றைப் பெறுவான்.</scripRef>
+        <scripRef passage="Prov.16.22"><sup>22</sup> ஞானத்தைக் கற்று அறிகிறவனுக்கு (அது) சீவிய ஊற்றாம்; மதிகேடரின் படிப்பினை பைத்தியமாம்.</scripRef>
+        <scripRef passage="Prov.16.23"><sup>23</sup> ஞானியின் இருதயம் அவன் வாயைப் படிப்பிக்கும்; அவன் உதடுகளின் வாக்கியத்தால் ஞானம் பெருகி வரும்.</scripRef>
+        <scripRef passage="Prov.16.24"><sup>24</sup> நல்ல வார்த்தைகள் தேனைப் போல (இன்பமாயிருக்கும்) திரேகத்தின் சுகமும் ஆன்மாவின் மதுரமாயிருக்கும்.</scripRef>
+        <scripRef passage="Prov.16.25"><sup>25</sup> மனிதனுக்கு நேர்மையானதென்று தோன்றுகிற மார்க்கமுண்டு; ஆனால் அதின் கடைசி எல்லைகள் மரணத்துக்குக் கூட்டிச் செல்கின்றன.</scripRef>
+        <scripRef passage="Prov.16.26"><sup>26</sup> உழைக்கிறவன் தனக்காகவே உழைக்கிறான்; ஏனெனில், அவன் வாயே அவனைக் கட்டாயப்படுத்துகின்றது.</scripRef>
+        <scripRef passage="Prov.16.27"><sup>27</sup> தீய மனிதன் தீமையைச் செய்யப் பிரயாசைப்படுகிறான்; அவனுடைய உதடுகளிலும் அக்கினி பற்றியெரியும்.</scripRef>
+        <scripRef passage="Prov.16.28"><sup>28</sup> கெட்டுப்போன மனிதன் சச்ச ரவை மூட்டுகிறான்; வாயாடியும் அரசரைப் பிரிக்கிறான்.</scripRef>
+        <scripRef passage="Prov.16.29"><sup>29</sup> அநீதனான மனிதன் தன் அய லானை ஏமாற்றி அவனைத் தீய வழியில் கூட்டிச் செல்கின்றான்.</scripRef>
+        <scripRef passage="Prov.16.30"><sup>30</sup> தன் கண்ணை மூடிக்கொண்டு உதடுகளைக் கடித்துக்கொண்டு, பொல்லாப்பைச் சிந்திக்கிறவன், அதையே செய்வான்.</scripRef>
+        <scripRef passage="Prov.16.31"><sup>31</sup> நீதியின் மார்க்கங்களின் காணப்படும் விருத்தாப்பியமே மகிமையின் முடியாம்.</scripRef>
+        <scripRef passage="Prov.16.32"><sup>32</sup> வல்லவனை விடப் பொறுமை சாலி உத்தமன்; நகரங்களை முற்றிக் கையிட்டவனைவிடத் தன் மனதை ஆய்பவன் உத்தமன்.</scripRef>
+        <scripRef passage="Prov.16.33"><sup>33</sup> மடிப்பில் திருவுளச் சீட்டு போடப்படும்; ஆனால் திருவுளம் சர்வேசுரனால் வெளிப்படுத்தப்படும்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="17" id="Prov.17">
+        <head>பழமொழியாகமம் 17</head>
+        <scripRef passage="Prov.17.1"><sup>1</sup> சுவையான கறி பதார்த்தங்களால் நிறைந்த சண்டை போடும் வீட்டை விட சமானதானத்துடன் ஒரு பிடி வெறுஞ் சாதம் சாப்பிடுவது அதிக நலம்.</scripRef>
+        <scripRef passage="Prov.17.2"><sup>2</sup> ஞானமுள்ள ஊழியன் மதி யீனப் பிள்ளைகளுக்கு மேலாவான்; அன்றியே அவன் சகோதரருக்குள் காணியாட்சியில் ஒரு பங்கும் பெறுவான்.<note type="crossReference">சர்வ. 10:28</note></scripRef>
+        <scripRef passage="Prov.17.3"><sup>3</sup> வெள்ளி நெருப்பிலும் பொன் உலையிலும் பரீட்சிக்கப்படுவது போல் ஆண்டவரும் இருதயங்களைச் சோதித்தறிகிறார்.</scripRef>
+        <scripRef passage="Prov.17.4"><sup>4</sup> துஷ்டன் வசை நாவுக்குக் கீழ்ப்படிகிறான்; வஞ்சகன் பொய்யான உதடுகளுக்குப் பணிகிறான்.</scripRef>
+        <scripRef passage="Prov.17.5"><sup>5</sup> ஏழையைப் புறக்கணிக்கிறவன் அவனைப் படைத்தவரையே பழிக்கிறவன்; பிறரின் நாசத்தால் சந்தோஷிக் கிறவனோ தண்டனையடை யாமலிரான்.<note type="crossReference">பழ.14:31</note></scripRef>
+        <scripRef passage="Prov.17.6"><sup>6</sup> புத்திரரின் புத்திரரோ விருத் தாப்பியரின் முடியாம்; புத்திரருடைய மகிமையோ அவர்கள் பிதாக்களேயாம்.</scripRef>
+        <scripRef passage="Prov.17.7"><sup>7</sup> அலங்கார வார்த்தைகள் மதிகேடனாக்கும், பொய்யான உதடுகள் அரசனுக்கும் பொருந்தினவையல்ல.</scripRef>
+        <scripRef passage="Prov.17.8"><sup>8</sup> எதிர்பார்த்திருப்பவனின் நம்பிக்கை மிகச் சிறந்த மாணிக்க மாம்; அவன் எங்கே திரும்பினாலும் விவேகமாய்க் கண்டுபிடிக்கிறான்.</scripRef>
+        <scripRef passage="Prov.17.9"><sup>9</sup> குற்றத்தை மறைக்கிறவன் சிநேகத்தைத் தேடுகிறான்; கோள் சொல்லுகிறவனோ ஐக்கியமுள்ளவர்களைப் பிரிக்கிறான்.</scripRef>
+        <scripRef passage="Prov.17.10"><sup>10</sup> விவேகிக்குச் (செய்யப்பட்ட) ஒரு கண்டனமானது மதிகெட்டவனுக்குச் (செய்யப்பட்ட) நூறு காயங் களைவிட அதிக பயன்படும்.</scripRef>
+        <scripRef passage="Prov.17.11"><sup>11</sup> துஷ்டன் எப்போதுஞ் சண் டையைத் தேடுகிறான்; அவனுக்கு விரோதமாய் கொடிய தூதன் அனுப்பப்படுவான்.</scripRef>
+        <scripRef passage="Prov.17.12"><sup>12</sup> தன் மதியீனத்தில் நம்பிக்கை வைத்திருக்கிற மடையனைப் பார்ப் பதை விடத் தன் குட்டிகளை இழந்த பெண் கரடியைப் பார்ப்பது அதிக நல்லது.</scripRef>
+        <scripRef passage="Prov.17.13"><sup>13</sup> நன்மைக்குத் தின்மை செய்கிறவன் எவனோ அவனுடைய வீட்டில் நின்று தின்மையே ஒழியாது.</scripRef>
+        <scripRef passage="Prov.17.14"><sup>14</sup> தண்ணீரைத் திறக்கிறவன் போலாம் சச்சரவுக்கும் காரணமான வன்; அவன் நிந்தைப்படுமுன்னமே நியாயத்தை கைநெகிழ்கிறான்.</scripRef>
+        <scripRef passage="Prov.17.15"><sup>15</sup> குற்றவாளியைக் குற்றமற்றவனென்றும் குற்றுமில்லாதவனைக் குற்றவாளியென்றும். தீர்மானிக் கிறவர்கள் தேவனிடம் அருவருப்புக் குரியவர்களாயிருக்கிறார்.<note type="crossReference">இசை. 5:23</note></scripRef>
+        <scripRef passage="Prov.17.16"><sup>16</sup> ஞானத்தை விலைக்கு வாங்கக்கூடாதிருக்கையில் மதியீனனுக்கு ஆஸ்தியிருந்தும் பிரயோசனமென்ன? தன் வீட்டை உயரமாய்க் கட்டுகிறவன் கற்றுக்கொள்ளமாட் டாதவன் (தன் அறியாமையினால்) தின்மைக்காளாவான்.</scripRef>
+        <scripRef passage="Prov.17.17"><sup>17</sup> சிநேகிதவனாயிருக்கிறவன் எக்காலமும் நேசிக்கிறான்; இக்கட் டிலேயும் சகோதரனாவான்.</scripRef>
+        <scripRef passage="Prov.17.18"><sup>18</sup> மதிகெட்ட மனிதன் தன் சிநேகிதனுக்குப் பிணையாளியான பின் கைதட்டி மகிழ்வான்.</scripRef>
+        <scripRef passage="Prov.17.19"><sup>19</sup> பிரிவினைச் சிந்திக்கிறவன் சச்சரவை நேசிக்கிறான். தன் வாசலை உயர்த்துகிறவனும் நாசத்தையே தேடுகிறான்.</scripRef>
+        <scripRef passage="Prov.17.20"><sup>20</sup> துஷ்ட இருதயமுடையோன் நன்மையைக் காணான்; ஈரர்த்தமுள்ள வார்த்தைகளைப் பேசுகிறவன் தீமையில் சிக்கிக்கொள்வான்.</scripRef>
+        <scripRef passage="Prov.17.21"><sup>21</sup> மதியீனன் தனக்கு நிந்தை யாகவே பிறந்திருக்கிறான்; அல்லாம லுந் தந்தையுங்கூட மதியீனனைப் பற்றிச் சந்தோஷியான்.</scripRef>
+        <scripRef passage="Prov.17.22"><sup>22</sup> ஆனந்திக்கிற மனம் உடலை மலரச் செய்கிறது; துயரமான மனம் எலும்புகளைகூட வற்றச்செய்கிறது.<note type="crossReference">பழ. 15:13</note></scripRef>
+        <scripRef passage="Prov.17.23"><sup>23</sup> நீதியின் மார்க்கங்களைக் கெடுக்கத் துஷ்டன் இரகசியமாய் வெகுமதிகளை வாங்குகிறான்.</scripRef>
+        <scripRef passage="Prov.17.24"><sup>24</sup> விவேகியின் முகத்தில் ஞானம் பிரகாசிக்கின்றது; மதியீனரின் கண்கள் பூமியின் கோடிகளில் (திரிகின்றன.)<note type="crossReference">சங். 2:14; 8:1</note></scripRef>
+        <scripRef passage="Prov.17.25"><sup>25</sup> மதிகெட்ட மகன் தந்தைக்குக் கோபமுந் தன்னைப் பெற்ற தாய்க்குக் கஸ்தியுமாம்.</scripRef>
+        <scripRef passage="Prov.17.26"><sup>26</sup> நீதிமானுக்கு நஷ்டம் வருவித் தாலும், நேர்மையானவைகளைத் தீர்க்கிற அரசனை அடித்தலும் நன்றன்று.</scripRef>
+        <scripRef passage="Prov.17.27"><sup>27</sup> மிதமிஞ்சின வார்த்தைகளைப் பகராதவன் விவேகியும், கல்விமானும், விலைபெறமுடியாத அறிவுடையோனாம்.<note type="crossReference">யாக. 1:9</note></scripRef>
+        <scripRef passage="Prov.17.28"><sup>28</sup> மதியீனனுங்கூட மெளனமா யிருப்பானாகில் ஞானியாகவும், தன் உதடுகளை மூடுவானாகில் அறிவுடை யோனாகவும் மதிக்கப்படுவான்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="18" id="Prov.18">
+        <head>பழமொழியாகமம் 18</head>
+        <scripRef passage="Prov.18.1"><sup>1</sup> தன் சிநேகிதனை விட்டுப் பிரிய விரும்புகிறவன் சமயம் தேடுவான். அவன் எக்காலத்தும் நிந்தைக்குரிய வனாயிருக்கிறான்.</scripRef>
+        <scripRef passage="Prov.18.2"><sup>2</sup> அவன் மனிதன் இச்சையின்படி நீ பேசாவிடில், மதிகெட்டவன் விவேகத்தின் வார்த்தைகளை ஏற்றுக் கொள்ளான்.</scripRef>
+        <scripRef passage="Prov.18.3"><sup>3</sup> அக்கிரமி பாவப் பாதாள அடியில் வந்தபின் நிந்தனைக்கு ஆளாவான்; அதனால் அவமானமும், வெட் கமும்; அவனைப் பின்தொடருகிறது.</scripRef>
+        <scripRef passage="Prov.18.4"><sup>4</sup> மனிதனின் வாயினின்று (புறப்படுகிற) வார்த்தைகள் ஆழமான நீரைப் (போலாம்); ஞான ஊற்றும் பிரவாக அருவி (போலாம்).</scripRef>
+        <scripRef passage="Prov.18.5"><sup>5</sup> சத்தியத்திற்கு விரோதமான தீர்ப்பு சொல்லவேண்டி துஷ்டனின் விஷயத்திலே முகத்தாட்சணியமாயிருக்கிறது நன்றன்று.</scripRef>
+        <scripRef passage="Prov.18.6"><sup>6</sup> மதிகெட்டவனின் உதடுகள் சச்சரவுகளில் தன்னைக் கலக்கு கின்றன; அவன் வாயுஞ் சண்டையை மூட்டுகின்றது.</scripRef>
+        <scripRef passage="Prov.18.7"><sup>7</sup> மதிகெட்டவனின் வாக்கியம் அவனுக்கு நஷ்டமாய் போம்; அவனுடைய உதடுகளால் அவனுடைய ஆத்துமத்திற்கு நாசம் நேரிடும்.</scripRef>
+        <scripRef passage="Prov.18.8"><sup>8</sup> இரு நாவுடையோனின் வார்த்தைகள் எதார்த்தமானவை போலாம்; அவைகளோ மனதுக் குள்ளே நுழைந்து செல்கின்றன. சோம்பேறியானவன் கஷ்டத்திற்கு பயப்படுவான்; வீர தைரியத்தவர்கள் பசியடைவார்கள்.</scripRef>
+        <scripRef passage="Prov.18.9"><sup>9</sup> தன் வேலையில் சோம்பேறியும் அசட்டையுமாயிருக்கிறவன் தன் வேலையைக் கெடுக்கிறவனுடைய சகோதரனாம்.</scripRef>
+        <scripRef passage="Prov.18.10"><sup>10</sup> மகா திடமான உப்பரிகை யாம் ஆண்டவரின் நாமம்; நீதிமான் அதனிடம் ஒடுகிறான்; அதனால் அவன் உயர்த்தவும்படுவான்.</scripRef>
+        <scripRef passage="Prov.18.11"><sup>11</sup> ஐசுவரியவானின் பொருள் அவனுடைய பலத்தின் நகரியும், அவனைச் சுற்றிலுமுள்ள பலமான மதிலும்போலாம்.</scripRef>
+        <scripRef passage="Prov.18.12"><sup>12</sup> தாழ்வு வருமுன் மனிதன் தன் மனதில் ஆங்காரம் கொள்வான்; மகிமைப்படுத்தப்படுமுன்னே தாழ்த்தப்படுகின்றது.</scripRef>
+        <scripRef passage="Prov.18.13"><sup>13</sup> வினாவுமுன் மறுமொழி சொல்லுகின்றவன் தன்னை மதியீனனாகவும், அவமானத்துக்குப் பாத்திர னாகவுங் காட்டுகிறான்.</scripRef>
+        <scripRef passage="Prov.18.14"><sup>14</sup> மனிதனுடைய தைரியம் அவனுடைய பலவீனத்தைத் தாங்குகின்றது; ஆனால் கோபிப்பதற்குச் சார்பான மனதைச் சகிப்பவனார்?</scripRef>
+        <scripRef passage="Prov.18.15"><sup>15</sup> விவேகமான அறிவு ஞானத்தை அடையும்; ஞானிகளோவெனில் தங்கள் செவியை போதனைக்குச் சாய்க்கின்றார்கள்.</scripRef>
+        <scripRef passage="Prov.18.16"><sup>16</sup> மனிதன் கொடைகள் அவன் வழியை அகலமாக்கி, அரசனின் முன்பாக அவனுக்கு ஸ்தலத்தை உண்டாக்குகின்றது.</scripRef>
+        <scripRef passage="Prov.18.17"><sup>17</sup> நீதிமான் முந்தினவனாய்த் தன்னையே குற்றஞ் சாட்டுகிறவனாயிருக்கிறான்; அவன் சிநேகிதன் வந்து அவனைச் சோதித்தறிவான்.</scripRef>
+        <scripRef passage="Prov.18.18"><sup>18</sup> அதிர்ஷ்டச் சீட்டு பிடிவாதங்களை அடக்குகின்றது; அது வல்லவர்கள் மத்தியிலுங்கூட நியாயந் தீர்க்கின்றது.</scripRef>
+        <scripRef passage="Prov.18.19"><sup>19</sup> சகோதரனால் உதவிபெறுகிற சகோதரன் பலமான நகரிபோலாம்; (அவர்களுடைய) தீர்ப்புகளும் நகர வாசல் படிகளின் தாழ்ப்பாள் போலாம்.</scripRef>
+        <scripRef passage="Prov.18.20"><sup>20</sup> மனிதனுடைய வாயின் பலனால் அவன் வயிறு நிறையும்; அவனுடைய உதடுகளிலிருந்து புறப்படும் வாக்கியங்களால் திருப்தியடைவான்.</scripRef>
+        <scripRef passage="Prov.18.21"><sup>21</sup> மரணமுஞ் சீவியமும் நாவிலிருந்து அதை நேசிக்கிறவர்களே அதின் கனிகளைத் தின்பார்கள்.</scripRef>
+        <scripRef passage="Prov.18.22"><sup>22</sup> நல்ல மனைவியைத் கண்டு பிடிக்கிறவன் நன்மையைக் கண்டு பிடிக்கிறான்; அது கொடுத்த சந்தோ ஷத்துக்குரிய கொடையாம். நல்ல மனைவியை தள்ளிவிடுகிறவன் நன்மையைத் தள்ளிவிடுகிறான்; விபசாரியை வைத்திருக்கிறவனோவென்றால் மதிகேடனும் அக்கிரமியுமாயிருக்கிறான்.</scripRef>
+        <scripRef passage="Prov.18.23"><sup>23</sup> ஏழை மன்றாடிப் பேசுவான்; ஐசுவரியவான் கடுமையாய்க் கத்து வான்.<note type="crossReference">சர்வ. 11:8</note></scripRef>
+        <scripRef passage="Prov.18.24"><sup>24</sup> அநேகருக்கு பிரியமுள்ள மனிதன் சகோதரனைவிட அதிகமாய் அவர்களால் நேசிக்கப்படுவான்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="19" id="Prov.19">
+        <head>பழமொழியாகமம் 19</head>
+        <scripRef passage="Prov.19.1"><sup>1</sup> தன் உதடுகளைப் புரட்டுகிற மதிகெட்ட ஆஸ்திவந்தனை விடத் தன் எதார்த்தத்தில் உலாவுகிற தரித்திரன் அதிக நல்லவனாம்.</scripRef>
+        <scripRef passage="Prov.19.2"><sup>2</sup> ஞான அறிவில்லாத இடத்தில் நன்மையில்லை; எதார்த்தமாய் நடக்கும் எளியவன், மதியீனனும் கபடமாய் பேசுகிறவனுமான ஆஸ்திக் காரனைவிட அதிக நல்லவன். விசை யாய் நடக்கிறவனுடைய கால்கள் இடறும்.</scripRef>
+        <scripRef passage="Prov.19.3"><sup>3</sup> மனிதனுடைய மதியீனம் அவனைத் தடுமாறப் பண்ணுகிறது; அவன் தேவனுக்கு விரோதமாயும் எரிச்சலாயுமிருக்கிறான்.</scripRef>
+        <scripRef passage="Prov.19.4"><sup>4</sup> ஆஸ்தி மிகச் சிநேகிதரைச் சேர்க்கும்; ஆனால் ஏழையின் சுற்றத் தாரோ அவனை விட்டுப் பிரிந்து போகிறார்கள்.</scripRef>
+        <scripRef passage="Prov.19.5"><sup>5</sup> பொய்ச்சாட்சி சொல்லுகிறவன் தன்டனையடையாமலிரான்; தப்பறைகளைப் பேசுகிறவனு தப்பித்துக்கொள்ளான்.</scripRef>
+        <scripRef passage="Prov.19.6"><sup>6</sup> வல்லவனைச் சங்கிப்பவர் பலர்; வெகுமதி கொடுப்பவனுக்குஞ் சிநேகிதருண்டு.</scripRef>
+        <scripRef passage="Prov.19.7"><sup>7</sup> ஆறுதலான வார்த்தையைத் தேடுவான் (ஏழையானவன்); ஆனால் ஒன்றும் அகப்படாது. ஏழையின் சகோதரரோ அவனைப் பகைக்கிறார்கள்; அதுவுந் தவிர அவன் சிநேகிதரும் அவனை விட்டுத் தூர அகன்றார்கள்.</scripRef>
+        <scripRef passage="Prov.19.8"><sup>8</sup> அறிவுடையோன் தன் ஆன்மா வைச் சிநேகிக்கிறான்; விவேகத்தைக் காக்கிறவனும் நன்மையைக் கண்டடைவான்.</scripRef>
+        <scripRef passage="Prov.19.9"><sup>9</sup> பொய்ச்சாட்சிக்காரன் தண்டனை யடையாமலிரான்; தப்பறைகளைப் பேசுகிறவனும் நாசமாவான்.</scripRef>
+        <scripRef passage="Prov.19.10"><sup>10</sup> மதிகெட்டவன் இன்பம் அடையவும் அடிமை அரசரை நடத்தவும் தகாது.</scripRef>
+        <scripRef passage="Prov.19.11"><sup>11</sup> மனிதனின் அறிவு அவன் பொறுமையால் விளங்கும்; அக்கிரமங்களை விட்டொழிவதே அவனுடைய மகிமையாகும்.</scripRef>
+        <scripRef passage="Prov.19.12"><sup>12</sup> சிங்கத்தின் கர்ச்சனை எப்படியோ அப்படியாம் அரசனின் கோபம்; புல்லின் மேல் பனி நீர் எப்படியோ அப்படியாம் அவனுடைய தயாளம்.</scripRef>
+        <scripRef passage="Prov.19.13"><sup>13</sup> பிதாவின் கஸ்தியாம் மதிகெட்ட மகன்; இடைவிடாமல் ஒழுகு கின்ற கூரைபோலாம் சச்சரவுக் காரியான ஸ்திரீ.</scripRef>
+        <scripRef passage="Prov.19.14"><sup>14</sup> மனையுந் தனமுந் தாய் தந்தை யரால் தரப்படுகின்றன; ஆனால் தக்க விவேகமுள்ள மனைவி ஆண்ட வராலேயே.</scripRef>
+        <scripRef passage="Prov.19.15"><sup>15</sup> சோம்பலினால் மயக்கம் உண்டாக்கும் தூக்கம் மேலனுப்புகின்றது; உரோசமற்ற ஆத்தும முடையோன் பசியால் வருத்தப்படுவான்.</scripRef>
+        <scripRef passage="Prov.19.16"><sup>16</sup> கற்பனையைக் காக்கிறவன் தன் ஆன்மாவைக் காக்கிறான்; ஆனால் தன் வழியை அசட்டை பண்ணுகிறவன் வதைக்கப்படுவான்.</scripRef>
+        <scripRef passage="Prov.19.17"><sup>17</sup> ஏழைக்கு இரங்குகிறவன் ஆண்டவருக்கு வட்டிக்குக் கொடுக்கிறான்; அவரும் அவனுக்குக் கைம்மா றளிப்பார்.</scripRef>
+        <scripRef passage="Prov.19.18"><sup>18</sup> உன் புத்திரன் (திருந்துவான்) என்னும் நம்பிக்கையுடன் அவனைப் படிப்பி; ஆனால் அவனுக்கு சாவு வரும்படி எதையுஞ் செய்யத் தீர்மானியாதே.</scripRef>
+        <scripRef passage="Prov.19.19"><sup>19</sup> பொறையற்றவன் நஷ்ட மடைவான்; அவனை நீ ஒருதரம் மீட்டிரட்சித்தாலும், மீண்டும் நஷ்ட மடைவான்.</scripRef>
+        <scripRef passage="Prov.19.20"><sup>20</sup> உன் கடைசிநாள்வரையில் ஞானியாயிருக்கும்படியாக ஆலோ சனையையுங்கேள்; புத்திமதியையுங் கைக்கொள்.</scripRef>
+        <scripRef passage="Prov.19.21"><sup>21</sup> மனிதனின் இருதயத்தில் சிந்தனைகள் பலவாம்; ஆண்டவர் சித்தமோவெனில் நிலைபெற்றிருக்கும்.</scripRef>
+        <scripRef passage="Prov.19.22"><sup>22</sup> எளிய மனிதன் இரக்கமுள்ள வனாம்; பொய்கார மனிதனைவிடத் தரித்திரன் உத்தமனாம்.</scripRef>
+        <scripRef passage="Prov.19.23"><sup>23</sup> தேவ பயம் சீவியத்தின் பாதை; அது யாதோர் தின்மை நேரிடாதபடிக்கு எப்பொழுதும் திருப்தி யடையச் செய்யும்.</scripRef>
+        <scripRef passage="Prov.19.24"><sup>24</sup> சோம்பேறி தன் கையைக் கக்கத்தில் மறைக்கிறான்; அதைத் தன் வாய்க்குங்கூடக் கொண்டு போகான்.</scripRef>
+        <scripRef passage="Prov.19.25"><sup>25</sup> துஷ்டன் கசையடி படுகையில் மதியீனன் அதிக புத்திமா னாவான்; ஞானியைக் கண்டித் தாலோவெனில் போதனையைக் கண்டுபிடிப்பான்.<note type="crossReference">பழ. 21:11</note></scripRef>
+        <scripRef passage="Prov.19.26"><sup>26</sup> தன் பிதாவை வருத்தப் படுத்தித் தன் மாதாவைத் துரத்துகிறவன் எவனோ அவன் நிந்தைக் குரியவனும் நிற்பாக்கியனுமாயிருக்கிறான்.</scripRef>
+        <scripRef passage="Prov.19.27"><sup>27</sup> போதகத்தைக் கேட்க மகனே நீ பின்வாங்காதே; ஞானத்தின் வசனங்களையும் அறியாமலிராதே.</scripRef>
+        <scripRef passage="Prov.19.28"><sup>28</sup> அநியாயச் சாட்சிக்காரன் நீதியைப் புறக்கணிக்கிறான்; அக்கிரமிகளின் வாயோ அநீதத்தை விழுங்குகின்றது.</scripRef>
+        <scripRef passage="Prov.19.29"><sup>29</sup> கேலிக்காரருக்கு நீதித் தீர்வைகளும், மதிகேடரின் சரீரங்களுக்கு அடிக்கிற சம்மட்டிகளுந் தயாராக் கப்பட்டிருக்கின்றன.</scripRef>
+      </div2>
+      <div2 type="chapter" n="20" id="Prov.20">
+        <head>பழமொழியாகமம் 20</head>
+        <scripRef passage="Prov.20.1"><sup>1</sup> மோசமுண்டாக்கத்தக்க வஸ்துவாம் மதுபானம்; குழப்பத்தை உண்டாக்குவதாம் குடி வெறி; இவைகளில் பிரீதி வைப்பவன் எவனும் ஞானியாயிரான்.</scripRef>
+        <scripRef passage="Prov.20.2"><sup>2</sup> சிங்கத்தின் கர்ச்சனை எப்படியோ அப்படியாம் அரசனுடைய பயங்கரமும்; அவனைக் கோபமூட்டுகிறவன் தன் ஆன்மாவுக்கு விரோதமாய்ப் பாவஞ் செய்கிறான்.</scripRef>
+        <scripRef passage="Prov.20.3"><sup>3</sup> சச்சரவுகளுக்குட்படாமல் இருப்பது மனிதனுக்கு மகிமையாம்; ஆனால் மதியீனர் அனைவரும் சச்சரவுகளில் கலந்துகொள்ளுகிறார்கள்.</scripRef>
+        <scripRef passage="Prov.20.4"><sup>4</sup> குளிரினிமித்தஞ் சோம்பேறி உழமாட்டான்; (ஆகையால்) கோடைகாலத்தில் அவன் யாசக மெடுப்பான்; அவனுக்குக் கொடுக்கவும் படாது.</scripRef>
+        <scripRef passage="Prov.20.5"><sup>5</sup> அழகான ஜலம்போல ஞானமானது மனிதனின் இருதயத்தில் இருக்கின்றது; இருந்தும் அறிவுடை யோன் கண்டு எடுப்பான்.</scripRef>
+        <scripRef passage="Prov.20.6"><sup>6</sup> அநேக மனிதர் இரக்கமுள்ளவர்கள் என்னப்படுகிறார்கள்; ஆனால் பிரமாணிக்கமுள்ள மனிதனைக் கண்டுபிடிப்பவனார்?</scripRef>
+        <scripRef passage="Prov.20.7"><sup>7</sup> எதார்த்தமாய் நடக்கும் நீதிமான் தன் பிறகே பாக்கியசாலிகளான புத்திரரை விட்டுப் போவான்.</scripRef>
+        <scripRef passage="Prov.20.8"><sup>8</sup> நீதிச் சிம்மாசனத்தில் உட் காருகிற இராஜா. தன் பார்வை யாலேயே தீமையனைத்தையும் அகற்றுகிறான்.</scripRef>
+        <scripRef passage="Prov.20.9"><sup>9</sup> என் இருதயந் தூய்மையானது; பாவத்தினின்று விமலனாயிருக்கின்றேன் என்று சொல்லக்கூடியவனார்?.<note type="crossReference">3 அர. 8:46; 2 நாளா. 6:36</note></scripRef>
+        <scripRef passage="Prov.20.10"><sup>10</sup> நிறுக்கும் நிறையும் குறையும் அளவும், இவ்விரண்டுந் தேவனிடம் அருவருப்புள்ளதாம்.</scripRef>
+        <scripRef passage="Prov.20.11"><sup>11</sup> அவன் கிரிகைகள் பரிசுத்தமும் நேர்மையுமானவையோ என்று சிறுவன் தன் குணாகுணங்களால் அறியப்படுகிறான்.</scripRef>
+        <scripRef passage="Prov.20.12"><sup>12</sup> கேட்கிற செவியையும் பார்க்கிற கண்ணையும் (ஆகிய) இவ்விரண்டையும் ஆண்டவரே படைத்தார்.</scripRef>
+        <scripRef passage="Prov.20.13"><sup>13</sup> நீ வறுமையால் வாதிக்கப் படாதபடிக்கு அதிகமாய் உறங்கப் பிரியப்படாதே! விழித்திரு (அப்போது) அப்பத்தால் திருப்தியடைவாய்.</scripRef>
+        <scripRef passage="Prov.20.14"><sup>14</sup> உதவாதது உதவாதது என்கிறான் கொள்வோன் எவனும்; ஆனால் அப்பால் அகன்றபின் புகழ்ந்து கொள்ளுகிறான்.</scripRef>
+        <scripRef passage="Prov.20.15"><sup>15</sup> பொன்னும் அநேக முத்துக்களும் இருக்கிறது; ஆனால் ஞானியின் உதடுகளோ விலைபெற்ற அணியாம்.</scripRef>
+        <scripRef passage="Prov.20.16"><sup>16</sup> அந்நியனுக்குப் பிணையாய் நின்றவனுடைய வஸ்திரத்தை எடுத்துக்கொள்; அந்நியர்களுக்காகவும் அவனிடம் பிணையை வாங்கிக்கொள்.<note type="crossReference">பழ. 27:13</note></scripRef>
+        <scripRef passage="Prov.20.17"><sup>17</sup> அபத்தத்தின் அப்பம் மனிதனுக்கு உருசிகரமாயிருக்கின்றது; ஆனால் பின்னாலே அவன் வாய் பொடிக் கற்களால் நிறையும்.</scripRef>
+        <scripRef passage="Prov.20.18"><sup>18</sup> சிந்தனைகள் ஆலோசனைகளால் ஸ்திரப்படுகின்றன; யுத்தங்களையும் விசாரணையால் நடத்த வேண்டும்.</scripRef>
+        <scripRef passage="Prov.20.19"><sup>19</sup> இரகசியத்தையும் வெளி யாக்கி, வஞ்சகமாய் நடந்து, தன் உதடுகளையும் அகலத் திறக்கிற வனுடன் நீ பழக்கம் செய்யாதே.</scripRef>
+        <scripRef passage="Prov.20.20"><sup>20</sup> தன் பிதாவையும் மாதாவையுஞ் சபிக்கிறவனுடைய விளக்கு அந்தகாரத்தில் அணைக்கப்படும்.<note type="crossReference">யாத். 21:17; லேவி. 20:9; மத். 15:4</note></scripRef>
+        <scripRef passage="Prov.20.21"><sup>21</sup> துரிதமாய்த் துவக்கத்தில் சம்பாதிக்கப்படுகிற காணியாட்சி யானது, கடைமுடிவில் ஆசீர்வாத மில்லாமலே போகும்.</scripRef>
+        <scripRef passage="Prov.20.22"><sup>22</sup> தீமைக்குத் தீமை செய்வேன் என்று சொல்லாதே; ஆண்டவரை நம்பிக் காத்திரு; அவரன்றே உன்னை இரட்சிப்பார்.<note type="crossReference">உரோ. 12:17; 1 தெச. 5:15; 1 இரா. 3:9</note></scripRef>
+        <scripRef passage="Prov.20.23"><sup>23</sup> குறையும் நிறையும் ஆண்டவரிடம் அருவருப்புள்ளதாம்; கள்ளத் தராசும் நல்லதல்ல.</scripRef>
+        <scripRef passage="Prov.20.24"><sup>24</sup> மனிதனுடைய கால் அடிகள் ஆண்டவரால் நடத்தப்படுகின்றன; ஆனால் மனிதரில் எவன் தன் கதியை கண்டுபிடிக்கக்கூடியவன்?</scripRef>
+        <scripRef passage="Prov.20.25"><sup>25</sup> பரிசுத்தவான்களை விழுங்கு வதும், தன் பொருத்தனைகளை மக்க ளிக்கிறதும் மனிதனுக்கு நாசமேயாம்.</scripRef>
+        <scripRef passage="Prov.20.26"><sup>26</sup> ஞானமுள்ள அரசன் துஷ்டருக்கு ஆக்கினையிடுகிறான்; (ஆக் கினையாக) தன் இரக்கத்தின் கீழே அவர்களை நசுக்கிவிடுவான்.</scripRef>
+        <scripRef passage="Prov.20.27"><sup>27</sup> மனிதனிலுள்ள ஆத்துமம் அவனுடைய உள்ளத்தின் அந்தரங் கங்களையெல்லாம் சோதிக்கிறதற்கு ஆண்டவரால் சிருஷ்டிக்கப்பட்ட விளக்காம்.</scripRef>
+        <scripRef passage="Prov.20.28"><sup>28</sup> இரக்கமுஞ் சத்தியமும் அரசனைப் பாதுகாக்கின்றன; அவன் பத்திராசனமும் சாந்தத்தால் உறுதிப் படுகின்றது.</scripRef>
+        <scripRef passage="Prov.20.29"><sup>29</sup> வாலருடைய சந்தோஷமே அவர்களுடைய பலமாம்; கிழவர்களுடைய மகிமையே அவர்களுடைய நரைத் தலையாம்.</scripRef>
+        <scripRef passage="Prov.20.30"><sup>30</sup> காயத்தின் தழும்பும் காயங் கட்டின உள் புண்களைச் சொஸ்தப் படுத்தும்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="21" id="Prov.21">
+        <head>பழமொழியாகமம் 21</head>
+        <scripRef passage="Prov.21.1"><sup>1</sup> நீரோடைகள் எவ்வாறோ அவ்வா றாம் ஆண்டவர் கரத்தில் அரசனின் இருதயம்; அவர் தம்மிஷ்டப்படி அதைச் சாய்ப்பார்.</scripRef>
+        <scripRef passage="Prov.21.2"><sup>2</sup> மனிதனுடைய மார்க்கமெல்லாம் அவனுக்கு நேரானதாய்த் தோன்றுகின்றது; ஆனால் ஆண்டவர் இருதயங்களை நிறுத்துப் பார்க்கிறார்.</scripRef>
+        <scripRef passage="Prov.21.3"><sup>3</sup> இரக்கத்தையும் நீதியையும் அனுசரிப்பது பலிகளைவிட ஆண்டவருக்கு அதிகப் பிரியமாம்.</scripRef>
+        <scripRef passage="Prov.21.4"><sup>4</sup> பார்வையின் சிலாக்கியமே மனிதன் அகந்தையாம்; அக்கிரமி களிடத்தில் பிறக்கிறதெல்லாம் பாவமாம்.</scripRef>
+        <scripRef passage="Prov.21.5"><sup>5</sup> சுறுசுறுப்புள்ளவனின் சிந்தனைகள் எப்போதுஞ் சுகத்தைத் தரும்; ஆனால் சோம்பேறி எவனும் எப்போதும் வறுமையால் வருத்தப்படுவான்.</scripRef>
+        <scripRef passage="Prov.21.6"><sup>6</sup> பொய் சொல்வதினால் ஆஸ்தியைச் சேகரிக்கிறவன் வீணனும் மூடனுமாம்; அவன் மரணக் கண்ணிகளில் சிக்கிக்கொள்வான்.</scripRef>
+        <scripRef passage="Prov.21.7"><sup>7</sup> நீதிப் பிரகாரம் நடக்க மன மில்லாத அக்கிரமிகள் பறித்துக் கொண்ட பொருட்கள் அவர்களுக்கே நஷ்டமாயிருக்கும்.</scripRef>
+        <scripRef passage="Prov.21.8"><sup>8</sup> துஷ்டன் துஷ்டமார்க்கத்தில் செல்லுகிறான்; பரிசுத்தனாயிருக் கிறவனோவென்றால் நேர்மையான கிரிகையைச் செய்கிறான்.</scripRef>
+        <scripRef passage="Prov.21.9"><sup>9</sup> சண்டைக்காரியுடன் பொது வீட்டில் உட்காருவதைவிட அரமியத்தின் மூலையிலிருப்பது அதிக நல்லதாம்.<note type="crossReference">பழ. 25:24; சர்வ. 25:23</note></scripRef>
+        <scripRef passage="Prov.21.10"><sup>10</sup> அக்கிரமியின் ஆன்மா தீமையை ஆசிக்கின்றது; தன் அயலானுக்கும் அவன் இரங்கமாட்டான்.</scripRef>
+        <scripRef passage="Prov.21.11"><sup>11</sup> துஷ்டன் தண்டிக்கப்பட் டிருக்கிறதில் எதார்த்தவாதி அதிக ஞானமுடையவனாவான்; ஞானியை அவன் பின்செல்வானானால் அறிவையும் பெறுவான்.</scripRef>
+        <scripRef passage="Prov.21.12"><sup>12</sup> அக்கிரமிகளைத் தீமையினின்று அகற்றும்பொருட்டாய், நீதிமான் அக்கிரமியின் வீட்டைத் (திருத்தப்) பார்க்கிறான்.</scripRef>
+        <scripRef passage="Prov.21.13"><sup>13</sup> ஏழையின் அபயசத்தத்திற்குத் தன் காதை இறுக மூடுகிறவன் தானும் அபயசத்தமிட்டுக் கூப்பிடு வான்; கேட்கப்படவுமாட்டான்.</scripRef>
+        <scripRef passage="Prov.21.14"><sup>14</sup> இரகசியமாய் செய்த வெகுமதி கோபத்தையும், மடியி லிடப்பட்ட கொடை மகா கோபா வேசத்தையும் அவிக்கின்றது.</scripRef>
+        <scripRef passage="Prov.21.15"><sup>15</sup> புண்ணியத்தை அனுசரிப் பதே நீதிமானுக்குச் சந்தோஷம்; அநீதத்தைச் செய்கின்றவர்களுக்குத் திகிலாம்.</scripRef>
+        <scripRef passage="Prov.21.16"><sup>16</sup> போதகத்தின் நெறியினின்று தவறி நடந்த மனிதன் மரித்தவரின் கூட்டத்தில் குடியிருப்பான்.</scripRef>
+        <scripRef passage="Prov.21.17"><sup>17</sup> பேருண்டியை இச்சிக்கிறவன் எளிமையிலிருப்பான்; மது ரசத்தையும் கொழுத்தவைகளையும் ஆசிக்கிறவன் ஐசுவரியவனாக மாட்டான்.</scripRef>
+        <scripRef passage="Prov.21.18"><sup>18</sup> நீதிமானுக்குப் பதிலாய் அநீதனும், நேர்மையானோருக்குப் பதி லாய்த் துஷ்டனும் விடுவிக்கப்படுகிறான்.</scripRef>
+        <scripRef passage="Prov.21.19"><sup>19</sup> வாதாடியுங் கோபியுமான பெண்பிள்ளையுடன் வசிப்பதைவிட வனாந்தரமான இடத்தில் (வசிப் பதே) அதிக நல்லதாம்.</scripRef>
+        <scripRef passage="Prov.21.20"><sup>20</sup> ஆசிக்கப்படத்தக்க பொக் கிஷமும் தைலமும் நீதிமானின் வாச ஸ்தலத்திலாம்; மதிகெட்ட மனிதன் அதைச் சிதறடிப்பான்.</scripRef>
+        <scripRef passage="Prov.21.21"><sup>21</sup> நீதியையும் இரக்கத்தையும் பின்செல்பவன் சீவியத்தையும், நீதியையும், மகிமையையுங் கண்டெடுப் பான்.</scripRef>
+        <scripRef passage="Prov.21.22"><sup>22</sup> ஞானவான் வல்லவர்களுடைய நகரியில் நுழைந்து அவர்கள் நம்பியிருந்த மதில் சுவரை அழித்தான்.</scripRef>
+        <scripRef passage="Prov.21.23"><sup>23</sup> தன் வாயையுந் தன் நாவையுங் காக்கிறவன், இடுக்கணில் நின்று தன் ஆன்மாவையே காப்பாற்றுகிறான்.</scripRef>
+        <scripRef passage="Prov.21.24"><sup>24</sup> தன் கோபத்தில் ஆங்காரத்தைக் காட்டுகிறவன் மூடன்; ஆங்காரியும், அகந்தையுடையோனும் எனப் படுவான்.</scripRef>
+        <scripRef passage="Prov.21.25"><sup>25</sup> சோம்பேறியானவன் தன் ஆசைகளால் வருத்தப்படுவான்; ஏனெனில், அவனுடைய கைகள் எந்த வேலைக்கும் உதவமாட்டாது.</scripRef>
+        <scripRef passage="Prov.21.26"><sup>26</sup> அவன் நாள் முழுவதும் இச் சித்து ஆசிக்கிறான்; ஆனால் நீதிமானா யிருக்கிறவன் கொடுப்பான்; ஒயாமல் கொடுப்பான்.</scripRef>
+        <scripRef passage="Prov.21.27"><sup>27</sup> அக்கிரமிகளுடைய துஷ்டாட் டத்தின் மூலமாய் ஒப்புக்கொடுக்கப்படுகிற பலிகள் அருவருப்புக்குரியன.</scripRef>
+        <scripRef passage="Prov.21.28"><sup>28</sup> பொய்யான சாட்சி சொல் பவன் நாசமானான்; கீழ்ப்படிகின்ற மனிதன் வெற்றியை அடைவான்.</scripRef>
+        <scripRef passage="Prov.21.29"><sup>29</sup> அக்கிரமி வெட்கமின்றியே தன் முகத்தைக் காட்டுகிறான்; நேர்மையானவனோவெனில் தன் மார்க்கத்தைத் திருத்துகிறான்.</scripRef>
+        <scripRef passage="Prov.21.30"><sup>30</sup> ஆண்டவருக்கு விரோதமாய் ஞானமுமில்லை, விமரிசையுமில்லை, ஆலோசனையுமில்லையாம்.</scripRef>
+        <scripRef passage="Prov.21.31"><sup>31</sup> யுத்த தினத்துக்காகத் குதிரை பழக்கப்படுகின்றது; ஆனால் இரட்சணியத்தைத் தருகிறவர் ஆண்டவரே.</scripRef>
+      </div2>
+      <div2 type="chapter" n="22" id="Prov.22">
+        <head>பழமொழியாகமம் 22</head>
+        <scripRef passage="Prov.22.1"><sup>1</sup> நற்கீர்த்தி அளவற்ற திரவியத்தைக் காட்டிலும் அதிக நல்லதாம்; நன்றாய்ப் பதிக்கப்படுவது வெள்ளியையும், பொன்னையும் விட மேலானதாம்.<note type="crossReference">சர்வ. 7:2</note></scripRef>
+        <scripRef passage="Prov.22.2"><sup>2</sup> திரவியஸ்தனும், தரித்திரனும் எதிர்கொண்டார்கள்; ஆண்டவரே அவ்விருவரையுஞ் சிருஷ்டித்தார்.</scripRef>
+        <scripRef passage="Prov.22.3"><sup>3</sup> சூட்சமுள்ளவன் தீமையைக் கண்டு ஒளிந்துகொள்ளுகிறான்; கபடில்லாதவன் கடந்து செல்லவே நாசத்துக்குள்ளாகிறான்.</scripRef>
+        <scripRef passage="Prov.22.4"><sup>4</sup> அடக்கவொடுக்கத்தின் மேல் பதவி தேவபயமும், திரவியமும், மகியையுஞ் சீவியமுமாம்.</scripRef>
+        <scripRef passage="Prov.22.5"><sup>5</sup> அக்கிரமியின் வழியில் படை யணிகளும் பட்டயமுமாம்; தன் ஆன்மாவைக் காக்கிறவனோவெனில் அவற்றினின்று தூர அகலுகிறான்.</scripRef>
+        <scripRef passage="Prov.22.6"><sup>6</sup> தன் வாலிப நாட்களில் வாலிபன் சென்ற மார்க்கத்தைத் தன் விருத்தாப்பியத்திலும் விடானென்று ஒரு பழமொழி.</scripRef>
+        <scripRef passage="Prov.22.7"><sup>7</sup> ஐசுவரியவான் ஏழைகளுக்கு இராசாவாயிருக்கிறான்; கடன் வாங்குகிறவனோ கடன்காரனுக்கு அடிமையாகிறான்.</scripRef>
+        <scripRef passage="Prov.22.8"><sup>8</sup> அக்கிரமத்தை விதைக்கிறவன் தீமையை அறுப்பான்; தன் கோபக் கொடூரத்தால் நசுக்கப்படுவான்.</scripRef>
+        <scripRef passage="Prov.22.9"><sup>9</sup> இரக்கத்துக்குச் சார்பாயிருக்கிறவன் ஆசீர்வதிக்கப்படுவான்; ஏனெனில், அவன் தன் அப்பங்களினின்றும் ஏழைக்குத் தந்தான். வெகுமதிகளை தருகிறவன் வெற்றியும் மகிமையும் அடைவான்; ஆனால் வாங்குகிறவர்களுடைய ஆன்மா வைத் தன் வசப்படுத்துகிறான்.<note type="crossReference">சர்வ. 31:28</note></scripRef>
+        <scripRef passage="Prov.22.10"><sup>10</sup> பகடிக்காரனைத் துரத்து; அவன் ஒடிப்போகவே சண்டையும் ஒழியும்; வழக்குகளும், நிந்தைகளும் ஒய்ந்துபோகும்.</scripRef>
+        <scripRef passage="Prov.22.11"><sup>11</sup> இருதயத் தூய்மையை நேசிக்கிறவன் தன் உதடுகளின் நயத்தால் அரசனையுஞ் சிநேகிதனாக்கிக் கொள்வான்.</scripRef>
+        <scripRef passage="Prov.22.12"><sup>12</sup> ஆண்டவருடைய கண்கள் சாஸ்திரத்தைக் காக்கின்றன; அக்கிரமியின் வார்த்தைகளுந் தள்ளிவிடப் படுகின்றன.</scripRef>
+        <scripRef passage="Prov.22.13"><sup>13</sup> சிங்கம் வெளியிலிருக்கின்றது; (வெளிவந்தால்) தெருக்களின் நடுவில் கொல்லப்படுவேன் என்கிறான் சோம்பேறி.</scripRef>
+        <scripRef passage="Prov.22.14"><sup>14</sup> அந்நிய ஸ்திரீயின் வாய் ஆழமான குழியாம்; ஆண்டவர் எவன்மேல் கோபமாயிருக்கிறாரோ அவன் அதில் வீழ்வான்.</scripRef>
+        <scripRef passage="Prov.22.15"><sup>15</sup> சிறுவனின் இருதயத்தில் மதியீனம் கட்டப்பட்டிருக்கிறது; போதகக் கோலும் ஓட்டிவிடும்.</scripRef>
+        <scripRef passage="Prov.22.16"><sup>16</sup> தன் ஆஸ்தியைப் பெருக்கும் படியாய் ஏழையை வஞ்சிப்பவன் தன்னிலும் அதிக ஐசுவரியவானுக்குத் தன் சொத்துகளைத் தந்து விட்டுப் பிச்சையும் எடுப்பான்.</scripRef>
+        <scripRef passage="Prov.22.17"><sup>17</sup> உன் செவியைச் சாய்த்து ஞானிகளுடைய வசனங்களைக் கேள்; என் போதகத்துக்கும் உன் இருதயத்தை இணக்கு.</scripRef>
+        <scripRef passage="Prov.22.18"><sup>18</sup> அதை உன் இருதயத்தில் காக்கையில் உனக்கு அது அழகுள்ள தாயிருக்குமன்றியே அது உன் உதடு களிலுஞ் சொரியும்.</scripRef>
+        <scripRef passage="Prov.22.19"><sup>19</sup> உன் நம்பிக்கை ஆண்டவரில் இருக்கும்படியாகவே நான் இன்று அதை உனக்குக் காண்பித்தேன்.</scripRef>
+        <scripRef passage="Prov.22.20"><sup>20</sup> யோசனை செய்து தெளிவாய் அதை உனக்கு மூன்று விதமாய் விரித்துரைத்தேன்.</scripRef>
+        <scripRef passage="Prov.22.21"><sup>21</sup> உன்னை அனுப்பினவர்களுக்கு உண்மையான வார்த்தையை பதிலாக உரைக்கும்படி நிச்சயமும் சத்தியமுமான வாக்கியங்களை உனக்குக் கற்றுக்கொடுத்தேன்.</scripRef>
+        <scripRef passage="Prov.22.22"><sup>22</sup> ஏழையைப் பலவந்தஞ் செய்யாதே; ஏனெனில், அவன் ஏழையாயிருக்கிறான்; எளியவனையும் வாசலில் நசுக்காதே.</scripRef>
+        <scripRef passage="Prov.22.23"><sup>23</sup> ஏனெனில், ஆண்டவரே அவனுடைய பிரியாதைத் தீர்த்து, அவனுடைய ஆத்துமத்தைக் குத்தி னவர்களைக் குத்துவார்.</scripRef>
+        <scripRef passage="Prov.22.24"><sup>24</sup> கோபியான மனிதனின் சிநேகி தனாயிராதே; கோப வெறியுள்ள மனிதனோடு பழக்கம் செய்யாதே.</scripRef>
+        <scripRef passage="Prov.22.25"><sup>25</sup> ஏனெனில் அவன் வழிகளை நீயும் ஒருவேளை கற்றுக்கொள்ளவும், உன் ஆன்மாவுக்கு இடறலைச் சம்பாதிக்கவுங் கூடுமன்றோ?</scripRef>
+        <scripRef passage="Prov.22.26"><sup>26</sup> தங்கள் கைகளைக் கட்டுகிறவர்களோடும், கடனுக்குத் தங்களை உத்தரவாதிகளாக ஒப்புக் கொடுக்கிறவர்களோடும் இராதே.</scripRef>
+        <scripRef passage="Prov.22.27"><sup>27</sup> ஏனெனில், உத்தரிக்க உனக்கு வகையில்லாவிடில், உன் கட்டிலின் மூடுசேலையை எடுத்துக்கொண்டு போவதற்கு காரணமேது?</scripRef>
+        <scripRef passage="Prov.22.28"><sup>28</sup> உன் பிதாக்கள் முந்நாளில் நட்ட எல்லைக் கற்களை பெயர்த்துக் கொள்ளாதே.</scripRef>
+        <scripRef passage="Prov.22.29"><sup>29</sup> தன் அலுவலில் சுறுசுறுப் புள்ள மனிதனைக் கண்டாயோ? அவன் அரசனின் முன் நிற்பானல் லாமல் கீழ்மக்கள் இடத்தில் இரான்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="23" id="Prov.23">
+        <head>பழமொழியாகமம் 23</head>
+        <scripRef passage="Prov.23.1"><sup>1</sup> அரசனுடன் அருந்த நீ அமர்ந் திருக்கையில் உனக்கு முன்னே வைக்கப்பட்ட பதார்த்தங்களை நுணுக்க மாய்க் கவனி.</scripRef>
+        <scripRef passage="Prov.23.2"><sup>2</sup> உன் ஆன்மா உன் ஆதீனத்தில் இருக்கும் பட்சத்தில் உன் தொண்டையில் ஒர் கத்தியை நிறுத்து.</scripRef>
+        <scripRef passage="Prov.23.3"><sup>3</sup> எவன் உணவுகளிலே அபத்தத்தின் அப்படியிருக்கிறதோ, நீ அவனோடே எதையும் புசிக்க இச்சி யாதே.</scripRef>
+        <scripRef passage="Prov.23.4"><sup>4</sup> நீ தனவானாகும்படியாக உழைக்காதே; ஆனால் உன் கவலைக்கு ஒர் மட்டுக்கட்டு.</scripRef>
+        <scripRef passage="Prov.23.5"><sup>5</sup> நீ அடையக்கூடாத ஆஸ்தியின் பேரில் உன் கண்களை ஏறெடுக் காதே; ஏனெனில், அவை கழுகுகளைப் போல் தங்களுக்குச் சிறகுகளை உண்டாக்கிக்கொண்டு ஆகாயத்தில் பறந்துவிடும்.</scripRef>
+        <scripRef passage="Prov.23.6"><sup>6</sup> பொறாமையுள்ள மனிதனோடு சாப்பிடவும் வேண்டாம்; அவனுடைய உணவுகளை ஆசிக்கவும் வேண்டாம்.</scripRef>
+        <scripRef passage="Prov.23.7"><sup>7</sup> ஏனெனில். அவன் நிமித்திகனையும் வள்ளுவனையும் போல் தான் அறியாததை நிதானிக்கிறான். புசி, குடி என்பான் உன்னோடு; ஆனால் அவன் மனம் உன்னுட னிருக்கிறதில்லை.</scripRef>
+        <scripRef passage="Prov.23.8"><sup>8</sup> நீ புசித்திருந்த உணவுகளையும் கக்குவாய்; அவனது உபசரணையான வார்த்தைகளுக்கும் பிரயோசனமிராது.</scripRef>
+        <scripRef passage="Prov.23.9"><sup>9</sup> மதியீனரின் செவிகளில் பேசாதே; ஏனெனில், அவர்கள் உன் வாய்ச்சாலகத்தின் போதனையைப் புறக்கணிப்பார்கள்.</scripRef>
+        <scripRef passage="Prov.23.10"><sup>10</sup> ஏழையின் வயல் கற்களைத் தொடாதே; அநாதருடைய வயலிலும் நுழையாதே.</scripRef>
+        <scripRef passage="Prov.23.11"><sup>11</sup> ஏனெனில், அவருடைய சுற்றத்தான் வல்லவனாயிருக்கிறான்; அவன் அவர்களுடைய பிரியாதை உனக்கு விரோதமாய்த் தீர்ப்பான்.</scripRef>
+        <scripRef passage="Prov.23.12"><sup>12</sup> உன் செவிகள் சாஸ்திரச் சொற்களிலும், உன் இருதயம் போதகத்திலும் பழகிக்கொள்ளக்கடவது.</scripRef>
+        <scripRef passage="Prov.23.13"><sup>13</sup> சிறுவனைக் கண்டிக்க மறக் காதே; அவனை நீ பிரம்பால் அடித் தாலுஞ் சாகமாட்டான்.<note type="crossReference">பழ. 13:4; சர்வ.30:1</note></scripRef>
+        <scripRef passage="Prov.23.14"><sup>14</sup> நீ அவனைப் பிரம்பால் அடிப் பாய்; அவன் ஆன்மாவையும் நரகத்தினின்று இரட்சிப்பாய்.</scripRef>
+        <scripRef passage="Prov.23.15"><sup>15</sup> என் மகனே! உன் மனமானது ஞானமுள்ளதாயிருந்தால் என் இருதயம் உன்னுடன் சந்தோஷிக்கும்.</scripRef>
+        <scripRef passage="Prov.23.16"><sup>16</sup> உன் உதடுகள் நேர்மையான வற்றைப் பேசினால் என் மனம் அக்களிக்கும்.</scripRef>
+        <scripRef passage="Prov.23.17"><sup>17</sup> உன் இருதயம் பாவிகளைக் கண்டுபாவிப்பதல்ல; ஆனால் நாள் முழுதும் பயத்தில் நிலைகொள்ளு.<note type="crossReference">பழ. 24:1</note></scripRef>
+        <scripRef passage="Prov.23.18"><sup>18</sup> ஏனெனில், கடைசி நாளில் நம்பிக்கையுடனிருப்பாய்; உன் நம்பிக்கையும் வீணாய்ப் போகாது.</scripRef>
+        <scripRef passage="Prov.23.19"><sup>19</sup> கேள் என் மகனே! ஞான முடையவனாயிரு; உன் மனதையும் (நல்) வழியில் நடத்து.</scripRef>
+        <scripRef passage="Prov.23.20"><sup>20</sup> குடியருடைய விருந்துகளிலும், மாமிசத்தைப் பட்சிக்கக்கூடு கிறவர்களுடைய பெருந்தீனிகளிலும் இராதே.</scripRef>
+        <scripRef passage="Prov.23.21"><sup>21</sup> ஏனெனில், குடிவெறியில் காலங்கழிக்கிறவர்களும் போசனப் பிரியமுள்ளவர்களும் சோம்பலின் மயக்கத்தால் பிடிக்கப்பட்டவர்கள்; கந்தைகளை உடுத்திக்கொள்வார்கள்.</scripRef>
+        <scripRef passage="Prov.23.22"><sup>22</sup> உன்னை ஈன்ற உன் பிதாவுக்குச் செவிகொடு; உன் மாதாவும் விருத்தாப்பியம் அடைந்திருக் கையில் நீ (அவளைப்) புறக்கணியாதே.</scripRef>
+        <scripRef passage="Prov.23.23"><sup>23</sup> சத்தியத்தை விலைக்கு வாங்கு; ஞானத்தையும், போதகத்தையும், அறிவையும் விற்க வேண்டாம்.</scripRef>
+        <scripRef passage="Prov.23.24"><sup>24</sup> நீதிமானின் பிதா சந்தோஷத்தால் அகமகிழ்கிறான்; ஞானியைப் பெற்றவன் அவனில் சந்தோஷிக்கிறான்.</scripRef>
+        <scripRef passage="Prov.23.25"><sup>25</sup> உன் பிதாவும், உன் மாதாவும் ஆனந்திப்பார்களாக! உன்னைப் பெற்றவள் அக்களிப்பாளாக!</scripRef>
+        <scripRef passage="Prov.23.26"><sup>26</sup> உன் இருதயத்தை என் மகனே! எனக்குக் கொடு; உன் கண்களும் என் வழிகளைக் காக்கக்கடவன.</scripRef>
+        <scripRef passage="Prov.23.27"><sup>27</sup> ஏனெனில், படுகுழியாம் வேசி; நெருக்கமான கிணறாம் அந்நிய ஸ்திரீ.</scripRef>
+        <scripRef passage="Prov.23.28"><sup>28</sup> அவள் திருடனைப்போல் வழியில் பதிவிருந்து, எவர்களை எச்சரிக்கையற்றவர்களென்று கண் டாளோ அவர்களைச் சங்கரிப்பாள்.</scripRef>
+        <scripRef passage="Prov.23.29"><sup>29</sup> எவனுக்குக் கேடு? எவன் அப்பனுக்குக் கேடு? எவனுக்குச் சண்டை? எவனுக்குப் படுகுழிகள்? காரணமில் லாத காயம் எவனுக்கு? கண் வீக்கம் எவனுக்கு?</scripRef>
+        <scripRef passage="Prov.23.30"><sup>30</sup> மதுரசத்தில் காலம்போக்கி, பாத்திரங்களை முழுதுங் குடிக்க அலுவலாயிருப்பவர்களுக்கல்லவா?</scripRef>
+        <scripRef passage="Prov.23.31"><sup>31</sup> இரசம் தெளிவாயிருக்கிறதையும் பளிங்குப் பாத்திரத்தில் வார்த்து அதில் துலங்குகிறதையும் உற்று நோக்காதே.</scripRef>
+        <scripRef passage="Prov.23.32"><sup>32</sup> ஏனெனில் கடைசியில் அது நாகப் பாம்பைப்போல் கடித்தும் பசிலிஸ்க் பாம்பைப்போல் விஷத்தைப் பரப்பியும் விடும்.</scripRef>
+        <scripRef passage="Prov.23.33"><sup>33</sup> உன் கண்கள் அந்நிய ஸ்திரீகளை நோக்கும்; உன் இருதயம் அக்கிரமமானவைகளைப் பேசும்.</scripRef>
+        <scripRef passage="Prov.23.34"><sup>34</sup> நீ நடுக்கடலில் உறங்குகிற வனைப் போலும் தூக்கத்தால் மெய்மறந்து சுக்கானிழந்த மாலுமி யைப்போலும் இருப்பாய்.</scripRef>
+        <scripRef passage="Prov.23.35"><sup>35</sup> அன்றியும்: என்னை அடித்தார்கள். ஆயினும் எனக்கு நோகவில்லை; என்னை இழுத்தார்கள், நான் உணரவில்லை; நான் எழுந் திருப்பதும் மது ரசங்களை மீண்டும் கண்டு குடிப்பதும் எப்போது? என்பாய்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="24" id="Prov.24">
+        <head>பழமொழியாகமம் 24</head>
+        <scripRef passage="Prov.24.1"><sup>1</sup> துஷ்ட மனிதர்களைக் கண்டு காய்மகாரப்படாதே, அவர்களோடு இருக்கவும் ஆசியாதே.<note type="crossReference">பழ. 23:17</note></scripRef>
+        <scripRef passage="Prov.24.2"><sup>2</sup> ஏனெனில் அவர்களின் மனம் கொள்ளையைச் சிந்திக்கின்றது; அவர்களுடைய உதடுகளும் வஞ்சனைகளைப் பேசுகின்றன.</scripRef>
+        <scripRef passage="Prov.24.3"><sup>3</sup> ஞானத்தால் வீடு கட்டப்படுகிறது; விவேகத்தால் ஸ்திரப் படுத்தப்படும்.</scripRef>
+        <scripRef passage="Prov.24.4"><sup>4</sup> சாஸ்திரத்தினால் அவ்வீட்டின் அறைகள் விலை உயர்ந்ததும் மகா அலங்காரமுமான எவ்வித பொருளாலும் நிறைக்கப்படும்.</scripRef>
+        <scripRef passage="Prov.24.5"><sup>5</sup> ஞானமுள்ள மனிதன் வல்லவ னாயிருக்கிறான்; கற்றறிந்த மனிதன் தைரியமாயும் பராக்கிரமசாலி யாயும் இருக்கிறான்.</scripRef>
+        <scripRef passage="Prov.24.6"><sup>6</sup> ஏனெனில் அவன் ஒழுங்குடன் யுத்தம் நடத்துவான்; மிக யோசனைகள் எங்கேயோ (அங்கே) இரட்சணியமும் உண்டு.</scripRef>
+        <scripRef passage="Prov.24.7"><sup>7</sup> மதியீனனுக்கு ஞானம் எட்டா உயரமானது; சங்கத்து வாசலில் அவன் தன் வாயைத் திறவான்.</scripRef>
+        <scripRef passage="Prov.24.8"><sup>8</sup> தீமையைச் செய்ய நினைக்கிறவன் மதிகெட்டவன் எனப்படு வான்.</scripRef>
+        <scripRef passage="Prov.24.9"><sup>9</sup> மதியீனனின் சிந்தனைப் பாவ மாகும்; புறணிக்காரனும் மனிதருக்கு அருவருப்பாம்.</scripRef>
+        <scripRef passage="Prov.24.10"><sup>10</sup> துயர நாளில் சோர்ந்துபோய் அவநபிக்கைப்படுவாயானால் உன் திடன் குறைந்துபோகும்.</scripRef>
+        <scripRef passage="Prov.24.11"><sup>11</sup> சாவுக்குக் கூட்டிப்போகப் படுகிறவர்களை விடுவி; நாசத்திற்கு இழுக்கப்படுகிறவர்களை மீட்கவும் நீ பின்வாங்காதே.<note type="crossReference">சங். 81:4</note></scripRef>
+        <scripRef passage="Prov.24.12"><sup>12</sup> எனக்குச் சத்துவம் போதாதென்று நீ சொன்னால் இருதயத் திலுள்ளதை காண்கிறவர் அறிகிறார்; உன் ஆன்மாவின் காவலனை ஒன்றும் ஏமாற்றுவதில்லை; அவர், தன் தன் கிரிகைகளுக்குத் தக்கபடி அவனவனுக்குப் பதிலளிப்பார்.</scripRef>
+        <scripRef passage="Prov.24.13"><sup>13</sup> தேன், என் மகனே, உன் வாய்க்கு இனிப்பாயிருக்கிறது. அதைப் புசி; தேன் என்றால் உன் தொண்டைக்கு மகா மதுரமாம்.</scripRef>
+        <scripRef passage="Prov.24.14"><sup>14</sup> அவ்வாறே உன் ஆன்மாவுக்கு ஞானத்தின் போதகமுமாம்; அதை நீ கண்டுபிடித்தால் (உன்) கடை முடிவில் உனக்கு நம்பிக்கை உண்டாகும், உன் நம்பிக்கையும் அவலமாகாது.</scripRef>
+        <scripRef passage="Prov.24.15"><sup>15</sup> ஒ துஷ்டனே, நீதிமானின் வீட்டில் பதிவிடை வையாதே; அவனுடைய இளைப்பாற்றியை நீ குலை யாதே.</scripRef>
+        <scripRef passage="Prov.24.16"><sup>16</sup> ஏனெனில் நீதிமான் ஏழுமுறை வீழ்ந்தாலும், எழுந்திருப்பான்; அக்கிரமிகளோவெனில் தீமையில் விழுந்து அழிவார்கள்.</scripRef>
+        <scripRef passage="Prov.24.17"><sup>17</sup> உன் சத்துரு விழுந்தபோது நீ சந்தோஷப்படவேண்டாம்; அவன் நாசமாகும்போது நீ மனதில் ஆனந்தப் படவேண்டாம்.</scripRef>
+        <scripRef passage="Prov.24.18"><sup>18</sup> (ஏனெனில்) ஆண்டவர் அதைக் கண்டு உன்மீது கஸ்திப்பட்டு அவன்மேல் வைத்த கோபத்தை அகற்றி அதை உன்மேல் திருப்பினாலும் திருப்புவார்.</scripRef>
+        <scripRef passage="Prov.24.19"><sup>19</sup> மகா துஷ்டரோடு பிடிவாதம் செய்யாதே; அக்கிரமிகள்மேல் காய்மகாரப்படாதே.</scripRef>
+        <scripRef passage="Prov.24.20"><sup>20</sup> ஏனெனில் எதிர்காலத்தில் தீயோருக்கு நம்பிக்கையிராது; அக்கிரமிகளுடைய விளக்கும் அவிக்கப்படும்.</scripRef>
+        <scripRef passage="Prov.24.21"><sup>21</sup> ஆண்டவருக்கும் என் மகனே, அரசனுக்கும் அஞ்சியிரு; புறணிக் காரர்களுடன் கலந்துகொள்ளாதே.</scripRef>
+        <scripRef passage="Prov.24.22"><sup>22</sup> ஏனெனில் திடீரென அவர்களுக்குக் கேடு நேரிடும்; இருவருடைய நாசத்தையும் அறிந்தவன் யார்?</scripRef>
+        <scripRef passage="Prov.24.23"><sup>23</sup> இதுவும் ஞானிகள் கற்றுக் கொடுப்பார்கள்; அதாவது: நியாயத் தீர்ப்பில் பட்சபாதம் பார்க்கிறது நல்லதல்ல.<note type="crossReference">லேவி. 19:15; உபா. 1:17; 16:19; சர்வ. 42:1</note></scripRef>
+        <scripRef passage="Prov.24.24"><sup>24</sup> அக்கிரமியை நோக்கி: நீ நீதிமான் என்று (தப்பறையாய்) சொல்லுகிறவர்கள் ஜனங்களால் சபிக்கப்படுவார்கள்; சாதிகளும் அவர்களை அருவருப்பார்கள்.</scripRef>
+        <scripRef passage="Prov.24.25"><sup>25</sup> அவனைக் கண்டிக்கிறவர்கள் புகழப்படுவார்கள்; அவர்கள் மேல் ஆசீர்வாதமும் வரும்.</scripRef>
+        <scripRef passage="Prov.24.26"><sup>26</sup> நேர்மையான வசனங்களை மொழிகிறவனுடைய உதடுகளை முத்தமிடுகிறார்கள்.</scripRef>
+        <scripRef passage="Prov.24.27"><sup>27</sup> நீ வெளியில் உன் வேலையைத் தயாராக்கி உன் வயலையும் கவனமாய்ப் பண்படுத்து; பிற்பாடு நீ உன் வீட்டைக் கட்டலாம்.</scripRef>
+        <scripRef passage="Prov.24.28"><sup>28</sup> அக்கிரமமாய் உன் அயலானுக்கு நீ விரோத சாட்சியாய் இராதே; எவனையும் உன் உதடுகளால் மாற்றாதே.</scripRef>
+        <scripRef passage="Prov.24.29"><sup>29</sup> எனக்குச் செய்ததுபோல் அவனுக்குஞ் செய்வேன் என்காதே; அவனவன் கிரியைக்குத் தக்கபடியே பதிலளிப்பேன்.<note type="crossReference">பழ. 20:22</note></scripRef>
+        <scripRef passage="Prov.24.30"><sup>30</sup> சோம்பேறியான மனிதனின் வயல் வழியாயும் மதிக்கெட்ட மனிதனின் திராட்சத் தோட்டத்தின் வழியாயும் கடந்து செ ன்றேன்.</scripRef>
+        <scripRef passage="Prov.24.31"><sup>31</sup> இதோ எங்கே பார்த்தாலும் காஞ்சொறி நிறைந்து முட்கள் செறிந்து மூடியுமிருந்தது; அல்லாமலும் கற் சுவரும் அழிந்துபோயிருந்தது.</scripRef>
+        <scripRef passage="Prov.24.32"><sup>32</sup> நான் அதைக் கண்டபோது என் இருதயத்தில் தரிப்பித்து, உதா ரணத்தால் படிப்பினையை அடைந்து கொண்டேன்.</scripRef>
+        <scripRef passage="Prov.24.33"><sup>33</sup> கொஞ்சந் தூங்குவாய், சிறிது தூங்கி விழுவாய், இளைப்பாறச் சற்று கைகட்டுவாய் என்றாயோ?</scripRef>
+        <scripRef passage="Prov.24.34"><sup>34</sup> அப்போது எளிமைத்தனம் ஓட்டக்காரன்போலும், யாசகமானது ஆயுதம் பூண்ட மனிதன் போலும் உன்னிடம் வரும்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="25" id="Prov.25">
+        <head>பழமொழியாகமம் 25</head>
+        <scripRef passage="Prov.25.1"><sup>1</sup> யூதாவின் அரசனான எயஸக் கியாசின் மனிதர் சேகரித்து வைத் தவையான இவைகளுங் கூட சலோமோனின் பழமொழிகளேயாம்.</scripRef>
+        <scripRef passage="Prov.25.2"><sup>2</sup> வார்த்தையை மறைப்பது தேவனின் மகிமையாம்; வாசகத்தைக் கண்டறிதல் அரசனின் மகிமை யாம்.</scripRef>
+        <scripRef passage="Prov.25.3"><sup>3</sup> மேல் வானத்தையும், கீழ் பூமியையும் அரசரின் இருதயத்தையும் ஆராய்ந்து அறியக் கூடாததாம்.</scripRef>
+        <scripRef passage="Prov.25.4"><sup>4</sup> வெள்ளியினின்று களிம்பை நீக்கிவிடு; அதிலிருந்து தூய்மையான பாத்திரம் வெளிப்படும்.</scripRef>
+        <scripRef passage="Prov.25.5"><sup>5</sup> அரசனுடைய முகத்தினின்று அநீதத்தை அகற்றினால் நீதியால் அவன் பத்திராசனம் ஸ்திரப்படும்.</scripRef>
+        <scripRef passage="Prov.25.6"><sup>6</sup> அரசன் முன்பாக பெருமை சிலாக்கியம் பாராட்டாதே; பெரி யோர்களுடைய ஸ்தானத்திலும் நில்லாதே.</scripRef>
+        <scripRef passage="Prov.25.7"><sup>7</sup> ஏனெனில் அரசன் முன்பாகத் தாழ்ந்திருப்பதைவிட இங்கு ஏறி வா என்று உனக்குச் சொல்லப்படுவது அதிக நல்லதாம்.</scripRef>
+        <scripRef passage="Prov.25.8"><sup>8</sup> உன் கண்கள் கண்டதைத் திடீரென வழக்கில் வெளியாக்காதே; வெளியாக்கினால் அப்புறம் நீ உன் சிநேகிதனை அவமானப்படுத்தி யிருப்பாயாகில் அதற்காகப் பரி கரிக்க உன்னாலே கூடாமலிருக்கும்.</scripRef>
+        <scripRef passage="Prov.25.9"><sup>9</sup> உன் காரியத்தை உன் சிநேகிதனோடு நடத்து; பிறருடைய இரகசியத்தை வெளிப்படுத்தாதே.</scripRef>
+        <scripRef passage="Prov.25.10"><sup>10</sup> ஏனெனில் அவன் கேட்டுக் கொண்டபிறகு ஒர் வேளை உன்னை அவமானப்படுத்தி கடிந்துகொள் வதை விடமாட்டான். தயவும் சிநேகமும் மீட்கின்றன; நீ அவமதிக்கப் படாதபடி அவற்றை உனக்குக் காப்பாற்றி வை.</scripRef>
+        <scripRef passage="Prov.25.11"><sup>11</sup> தக்க காலத்தில் வார்த்தையைப் பேசுகிறவன் வெள்ளிக் கட்டில்களில் (உள்ள) சொர்ண மாதளம் பழங்கள் (போலாம்).</scripRef>
+        <scripRef passage="Prov.25.12"><sup>12</sup> கீழ்ப்படியும் செவியுள்ளவனைக் கடிந்துகொள்ளுகிற ஞானி யானவன் பொற்குண்டலமும் துலங்கு கின்ற நித்திலமும்போலாம்.</scripRef>
+        <scripRef passage="Prov.25.13"><sup>13</sup> அறுப்புநாளில் பனிக்கட்டியின் குளிர்ச்சி எப்படியோ அப்படியாம் பிரமாணிக்கமுள்ள ஸ்தானாபதியும் அவனை அனுப்பின வனுக்கு எசமானுடைய மனதை அவன் சந்தோஷிக்கச் செய்கிறான்; அவன் இளைப்பாறச் செய்கிறான்.</scripRef>
+        <scripRef passage="Prov.25.14"><sup>14</sup> தன் வார்த்தைப்பாடுகளை நிறைவேற்றாத மேட்டிமையுள்ள மனிதன் மழையைப் பின்தொடரச் செய்யாத மேகமும் காற்றும் போலாம்.</scripRef>
+        <scripRef passage="Prov.25.15"><sup>15</sup> பொறையால் நடுவன் சாந்த மாவான்; நயமுள்ள நாவே கடுமையைத் தகர்க்கும்.<note type="crossReference">பழ. 15:1</note></scripRef>
+        <scripRef passage="Prov.25.16"><sup>16</sup> தேனைக் கண்டுபிடித்தாயோ உனக்குப் போதுமானதை மட்டும் சாப்பிடு; ஏனெனில் அதிகமாய்ச் சாப்பிட்டால் ஒருவேளை அரோ சிகப்பட்டு அதைக் கக்குவாய்.</scripRef>
+        <scripRef passage="Prov.25.17"><sup>17</sup> ஒர் சமயம் அயலான் சலிப் புற்று உன்னைப் பகையாதபடியாக நீ அவனுடைய வீட்டினின்று உன் பாதத்தை விலக்கு.</scripRef>
+        <scripRef passage="Prov.25.18"><sup>18</sup> தன் அயலானுக்கு விரோதமாய்ப் பொய்சாட்சி சொல்பவன் எத்தன்மையெனில்: எறிபடையும் வாளும் கூர்மையான அஸ்திரமும் போலவும்.</scripRef>
+        <scripRef passage="Prov.25.19"><sup>19</sup> துயர நாளில் அயோக்கியனை நம்புவது, புழுத்த பல்லையும் களைத்த காளையையும் நம்புவது போலும், குளிர்காலத்தில் மேற்போர்வை இல்லாமலிருப்பது போலாம்.</scripRef>
+        <scripRef passage="Prov.25.20"><sup>20</sup> கெட்ட மனதுடையோருக்கு பாட்டுப் பாடுகிறவன் வெடியுப்பில் (வர்த்த) காடியாம். வஸ்திரத்தை அந்தும் மரத்தைப் புழு அரிக்கிறது போல மனிதனின் சஞ்சலம் இருதயத்தை நோகப்பண்ணும்.</scripRef>
+        <scripRef passage="Prov.25.21"><sup>21</sup> உன் சத்துராதி பசித்திருந்தால் அவனைப் போஷி; அவன் தாகித் திருந்தால் அவனுக்குத் தண்ணீரும் தா.<note type="crossReference">உரோ. 12:20</note></scripRef>
+        <scripRef passage="Prov.25.22"><sup>22</sup> அவ்வாறே செய்ய நீ அவன் தலைமேல் அக்கினித் தணலைக் குவிப்பாய்; ஆண்டவரும் உனக்குக் கைம்மாறளிப்பார்.</scripRef>
+        <scripRef passage="Prov.25.23"><sup>23</sup> வாடைக் கொண்டல் மழையையும், துயர வதனம் புறணி நாவையும் சிதறடித்துவிடும்.</scripRef>
+        <scripRef passage="Prov.25.24"><sup>24</sup> நடு வீட்டில் வாயாடியான ஸ்திரீயுடன் இருப்பதிலும் அரமியத்தின் ஒர் மூலையிலிருப்பது அதிக நல்லது.<note type="crossReference">பழ. 21:9</note></scripRef>
+        <scripRef passage="Prov.25.25"><sup>25</sup> தாகிக்கின்ற ஆன்மாவுக்குத் தண்ணீர்போலாம் தூர தேசத்தினின்று (வருகிற) நல்ல விசேஷம்.</scripRef>
+        <scripRef passage="Prov.25.26"><sup>26</sup> அக்கிரமியின் முன் விழும் நீதிமான். காலாலே கலக்கப்பட்ட சுனையும் கெட்டழுகின நீருற்றும் (போலாம்.)</scripRef>
+        <scripRef passage="Prov.25.27"><sup>27</sup> தேனை மிகுதியாய்ச் சாப்பிடு கிறவனுக்கு எப்படி நல்லதல்லவோ, அப்படியே (தேவ) மகத்துவத்தை ஆராய்பவன் (அவருடைய) மகிமையால் நசுக்கப்படுவான்.<note type="crossReference">சர்வ. 3:22</note></scripRef>
+        <scripRef passage="Prov.25.28"><sup>28</sup> சுற்று மதிலின்றி திறக்கப்பட்ட நகரம் எவ்வாறே, அவ்வாறாம் பேசுகையில் தன் புத்தியை அடக்க மாட்டாத புருஷன்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="26" id="Prov.26">
+        <head>பழமொழியாகமம் 26</head>
+        <scripRef passage="Prov.26.1"><sup>1</sup> கோடைகாலத்தில் பணியும் அறுப்புக் காலத்தில் மழையும் எப்படியோ அப்படியே பேதைக்கு மகிமை தகாது.</scripRef>
+        <scripRef passage="Prov.26.2"><sup>2</sup> வேறிடம் கடக்கப் பறக்கும் பட்சியும் இஷ்டப்படி போகும் அடைக் கலானும் எப்படியோ அப்படியே வீணாய்ச் சொல்லப்பட்ட சாபம் ஒருவன் மேலும் விழாது.</scripRef>
+        <scripRef passage="Prov.26.3"><sup>3</sup> குதிரைக்குச் சவுக்கும், கழு தைக்கு முகவாறும், மதியீனரின் முதுகுக்குத் தடியும் (தக்கது.)</scripRef>
+        <scripRef passage="Prov.26.4"><sup>4</sup> நீ மதிகெட்டவனுக்குச் சமான மாகாதபடி அவனுடைய மதிகேட் டிற்கு ஏற்க அவனுக்கு மறுமொழி சொல்லாதே.</scripRef>
+        <scripRef passage="Prov.26.5"><sup>5</sup> பேதை தனக்குத்தானே ஞானி யாய்த் தோன்றாதபடியாக அவனுக்கு அவனுடைய பேதைமைக்கு ஏற்கவே மறுமொழி சொல்.</scripRef>
+        <scripRef passage="Prov.26.6"><sup>6</sup> விமரிசையற்ற தூதன் வழியாய் தன் வார்த்தைகளைச் சொல்லி. அனுப்புகிறவன் காலில்லாச் சப்பா ணியும் அக்கிரமத்தைக் குடிக்கிற வனுமாம்.</scripRef>
+        <scripRef passage="Prov.26.7"><sup>7</sup> சப்பாணிக்கு அழகான கால்கள் இருந்தாலும் எப்படி வீணோ அப்படியே மதிகேடரின் வாயில் உவமை.</scripRef>
+        <scripRef passage="Prov.26.8"><sup>8</sup> புதனின் கற்குவியலில் கல் லிடுகிறவனைப் போலாம் பேதையைக் கனப்படுத்துகிறவன்.</scripRef>
+        <scripRef passage="Prov.26.9"><sup>9</sup> குடியனின் கையில் தைத்த முள்ளு எப்படியோ அப்படியே மதியீனரின் வாயில் உவமை.</scripRef>
+        <scripRef passage="Prov.26.10"><sup>10</sup> நியாயத் தீர்ப்பு வழக்குகளை முடிக்கின்றதுபோல், மதியீனனுக்கு மெளனத்தைச் சாட்டுகிறவன் கோப வெறிகளை அமர்த்துகிறான்.</scripRef>
+        <scripRef passage="Prov.26.11"><sup>11</sup> மதியீனத்தை மீண்டும் செய்யும் அவிவேகி, தான் கக்கினதுக்கு மீண்டும் வரும் நாய்க்கு ஒப்பானவன்.<note type="crossReference">2 இரா.2:22</note></scripRef>
+        <scripRef passage="Prov.26.12"><sup>12</sup> தனக்குத்தானே ஞானியாய்த் தோன்றும் மனிதனைக் கண்டாயோ? இவனைக் காட்டிலும் மதியீனனே அதிக நம்பிக்கை உடையவனாயிருப் பான்.</scripRef>
+        <scripRef passage="Prov.26.13"><sup>13</sup> வழியில் ஆண் சிங்கமும் பாதைகளில் பெண் சிங்கமும் இருக்கின்றது என்கிறான் சோம்பேறி.</scripRef>
+        <scripRef passage="Prov.26.14"><sup>14</sup> கதவு தன் முளையாணியில் உருளுவது எப்படியோ அப்படியாம் சோம்பேறியும் தன் கட்டிலிலே.</scripRef>
+        <scripRef passage="Prov.26.15"><sup>15</sup> சோம்பேறி கிண்ணியில் தன் கைவைப்பான், (ஆனால்) தன் வாய் மட்டும் அதை தூக்கவும் கஷ்டப் படுகிறான்.<note type="crossReference">பழ. 19:24</note></scripRef>
+        <scripRef passage="Prov.26.16"><sup>16</sup> நியாயங்களைப் பேசுகிற ஏழு புருஷரிலும் சோம்பேறி தனக்குத்தானே அதிக ஞானியாய்ப் தோன்றுகிறான்.</scripRef>
+        <scripRef passage="Prov.26.17"><sup>17</sup> பொறுமைபற்றி வழிப்போக் கன், தன்னைச் சேராத சண்டையில் கலக்கிறவன், நாயைக் காதால் பிடிக் கிறவனுக்கு ஒப்பானவன்.</scripRef>
+        <scripRef passage="Prov.26.18"><sup>18</sup> அஸ்திரங்களையும் ஈட்டியையும் பாய்ச்சுகிறவன் எப்படிச் சாவுக்குரிய குற்றவாளியாயிருக் கிறானோ?</scripRef>
+        <scripRef passage="Prov.26.19"><sup>19</sup> அப்படியாம் தன் சிநேகிதனுக்குக் கபடமாய்த் தீங்கு செய்கிற மனிதன் அகப்பட்டிருக்கையில் விளை யாட்டுக்குச் செய்தேன் என்கிறான்.</scripRef>
+        <scripRef passage="Prov.26.20"><sup>20</sup> விறகு குறைந்துபோனால் அக்கினியும் அவியும்; கோள் சொல்லு கிறவனை அகற்றி விட்டால் சச்சரவுகளும் அமரும்.</scripRef>
+        <scripRef passage="Prov.26.21"><sup>21</sup> கரி தணலுக்கும் விறகு அக்கினிக்கும் எப்படியோ அப்படியே கோபியான மனிதன் சண்டைகளை மூட்டுகிறான்.<note type="crossReference">பழ. 15:18</note></scripRef>
+        <scripRef passage="Prov.26.22"><sup>22</sup> புறணிக்காரனுடைய வார்த்தைகள் எதார்த்தமானவை போலாம்; ஆனால் (உண்மையில்) இவைகள் மனசுக்குள்ளே இறங்கி வாதிக்கும்.</scripRef>
+        <scripRef passage="Prov.26.23"><sup>23</sup> மண் பாண்டத்தை அசுத்த வெள்ளியால் அலங்கரிக்க விரும்பினால் எப்படியோ அப்படிப் போலாம், மகா கெட்ட இருதயத்துடன் கூடிய ஆங்கார உதடுகள்.</scripRef>
+        <scripRef passage="Prov.26.24"><sup>24</sup> இருதயத்தில் வஞ்சனைகளைக் கருதி இருக்கையில் சத்துராதி தன் வாக்கியத்தால்தானே அறியப்படுகிறான்.</scripRef>
+        <scripRef passage="Prov.26.25"><sup>25</sup> அவன் தன் குரலைத் தாழ்த்தினாலும் அவனை நீ நம்பாதே; ஏனெனில் ஏழு துர்க்குணங்களும் அவன் இருதயத்தில் இருக்கின்றன.</scripRef>
+        <scripRef passage="Prov.26.26"><sup>26</sup> வஞ்சகமாய்ப் பகையை மறைக் கிறவனுடைய துஷ்டத்தனம் ஆலோ சனையில் வெளியாகிவிடும்.</scripRef>
+        <scripRef passage="Prov.26.27"><sup>27</sup> குழியைத் தோண்டுகிறவன் தானே அதில் விழுவான்; கல்லைப் புரட்டுகிறவனிடமே அது திரும்பி வரும்.</scripRef>
+        <scripRef passage="Prov.26.28"><sup>28</sup> அபத்த நாவு சத்தியத்தை நேசிக்கிறதில்லை; இச்சகமான வாயோ கேடுகளை உண்டாக்குகிறது.</scripRef>
+      </div2>
+      <div2 type="chapter" n="27" id="Prov.27">
+        <head>பழமொழியாகமம் 27</head>
+        <scripRef passage="Prov.27.1"><sup>1</sup> வருநாள் என்னத்தைப் பிறப் பிக்குமென்று அறியாதமையால் மறு நாளைப் பற்றி நீ மகிமை பாராட்ட வேண்டாம்.</scripRef>
+        <scripRef passage="Prov.27.2"><sup>2</sup> உன் வாயல்ல, வேறோரு வனே; உன் உதடுகளல்ல, அந்நி யனே உன்னைப் புகழ்வானாக.</scripRef>
+        <scripRef passage="Prov.27.3"><sup>3</sup> பாறை கனமும் மணல் பாரமு மாயிருக்கின்றது; ஆனால் மதியீனனின் கோபமோ இவ்விரண்டிலும் அதிக கனமானது.<note type="crossReference">சர்வ. 22:18</note></scripRef>
+        <scripRef passage="Prov.27.4"><sup>4</sup> கோபமும் பொங்குகின்ற சினமும் இரக்கமற்றவை; கோபவெறியனுடைய கோப உக்கிரத்தைப் பொறுக்கக் கூடியவனார்?</scripRef>
+        <scripRef passage="Prov.27.5"><sup>5</sup> அந்தரங்க நேசத்தைவிட வெளியரங்கக் கண்டனையே அதிக நல்லது.</scripRef>
+        <scripRef passage="Prov.27.6"><sup>6</sup> பகைவனின் வஞ்சக முத்தங் களைக்காட்டிலும் சிநேகிக் கின்றவனின் காயங்களே அதிக நலமானவை.</scripRef>
+        <scripRef passage="Prov.27.7"><sup>7</sup> பசியாறப் புசித்தவன் தேனையும் காலால் மிதிப்பான்; பசியால் வருத்தப்பட்டவன் கசப்பானதையும் மதுரமென்று அருந்துவான்.<note type="crossReference">யோபு. 6:7</note></scripRef>
+        <scripRef passage="Prov.27.8"><sup>8</sup> தன் கூட்டில் நின்று அப்புறம் பறக்கும் பட்சி எவ்வாறோ, அவ்வாறே தன் இடத்தை விட்டொழிந்த மனிதன்.</scripRef>
+        <scripRef passage="Prov.27.9"><sup>9</sup> பரிமள தைலத்தாலும் வெவ்வேறு சுகந்தங்களாலும் இருதயம் அக்களிக்கின்றது; ஆன்மாவோ சிநேகிதனின் நல்லாலோசனைகளில் அக்களிக்கிறது.</scripRef>
+        <scripRef passage="Prov.27.10"><sup>10</sup> உன் சிநேகிதனையும் உன் தந்தையின் சிநேகிதனையும் விட் டொழியாதே; உன் துயர நாளில் உன் சகோதரனின் வீட்டில் நுழையாதே. தூரமாயிருக்கிற சகோதரனைவிட அருகாமையிலுள்ள அயலானே தாவிளை.</scripRef>
+        <scripRef passage="Prov.27.11"><sup>11</sup> உன்னைக் கண்டிக்கிறவனுக்குப் பிரத்தியுத்தரஞ் சொல்லும் படியாக, என் மகனே, ஞானத்தைப் படித்து என் இருதயத்தைச் சந்துஷ்டிப்படுத்து.</scripRef>
+        <scripRef passage="Prov.27.12"><sup>12</sup> விமரிசையுள்ள மனிதன் தீமையைக் கண்டு மறைந்துகொண்டான்; அதை கவனியாமையினால் கஷ்டங்களை அநுபவித்தார்கள்.</scripRef>
+        <scripRef passage="Prov.27.13"><sup>13</sup> அந்நியனுக்குப் பிணையான வனுடைய வஸ்திரத்தையும் நீ எடுத்துக்கொள்; பிறருக்காக அவனிடம் பிணையையும் வாங்கு.<note type="crossReference">பழ.20:16</note></scripRef>
+        <scripRef passage="Prov.27.14"><sup>14</sup> விடியற்காலம் உரத்த சத்தமாய்த் தன் அயலானை ஆசீர்வதிக்கிறவன் இரவில் எழுந்து அவனைச் சபிக்கிறவனுக்குச் சரி யயாத்தவனாயிருக்கிறான்.</scripRef>
+        <scripRef passage="Prov.27.15"><sup>15</sup> குளிர் நாளில் ஒழுகிக்கொண் டிருக்கிற கூரையும், சண்டைக்காரியான மனைவியும் சமானமாயிருக் கிறதாம்பழ. 19:13).</scripRef>
+        <scripRef passage="Prov.27.16"><sup>16</sup> அவளை அடக்குகிறவன் காற்றைப் பிடிக்கிறவனுக்குச் சமானம்; அவன் அதனைத் தன் வலது கைத் தைலமென்றே அழைப்பான்.</scripRef>
+        <scripRef passage="Prov.27.17"><sup>17</sup> இரும்பு இரும்பால் தீட்டப் படுகின்றது; மனிதனோ தன் சிநேகிதனால் தூண்டப்படுவான்.</scripRef>
+        <scripRef passage="Prov.27.18"><sup>18</sup> அத்திமரத்தைக் காப்பாற்றுகிறவன் அதின் கனிகளைத் தின்பான்; தன் ஆண்டவரின் பாதுகாவலில் இருப்பவனெவனோ அவன் மகிமைப்படுத்தப்படுவான்.</scripRef>
+        <scripRef passage="Prov.27.19"><sup>19</sup> நீரில் பார்க்கிறவர்களுடைய முகம் எவ்வாறு துலங்குகின்றதோ அவ்வாறே மனிதர்களுடைய இதயங்கள் விவேகிகளுக்கு வெளியரங்க மாயிருக்கின்றன.</scripRef>
+        <scripRef passage="Prov.27.20"><sup>20</sup> நரகமும் நாசமும் ஒருக்காலும் நிறைகிறதில்லை; அப்பிரகாரமே மனுஷருடைய கண்களும் திருப்தி யாகாதனவாம்.<note type="crossReference">சர்வ. 14:9</note></scripRef>
+        <scripRef passage="Prov.27.21"><sup>21</sup> உலைக்களத்தில் வெள்ளியும் உலையில் பொன்னும் பரீட்சிக்கப்படுவது எப்படியோ அப்படியோ மனிதன் புகழ்கின்றவனுடைய வாயால் பரீட்சிக்கப்படுகிறான். அக்கிரமியின் இருதயம் தீமையைச் தேடுகின்றது; நேர்மையான இருதயமோவெனில் அறிவை தேடுகின்றது.<note type="crossReference">பழ. 17:2</note></scripRef>
+        <scripRef passage="Prov.27.22"><sup>22</sup> வாற்கோதுமையை உலக்கையால் இடிப்பதுபோல் மதியீனனை உரலில் (இட்டுக்) குத்தினாலும் அவனுடைய மதியீனம் அவனில் நின்று பிரிக்கப்படமாட்டாது.</scripRef>
+        <scripRef passage="Prov.27.23"><sup>23</sup> உன் ஆடுகளின் முகத்தையும் நன்றாய்க் கவனித்தறி; உன் மந்தைகளையும் அவதானி.</scripRef>
+        <scripRef passage="Prov.27.24"><sup>24</sup> ஏனெனில் நீ எப்போதும் சுகமுடையவனாயிராய்; மேலும் தலைமுறை தலைமுறையாய்க் கிரீடங் கொடுக்கப்படமாட்டாது.</scripRef>
+        <scripRef passage="Prov.27.25"><sup>25</sup> புல் நிலத்தில் புல் முளைக் கப்பட்டிருக்கின்றது; பசிய பூண்டுகள் காணப்பட்டிருக்கின்றன; மலை களினின்று காய்ந்த புல்லுஞ் சேகரிக்கப்பட்டிருக்கின்றது.</scripRef>
+        <scripRef passage="Prov.27.26"><sup>26</sup> செம்மறியாடுகள் உன் வஸ்தி ரத்துக்கும், வெள்ளாடுகள் வயல் கிரயத்துக்கும்,<note type="crossReference">1 திமோ. 6:8</note></scripRef>
+        <scripRef passage="Prov.27.27"><sup>27</sup> வெள்ளாடுகளின் பால் உன் உணவுகளுக்கும், உன் வீட்டின் அவசரங்களுக்கும், உன் ஊழியரின் போசனத்துக்கும் போதுமானதா யிருக்கட்டும்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="28" id="Prov.28">
+        <head>பழமொழியாகமம் 28</head>
+        <scripRef passage="Prov.28.1"><sup>1</sup> எவனுந் துரத்தாமலே அக்கிரமி ஒடுகின்றான்; நீதிமானோவெனில் திடனான சிங்கம்போல் அச்சமின்றி இருப்பான்.</scripRef>
+        <scripRef passage="Prov.28.2"><sup>2</sup> பிரசைகளின் பாவங்களைப் பற்றி அதிகாரிகள் பெருகி வருகிறார்கள்; ஆனால் ஒருவருடைய அறிவின் நிமித்தமாகவும் அவர் பேசுகிற நியாயமுள்ள வார்த்தைகளின் நிமித்தமாகவும் (நாட்டின்) ஒழுங்கு நிலையாயிருக்கும்.</scripRef>
+        <scripRef passage="Prov.28.3"><sup>3</sup> ஏழைகளை உபத்திரவப் படுத்துகிற ஏழை மனிதன் பஞ்சத்தை வருவிக்கும் கடுமழைக்கொப்பாயிருக்கிறான்.</scripRef>
+        <scripRef passage="Prov.28.4"><sup>4</sup> (தேவ) கற்பனையைக் கை நெகிழ்கிறவர்கள் அக்கிரமியைப் புகழ்கிறார்கள்; (அதைக்) காக்கிறவர்களோ அவன்மேல் மிகவும் எரிச்சலாயிருக்கிறார்கள்.</scripRef>
+        <scripRef passage="Prov.28.5"><sup>5</sup> தீயோரான மனிதர் ஒழுங்கானதைச் சிந்திக்கிறதில்லை; ஆனால் ஆண்டவரைத் தேடுகிறவர்கள் அனைத் தையுங் கவனிக்கிறார்கள்.</scripRef>
+        <scripRef passage="Prov.28.6"><sup>6</sup> தீய வழிகளில் (நடக்கும்) ஐசு வரியவானைவிடத் தன் எதார்த்தத்தில் உலாவுகின்ற ஏழையை உத்தமன்.</scripRef>
+        <scripRef passage="Prov.28.7"><sup>7</sup> கற்பனையைக் காக்கிறவன் ஞானமுள்ள புத்திரனாயிருக்கிறான்; ஆனால் பேருண்டியாளரைப் போஷிக்கிறவன் தன் பிதாவை மானபங்கப் படுத்துகிறான்.</scripRef>
+        <scripRef passage="Prov.28.8"><sup>8</sup> வட்டிகளாலும் ஊதியத்தாலும் ஆஸ்தியைக் குவிக்கிறவன் ஏழைகள்மேல் இரக்கமுள்ளவ னுக்கே அவற்றைச் சேகரிக்கிறான்.</scripRef>
+        <scripRef passage="Prov.28.9"><sup>9</sup> கற்பனையைக் கேளாதபடித் தன் காதுகளைத் திருப்புகிறவனுடைய மன்றாட்டு அருவருப்புள்ள தாயிருக்கும்.</scripRef>
+        <scripRef passage="Prov.28.10"><sup>10</sup> துன்மார்க்கத்தில் நீதிமான்களை ஏய்க்கின்றவன் தான் வெட்டின குழியில் விழுந்து மடிவான்; எதார்த்தமுடையோரே அவர்கள் சுகத்தையடைவார்கள்.</scripRef>
+        <scripRef passage="Prov.28.11"><sup>11</sup> ஆஸ்திக்காரன் தனக்குத்தானே ஞானியாய்த் தோன்றுகிறான்; ஆனால் விவேகமுள்ள ஏழை அவன் (ஞானத்தை) சோதித்தறிவான்.</scripRef>
+        <scripRef passage="Prov.28.12"><sup>12</sup> நீதிமான்களின் பிரபலியத்தில் அநேகருக்கு மகிமை; அக்கிரமிகள் ஆளுகையில் அநேகருக்கு நாசம்.</scripRef>
+        <scripRef passage="Prov.28.13"><sup>13</sup> தன் பாவங்களை மறைக்கிறவன் வாழவேமாட்டான்; ஆனால் அவைகளைச் சங்கீர்த்தனம் பண்ணி விட்டுவிடுகிறவன் இரக்கத்தைப் பெறுவான்.</scripRef>
+        <scripRef passage="Prov.28.14"><sup>14</sup> எப்போதும் அச்சமுற்றிருக்கிறவன் பாக்கியவான்; கல் நெஞ் சுடையோன் தீமையில் வீழ்ந்து மடிவான்.</scripRef>
+        <scripRef passage="Prov.28.15"><sup>15</sup> இரக்கமற்ற அரசன், ஏழை பிரசைகளுக்கு கர்ச்சிக்கின்ற சிங்கமும் பசித்திருக்கிற கரடியும் (போலாம்).</scripRef>
+        <scripRef passage="Prov.28.16"><sup>16</sup> விவேகமற்ற பிரபுவானவன் பொய்க் குற்றஞ்சாட்டுதலால் அநேகரை நாசப்படுத்துவான்; உலோபத்தைப் பகைக்கிறவனுடைய நாட்களோவெனில் நீடியவையாயிருக்கும்.<note type="crossReference">பழ. 19:1</note></scripRef>
+        <scripRef passage="Prov.28.17"><sup>17</sup> மாசற்ற இரத்தத்தை சிந்துகிற மனிதன் குழியில் விழுமட்டும் ஒடினாலும் அவனைத் தடுக்காதேயுங்கள்!</scripRef>
+        <scripRef passage="Prov.28.18"><sup>18</sup> எதார்த்தமாய் நடக்கிறவன் பத்திரமாயிருப்பான்; துன்மார்க்கங்களில் நடக்கிறவன் திடுக்கென்று விழுவான்.</scripRef>
+        <scripRef passage="Prov.28.19"><sup>19</sup> தன் நிலத்தை உழுகிறவன் அப்பத்தால் திருப்தியடைவான்; இளைப்பாற்றியை நேசிக்கிறவன் வறுமையால் வருத்தப்படுவான்.<note type="crossReference">பழ.12:11; சர்வ. 20:13</note></scripRef>
+        <scripRef passage="Prov.28.20"><sup>20</sup> பிரமாணிக்கமுள்ள மனிதன் மிகவும் புகழப்படுவான்; ஆஸ்தியைச் சம்பாதிக்கப் பேராசையால் பிடிக்கப்பட்டவன் மாசற்றவனா யிரான்.<note type="crossReference">பழ. 13:11 20:21</note></scripRef>
+        <scripRef passage="Prov.28.21"><sup>21</sup> நீதித் தீர்வையில் பட்சபாதம் பார்க்கிறவன் நன்றாய்ச் செய்கிறதில்லை; அவன் ஒரு வாய் அப்பத்துக் காகச் சத்தியத்தைக் கைவிடுகிறான்.</scripRef>
+        <scripRef passage="Prov.28.22"><sup>22</sup> மற்றவர்கள்மேல் காய்மகா ரப்பட்டுத் தானே ஐசுவரியவனாகத் தீவிரிக்கிற மனிதன் தனக்கே எளிமைத் தனம் வருமென்பதை அறியான்.</scripRef>
+        <scripRef passage="Prov.28.23"><sup>23</sup> நாவின் இச்சகத்தால் ஒருவனை ஏய்க்கிறவனைவிட இவனைக் கண்டிக்கிற மனிதன் இவனுக்கு அதிக பிரியமுள்ளவனாயிருப்பான்.</scripRef>
+        <scripRef passage="Prov.28.24"><sup>24</sup> தன் பிதா மாதாவிடத்தினின்று யாதொன்றை அபகரித்தும் அது பாவமல்ல என்கிறவன் கொலை பாத கத்தின் பங்காளியாயிருக்கிறான்.</scripRef>
+        <scripRef passage="Prov.28.25"><sup>25</sup> தன்னைத்தானே வீம்பு பாராட்டி அலங்கரிக்கிறவன் சச்சரவுகளைக் கிளப்புகிறான்; ஆனால் ஆண்டவரில் நம்பிக்கையாயிருக்கிறவன் திருப்தியடைவான்.</scripRef>
+        <scripRef passage="Prov.28.26"><sup>26</sup> தன் மன சத்துகாரத்தில் ஊன்றி நம்பிக்கையாயிருக்கிறவன் மதியீனனாயிருக்கிறான்; ஆனால் விவேகமாய் நடக்கிறவன் இரட்சிக்கப்படுவான்.</scripRef>
+        <scripRef passage="Prov.28.27"><sup>27</sup> ஏழைக்குத் (தருமம்) கொடுக்கிறவன் ஏழையாயிரான், பிச்சை கேட்கிறவனை நிந்திக்கிறவன் வறுமையை அனுபவிப்பான்.</scripRef>
+        <scripRef passage="Prov.28.28"><sup>28</sup> அக்கிரமிகள் எழுந்திருக்கையில் மனிதர்கள் மறைந்துகொள்ளுவார்கள்; (ஆனால்) அவர்கள் நாச மாகையில் நீதிமான்கள் மிகுந்து போவார்கள்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="29" id="Prov.29">
+        <head>பழமொழியாகமம் 29</head>
+        <scripRef passage="Prov.29.1"><sup>1</sup> தன்னைத் திருத்துகிறவனை எவன் அடங்காத மிடற்றுடன் இகழ் கின்றானோ அவன்மேல் சடுதி நாசம் வந்து விழும்; சுகமும் அவனைப் பின்செல்லமாட்டாது.</scripRef>
+        <scripRef passage="Prov.29.2"><sup>2</sup> நீதிமான்களின் எண்ணிக்கை அதிகரிக்கையில் பிரசைகள் மகிழ்வார்கள்; அக்கிரமிகள் ஆளுகையைக் கைப்பற்றுகையில் ஜனங்கள் பிரலாபித்து அழுவார்கள்.</scripRef>
+        <scripRef passage="Prov.29.3"><sup>3</sup> ஞானத்தை நேசிக்கும் மனிதன் தன் பிதாவை மகிழச் செய்கிறான்; வேசிகளைப் போஷிக்கிறவனோவெனில் தன் பொருளை இழப்பான்.</scripRef>
+        <scripRef passage="Prov.29.4"><sup>4</sup> நீதியான அரசன் நாட்டை செழிப்பிக்கிறான். உலோபியான அரசன் அதை நாசமாக்குகிறான்.</scripRef>
+        <scripRef passage="Prov.29.5"><sup>5</sup> தன் சிநேகிதனுக்கு இச்சகமும் கபடமுள்ள வார்த்தைகளை எவன் பேசுகிறானோ அவன் அவனுடைய கால்களில் வலையையே விரிக்கிறான்.</scripRef>
+        <scripRef passage="Prov.29.6"><sup>6</sup> கண்ணியானது பாவஞ் செய் கின்ற அக்கிரமியான மனிதனைச் சுருட்டிவிடும்; நீதிமானோவெனில் சந்தோஷித்து மகிழ்வான்.</scripRef>
+        <scripRef passage="Prov.29.7"><sup>7</sup> நீதிமான் ஏழைகளின் அந்தஸ் தையறிகிறான்; அக்கிரமி அதையறி யான்.</scripRef>
+        <scripRef passage="Prov.29.8"><sup>8</sup> கேடுகெட்ட மனிதர்கள் நகரத்தைக் குலைக்கிறார்கள்; ஞானிகளோடுவெனில் கோபாவேசத்தை அகற்றுகிறார்கள்.</scripRef>
+        <scripRef passage="Prov.29.9"><sup>9</sup> ஞானவான் மதியீனனுடன் தர்க்கிக்கையில் கோபித்தாலும் நகைத்தாலும் அவர்கள் (இருவரும்) உடன்படமாட்டார்கள்.</scripRef>
+        <scripRef passage="Prov.29.10"><sup>10</sup> இரத்தாவேசமுள்ள மனிதர் எதார்த்தவாளியைப் பகைக்கிறார்கள்; நீதிமான்களோவெனில் அவனுடைய பிராணனை (காப்பாற்றத்) தேடுகிறார்கள்.</scripRef>
+        <scripRef passage="Prov.29.11"><sup>11</sup> மதிகேடன் தன் திறமையை எல்லாம் வெளிவிடுகிறான்; ஞானவான் மதித்துப் பாராமல் அதை மறைக்கிறான்.</scripRef>
+        <scripRef passage="Prov.29.12"><sup>12</sup> அபத்த வார்த்தைகளை மனப் பிரியமாய்த் கேட்கிற அரசன் (தன்) ஊழியர்கள் அனைவரையுந் தீயோரென்று எண்ணுகிறான்.</scripRef>
+        <scripRef passage="Prov.29.13"><sup>13</sup> ஏழையும் கடன்காரனும் தங்களுக்கு எதிரானார்கள்; இருவரையும் பிரகாசிப்பிக்கிறவர் ஆண்டவரே.</scripRef>
+        <scripRef passage="Prov.29.14"><sup>14</sup> ஏழைகளைச் சத்தியத்தின்படி நடுத்தீர்க்கின்ற அரசனுடைய பத்திராசனம் என்றென்றைக்கும் ஸ்திரப் படுத்தப்படும்.</scripRef>
+        <scripRef passage="Prov.29.15"><sup>15</sup> பிரம்பும் கண்டனையும் ஞானத்தைத் தருகின்றது; தன் மனம் போல் விடப்படுகிற பையனோவெனில் தன் மாதாவை அவமதிக்கிறான்.</scripRef>
+        <scripRef passage="Prov.29.16"><sup>16</sup> அக்கிரமிகள் மிகுதியாகவே துஷ்டாட்டங்களும் மிகுந்து போகும்; நீதிமான்களோ அவர்களுக்கு வரப் போகும் நாசத்தைத் காண்பார்கள்.</scripRef>
+        <scripRef passage="Prov.29.17"><sup>17</sup> உன் புத்திரனை (அறத்தில்) படிப்பித்தால் அவன் உனக்கு ஆறுத லாயிருப்பான்; உன் ஆன்மாவுக்கும் இன்பத்தைத் தருவான்.</scripRef>
+        <scripRef passage="Prov.29.18"><sup>18</sup> தேவ தீர்க்கதரிசனம் அற்றுப் போகையில் பிரசைகள் நிலைகுலைந்து போவார்கள்; ஆனால் தேவ கற்பனையைக் காக்கிறவன் பாக்கியவானாம்.</scripRef>
+        <scripRef passage="Prov.29.19"><sup>19</sup> அடிமையானவனை வார்த்தைகளால் கண்டிக்கக்கூடாது; ஏனெனில் அவன் நீ சொல்வதைக் கண்டுபிடித்தாலும், மறுமொழி சொல்லவும் பின்வாங்குவான்.</scripRef>
+        <scripRef passage="Prov.29.20"><sup>20</sup> பேசத் துரிதப்படும் மனிதனைக் கண்டாயோ? அவனுடைய திருத்துப்பாட்டை விட மதியீனத்தையே அதிகமாய் நம்ப வேண்டியது.</scripRef>
+        <scripRef passage="Prov.29.21"><sup>21</sup> இளமைதொட்டு அடிமையை நுட்பமாய்ப் பேணுகிறவன் பிற்காலத்தில் அவனை அமையாதவனென்று கண்டறிவான்.</scripRef>
+        <scripRef passage="Prov.29.22"><sup>22</sup> கோபங்கொள்ளும் மனிதன் சச்சரவுகளைக் கிளப்புகிறான்; எளி தாய்ச் சினங்கொள்பவன் பாவஞ் செய்ய அதிக சார்புள்ளவனாயிருப் பான்.</scripRef>
+        <scripRef passage="Prov.29.23"><sup>23</sup> ஆங்காரியைத் தாழ்மை பின் தொடர்கின்றது; மனத்தாழ்ச்சி யுடையோன் மகிமையை அடைவான்.<note type="crossReference">யோபு. 22:29</note></scripRef>
+        <scripRef passage="Prov.29.24"><sup>24</sup> திருடனுடன் பங்குபெறுகிறவன் தன் ஆன்மாவைப் பகைக்கிறான்; ஆணையிடுகிறதைக் கேட்டும், (அவனைக் ) காட்டுகிறதில்லை.</scripRef>
+        <scripRef passage="Prov.29.25"><sup>25</sup> மனிதனுக்குப் பயப்படுகிறவன் சீக்கிரம் மடிவான்; ஆண்டவரில் நம்பிக்கையாயிருக்கிறவன் உயர்த்தப்படுவான்.</scripRef>
+        <scripRef passage="Prov.29.26"><sup>26</sup> அரசனின் சமுகத்தைத் தேடுகிறவர்கள் அநேகராம்; ஒவ்வொருத் தருடைய நடுத்தீர்வை ஆண்டவரிடம் நின்று புறப்படுகின்றது.</scripRef>
+        <scripRef passage="Prov.29.27"><sup>27</sup> நீதிமான்கள் அக்கிரமியான மனிதனை அருவருக்கிறார்கள்; அக்கிரமிகளோவெனில் சன்மார்க் கத்திலிருக்கிறவர்களை அருவருக்கிறார்கள். வார்த்தையைக் காக்கிற புதல்வன் நாசத்திற்கு ஆளாகவே மாட்டான்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="30" id="Prov.30">
+        <head>பழமொழியாகமம் 30</head>
+        <scripRef passage="Prov.30.1"><sup>1</sup> கக்குகின்றவனின் புத்திரனான சேகரிப்போனின் வார்த்தைகளாவன: கடவுள் தன்னுடனிருக்கத் தன்னுடன் வாசஞ் செய்கின்ற தேவனால் திடப் படுத்தப்பட்ட மனிதன் பேசி யுரைத்த காட்சி சொன்னதாவது:</scripRef>
+        <scripRef passage="Prov.30.2"><sup>2</sup> மனிதரில் மகா மதிகேடனா யிருக்கின்றேன்; மனிதருடைய ஞானம் என்னோடிருக்கிறதில்லை.</scripRef>
+        <scripRef passage="Prov.30.3"><sup>3</sup> நான் ஞானத்தைக் கற்கவுமில்லை, நீதிமான்களின் சாஸ்திரத்தை அறியவுமில்லை.</scripRef>
+        <scripRef passage="Prov.30.4"><sup>4</sup> வானமண்டலத்தில் ஏறி இறங் கினவனெவன்? தன் கரங்களில் காற்றை அடக்கினவனெவன்? வஸ்திரத்தில் (கூட்டுவது) போல் ஜலங்களைக் கூட்டினனெவன்? பூமியின் சமஸ்த எல்லைகளை எழுப்பி உறுதிப்படுத்தினவனெவன்? அவன் நாமமும் என்ன, அவன் புத்திரரின் நாமமும் என்ன தெரியுமா?</scripRef>
+        <scripRef passage="Prov.30.5"><sup>5</sup> தேவ வாக்கியம் அக்கினியால் (பரிசுத்தப்)பட்டது; அதை நம்பி இருக்கின்றவர்களுக்கு (அது) கேடய மாம்.</scripRef>
+        <scripRef passage="Prov.30.6"><sup>6</sup> நீ கண்டிக்கப்பட்டுப் பொய்ய னாய்ப் போகாதபடி அவருடைய வார்த்தைகளுக்கு யாதொன்றையுஞ் சேர்க்காதே.<note type="crossReference">உபா. 4:2; 13:32</note></scripRef>
+        <scripRef passage="Prov.30.7"><sup>7</sup> இரண்டு (காரியம்) உம்மிடம் பிரார்த்தித்தேன்; நான் மரிக்குமுன் (அவற்றை) நீர் எனக்கு மறுப்பீரல்ல.</scripRef>
+        <scripRef passage="Prov.30.8"><sup>8</sup> வியர்த்தத்தையும் அபத்தச் சொற்களையும் என்னைவிட்டுத் தூர மாகச் செய்யும்; வறுமையையாவது ஐசுவரியத்தையாவது எனக்குக் கட்டளையிடாமல் என் சீவனத்துக்கு அவசரமானதைமட்டும் எனக்குக் கொடும்.</scripRef>
+        <scripRef passage="Prov.30.9"><sup>9</sup> (ஏனெனில்) நான் ஒருவேளை திருப்தியால் தூண்டப்பட்டு: ஆண்டவர் ஆர் என்று மறுத்துச் சொல்வேன்; அல்லது வறுமையின் கொடுமையினால் திருடி, என் தேவனுடைய நாமத்தால் பொய்யாணை யிடுவேனாக்கும்.</scripRef>
+        <scripRef passage="Prov.30.10"><sup>10</sup> ஒர் அடிமையை அவன் எசமானிடம் குற்றஞ்சாட்டாதே; ஒருவேளை அவன் உன்னைச் சபிப் பான்; (சபித்தால்) நாசமாவாயன்றோ?</scripRef>
+        <scripRef passage="Prov.30.11"><sup>11</sup> தன் பிதாவைச் சபித்துத் தன் மாதாவை ஆசீர்வதியாத ஒரு சந்ததி உண்டு.</scripRef>
+        <scripRef passage="Prov.30.12"><sup>12</sup> தன் கறைகளினின்று கழுவப் படாமலே தனக்குச் சுத்தமானதாய்த் தோன்றுகின்ற ஒர் சந்ததி உண்டு.</scripRef>
+        <scripRef passage="Prov.30.13"><sup>13</sup> தன் கண்களை நிமிர்த்தி வைத்து தன் இமைகளை உயர எழுப்புகின்ற ஒர் சந்ததி உண்டு.</scripRef>
+        <scripRef passage="Prov.30.14"><sup>14</sup> பூமியினின்று எளியவர்களையும் மனிதரில் நின்று ஏழைகளை விழுங்கும் பொருட்டாய்த் தன் பற் களுக்குப் பதிலாய்க் கத்திகளை உடையதும் தன் கடைவாய்ப் பற்க ளால் அரைக்கின்றதுமான ஒர் சந்ததி உண்டு.</scripRef>
+        <scripRef passage="Prov.30.15"><sup>15</sup> அட்டைக்கு இரண்டு புத்திரி களுண்டு; அவைகள் கொண்டுவா, கொண்டுவா என்கிறது. திருப்தி யடையாதவை மூன்றுண்டாம்; போதும் என்று சொல்ல அறியா நான்காவதொன்றுமுண்டு.</scripRef>
+        <scripRef passage="Prov.30.16"><sup>16</sup> அவைகள் எவையெனில்: பாதாளமும், யோனிவாயும், தண்ணீரால் திருப்தியடையாத பூமியுமாம்; அக்கினியோவெனில் போதும் என்று ஒருக்காலுஞ் சொல்லுகிறதில்லை.</scripRef>
+        <scripRef passage="Prov.30.17"><sup>17</sup> தன் பிதாவையும் இகழ்ந்து தன் மாதாவின் பிரசவ வேதனைகளையும் புறக்கணிக்கின்றவன் எவனோ அவனுடைய கண்ணை நீரோட்டத் திலுள்ள காக்கைகள் பிடுங்கவும் கழுகின் குஞ்சுகள் அவனைத் தின்ன வுங் கடவன.</scripRef>
+        <scripRef passage="Prov.30.18"><sup>18</sup> எனக்கு வருத்தமானவை மூன்றுண்டு; நான்காவதையோவெனில் அற்பமேனும் அறியேன்.</scripRef>
+        <scripRef passage="Prov.30.19"><sup>19</sup> ஆகாயத்தில் கழுகின் வழியையும், பாறையின்மேல் பாம்பின் வழியையும், நடுக்கடலில் மரக்கலத்தின் வழியையும் (அறிவது கஷ்டம்) இளமையில் மனிதன் வழியையோ (அறியேன்.)</scripRef>
+        <scripRef passage="Prov.30.20"><sup>20</sup> தின்றபின் தன் வாயைத் துடைத்துக்கொண்டு: நான் தீவினையைச் செய்யவில்லை என்கிற விபசாரப் பெண்ணின் வழியும் அதற்குச் சமானம்.</scripRef>
+        <scripRef passage="Prov.30.21"><sup>21</sup> பூமி மூன்றினால் குலையப் படுகின்றது; நான்காவதையோ அது தாங்கவும் மாட்டாது.</scripRef>
+        <scripRef passage="Prov.30.22"><sup>22</sup> அரசாளுகின்ற அடிமையாலும், அப்பத்தால் திருப்தியடைந் திருக்கின்ற மதிகேடனாதலும்.</scripRef>
+        <scripRef passage="Prov.30.23"><sup>23</sup> கலியாணத்தில் அங்கீகரிக்கப் பட்ட பகைக்குரிய பெண்ணாலும் (குலைக்கப்படுகிறது); தன் எசமாட்டியின் சுதந்தரக்காரியாகின்ற அடிமை யையோ (பூமி) தாளமாட்டாது.</scripRef>
+        <scripRef passage="Prov.30.24"><sup>24</sup> பூமியில் அற்பமானவை நான்கு உண்டு; அவையே ஞானிகளிலும் அதிக ஞானமுள்ளன.</scripRef>
+        <scripRef passage="Prov.30.25"><sup>25</sup> அறுப்புக்காலத்தில் தனக்கு ஆகாரத்தை முஸ்திப்பாக்குகின்ற அற்ப வஸ்துவாகிய எறும்புகளும்,</scripRef>
+        <scripRef passage="Prov.30.26"><sup>26</sup> பாறையின்மேல் தன் படுக் கையைப் போடுகின்ற பலமற்ற பிராணி முயல் குட்டியும்.</scripRef>
+        <scripRef passage="Prov.30.27"><sup>27</sup> அரசனில்லாமலே அனைத்தும் கூட்டங்கூட்டமாய்ப் புறப்படு கின்ற விட்டிற் பறவையும்,</scripRef>
+        <scripRef passage="Prov.30.28"><sup>28</sup> கையால் பிடிக்கக்கூடுமான தும் அரசனுடைய வீடுகளிலும் வாசஞ் செய்கின்றதுமான பல்லியுமாம்.</scripRef>
+        <scripRef passage="Prov.30.29"><sup>29</sup> நன்றாய் நடக்கிற மூன்றும், பாக்கியமாய் நடக்கிற நான்காவதும் உண்டு.</scripRef>
+        <scripRef passage="Prov.30.30"><sup>30</sup> எவனுடைய எதிர்ப்புக்கும் அஞ்சாத மிருகங்களில் மகா வல்லமை யுள்ளது சிங்கம்.</scripRef>
+        <scripRef passage="Prov.30.31"><sup>31</sup> இடைக் கட்டப்பட்ட சேவலும் செம்மறிக்கடாவும், இதை எதிர்க்கக்கூடிய அரசனுமில்லை.</scripRef>
+        <scripRef passage="Prov.30.32"><sup>32</sup> மேன்மையாய் உயர்த்தப் பட்டபின் மதியீனனாய்க் காணப் பட்டவன் உண்டு; ஏனெனில் அவன் அறிவுடையவனாயிருந்திருப்பானா கில் தன் வாயில் கை வைத்திருப்பான்.</scripRef>
+        <scripRef passage="Prov.30.33"><sup>33</sup> பால் கறக்கும்படியாய் மடியைப் பலமாய் அமுக்குகிறவன் வெண்ணெயைப் பிழிகிறான்; பலவந்தமாய் மூக்கைச் சிந்துகிற வன் இரத்தத்தை வருத்துகிறான்; கோபத்தை மூட்டுகிறவனோவென்றால் பிரிவினை விளைவிக்கிறான்.</scripRef>
+      </div2>
+      <div2 type="chapter" n="31" id="Prov.31">
+        <head>பழமொழியாகமம் 31</head>
+        <scripRef passage="Prov.31.1"><sup>1</sup> லாமுவேல் என்கிற அரசனின் வார்த்தைகள், அவன் தாய் அவனுக்குப் படிப்பித்த காட்சியாவது.</scripRef>
+        <scripRef passage="Prov.31.2"><sup>2</sup> என் அன்பனே என்ன? என் உதரத்தின் நேசனே என்ன? என் ஆசைகளின் பிரியனே என்ன?</scripRef>
+        <scripRef passage="Prov.31.3"><sup>3</sup> உன் பொருளை ஸ்திரீகளுக்கும், அரசரை அழிக்கும்படியாக உன் ஆஸ்தியையுந் தராதே.</scripRef>
+        <scripRef passage="Prov.31.4"><sup>4</sup> அரசருக்கு வேண்டாம், ஒ! லாமுவேல் அரசருக்குத் திராட்சை ரசத்தைக் கொடுக்க வேண்டாம்; ஏனெனில் குடி மயக்கம், ஆளுகின்ற இடத்தில் இரகசியமே கிடையாது.</scripRef>
+        <scripRef passage="Prov.31.5"><sup>5</sup> ஒருவேளை அவர்கள் மதுபானம் பண்ணினால் நீதித் தீர்வைகளையும் மறந்துவிட்டு, ஏழையின் புத்திரருடைய பிரியாதையும் மாற்றுவார்கள்.</scripRef>
+        <scripRef passage="Prov.31.6"><sup>6</sup> சஞ்சலமுள்ளவர்களுக்கு மதுபானத்தையும் துயர மனமுடை யோருக்குத் திராட்சை ரசத்தையுங் கொடுங்கள்.</scripRef>
+        <scripRef passage="Prov.31.7"><sup>7</sup> அவர்கள் குடித்துத் தங்கள் நிர்ப்பாக்கியத்தை மறந்தும், தங்கள் கஸ்தியை இனி நினையாமலும் இருப்பார்களாக.</scripRef>
+        <scripRef passage="Prov.31.8"><sup>8</sup> ஊமைக்காகவும் உன்னிடத்தில் வருகிற கைவிடப்பட்டவர்களுக் காகவும் உன் வாயைத் திற.</scripRef>
+        <scripRef passage="Prov.31.9"><sup>9</sup> உன் வாயைத் திறந்து நீதியா யிருக்கிறதைக் கற்பி; இல்லாதவனையும் ஏழையையும் நியாயந் தீர்.</scripRef>
+        <scripRef passage="Prov.31.10"><sup>10</sup> வல்லமையுள்ள ஸ்திரீயைக் கண்டுபிடிப்பவனார்? தூரமாய்க் கடைகோடிகளினின்றாம் அவளுடைய விலைமதிப்பு.</scripRef>
+        <scripRef passage="Prov.31.11"><sup>11</sup> அவன் கணவனின் இருதயம் அவளில் நம்பிக்கை கொள்ளுகின்றது; கொள்ளைப்பொருள்களும் அவனுக்குக் குறைவுபடாது.</scripRef>
+        <scripRef passage="Prov.31.12"><sup>12</sup> அவள் அவனுக்குத் தன் சீவிய நாட்களனைத்தும் தின்மையை அல்ல நன்மையையே மாறளிப்பாள்.</scripRef>
+        <scripRef passage="Prov.31.13"><sup>13</sup> ஆட்டு ரோமத்தையும் சணல் நூலையுந் தெரிந்தெடுத்துத் தன் கரங்களின் சாமர்த்தியத்தால் வேலை செய்தான்.</scripRef>
+        <scripRef passage="Prov.31.14"><sup>14</sup> தூரத்தினின்று தன் அப்பத்தைக் கொண்டுவருகின்ற வர்த்தகர்களின் கப்பல்போலானாள்.</scripRef>
+        <scripRef passage="Prov.31.15"><sup>15</sup> இராவிலேயே எழுந்து தன் ஊழியருக்கு அருமையான பொருளையும் தன் ஊழியக்காரிகளுக்கு ஆகார வர்க்கங்களையுந் தந்தாள்.</scripRef>
+        <scripRef passage="Prov.31.16"><sup>16</sup> வயல் நிலத்தையும் ஆராய்ந்து பார்த்து அதை வாங்கினாள்; தன் கைகளின் பலனால் முந்திரிகை தோட்டத்தையும் நட்டாள்.</scripRef>
+        <scripRef passage="Prov.31.17"><sup>17</sup> திடத்தால் தன் இடைகளை வரிந்துகட்டித் தன் புஜத்தையும் பலப்படுத்தினாள்.</scripRef>
+        <scripRef passage="Prov.31.18"><sup>18</sup> அவள் சுவைபார்த்துத் தன் வியாபாரம் நலமானதென்று கண்டாள். அவளுடைய விளக்கு இரவில் அணைக்கப்படாது.</scripRef>
+        <scripRef passage="Prov.31.19"><sup>19</sup> வன்மையான காரியங்களுக்குத் தன் கரங்களை இட்டாள்; அவளுடைய விரல்கள் சிம்புக் கதிரைப் பிடித்தன.</scripRef>
+        <scripRef passage="Prov.31.20"><sup>20</sup> வகை இல்லாதவனுக்குத் தன் கரங்களைத் திறந்தாள்; தன் உள்ளங் கைகளை ஏழைக்கு நீட்டினாள்.</scripRef>
+        <scripRef passage="Prov.31.21"><sup>21</sup> பனியின் குளிர் நிமித்தம் தன் வீட்டாரைப்பற்றிப் பயப்பட மாட்டாள்; ஏனெனில் அவளுடைய ஊழியர் அனைவருமே இரட்டை (ஆடை) யால் உடுத்தப்பட்டிருக்கிறார்கள்.</scripRef>
+        <scripRef passage="Prov.31.22"><sup>22</sup> கம்பளி ஆடையைத் தனக்குச் செய்திருக்கிறாள்; மெல்லிய சணலும் தூமிர வஸ்திரமும் அவளுடைய போர்வையாம்.</scripRef>
+        <scripRef passage="Prov.31.23"><sup>23</sup> அவள் கணவன் பூமியின் ஆலோசனைச் சங்கத்தாருடன் உட்கார்ந்திருக்கையில் நியாய வாசலில் மகிமை பெறுவான்.</scripRef>
+        <scripRef passage="Prov.31.24"><sup>24</sup> மூடுதாரையும் செய்து விற்றாள்; கனானேயனுக்கு அரைக்கச்சை யையுங் கொடுத்துவிட்டாள்.</scripRef>
+        <scripRef passage="Prov.31.25"><sup>25</sup> வல்லமையும் செளந்தரியமும் அவளுக்கு உடை(யாம்;) கடைசி நாளிலும் அவள் நகைப்பாள்.</scripRef>
+        <scripRef passage="Prov.31.26"><sup>26</sup> ஞானத்துக்குத் தன் வாயைத் திறந்தாள்; அவளுடைய நாவில் சாந்தத்தின் நீதிமுறையாம்.</scripRef>
+        <scripRef passage="Prov.31.27"><sup>27</sup> தன் இல்லத்தின் வழிகளை உற்றுப்பார்த்தாள்; சோம்பலாய்த் தன் அப்பத்தைப் புசிப்பாள்.</scripRef>
+        <scripRef passage="Prov.31.28"><sup>28</sup> அவளுடைய புத்திரர் எழுந்து அவளை மகா பாக்கியவதியென்று பிரசங்கித்தார்கள்; அவளுடைய பத்தாவும் அவனைப் புகழ்ந்தான்.</scripRef>
+        <scripRef passage="Prov.31.29"><sup>29</sup> பல புத்திரிகள் திரவியங்களைச் சேகரித்தார்கள்; நீ(யோ) சகலரையும் மேற்கடந்தாய்.</scripRef>
+        <scripRef passage="Prov.31.30"><sup>30</sup> அந்தமும் பொய்யும் செளந் தரியமும் வியர்த்தமாம்; ஆண்டவருக்குப் பயப்படுகிற ஸ்திரீயே புகழப் படுவாள்.</scripRef>
+        <scripRef passage="Prov.31.31"><sup>31</sup> அவளுடைய கரங்களின் பலனினின்று அவளுக்குத் தாருங்கள்; அவளுடைய கிரிகைகளே (நடுவரின்) சங்கங்களில் அவளைப் புகழக்கடவன.</scripRef>
+      </div2>
+    </div1>
+  </ThML.body>
+</ThML>
