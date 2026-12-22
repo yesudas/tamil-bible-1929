@@ -2,7 +2,7 @@
 
 Bible Database in multiple formats of - சத்திய வேத ஆகமம் 1929 | Satthiya Veda Aagamam 1929
 
-**🌐 Live demo: <https://yesudas.github.io/tamil-bible-1929/demo/>**
+**🌐 Live demo: <https://yesudas.github.io/tamil-bible-1929/>**
 
 ## About this Bible
 
